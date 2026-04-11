@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CW2: Visual Scripting Cafe Architecture</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f5f5f5;
+      color: #1f1f1f;
+    }
+    .container {
+      background-color: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    h1 {
+      color: #0F4761;
+      border-bottom: 3px solid #0F4761;
+      padding-bottom: 10px;
+      margin-top: 0;
+    }
+    .note {
+      background-color: #E8F4F8;
+      border-left: 4px solid #467886;
+      padding: 12px;
+      margin: 15px 0;
+      border-radius: 4px;
+    }
+    .accordion {
+      border: 1px solid #0F4761;
+      border-radius: 4px;
+      margin: 15px 0;
+      background-color: #f9f9f9;
+      overflow: hidden;
+    }
+    .accordion-summary {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      padding: 15px;
+      user-select: none;
+      background-color: #f0f0f0;
+      border-radius: 4px 4px 0 0;
+      list-style: none;
+    }
+    .accordion-summary:hover {
+      background-color: #e5e5e5;
+    }
+    .accordion-summary::-webkit-details-marker {
+      display: none;
+    }
+    .accordion-summary::before {
+      content: '';
+      width: 0;
+      height: 0;
+      border-left: 6px solid #0F4761;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+    .accordion[open] > .accordion-summary::before {
+      transform: rotate(90deg);
+    }
+    .accordion-summary h2 {
+      margin: 0;
+      color: #0F4761;
+      font-size: 18px;
+    }
+    .accordion-content {
+      padding: 15px;
+      border-top: 1px solid #ddd;
+      background-color: #fff;
+    }
+    .legacy-content p,
+    .legacy-content li,
+    .legacy-content div {
+      color: #1f1f1f;
+      max-width: 100%;
+    }
+    .legacy-content p {
+      margin: 0 0 10px 0;
+      text-indent: 0;
+      line-height: 1.45;
+      clear: both;
+    }
+    .legacy-content ol,
+    .legacy-content ul {
+      margin: 8px 0 10px 28px;
+    }
+    h3 {
+      color: #0F4761;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>CW2: Visual Scripting Cafe Application Architecture</h1>
+    <div class="note">
+      This page provides a software architecture analysis of the cafe simulation application built using Visual Scripting in Tutorials 08/09 and 10.
+      Extracted and styled as expandable sections for reference.
+    </div>
+
+    <details class="accordion">
+      <summary class="accordion-summary"><h2>1) Application Overview</h2></summary>
+      <div class="accordion-content legacy-content">
+        <p>The application is a <b>Unity cafe simulation game</b> where a player controls a character (FPC) who operates a cafe by managing orders, preparing burgers, serving diners, and collecting payment.</p>
+
+        <h3>High-level gameplay flow:</h3>
+        <ol>
+          <li><b>Player exploration:</b> First-person controller navigates the cafe environment.</li>
+          <li><b>iPad interface:</b> World-space UI canvas attached to player shows cafe status (timers, inventory counts).</li>
+          <li><b>Diner spawn/ordering:</b> Customer (Annie NPC) appears and orders via dialogue.</li>
+          <li><b>Order management:</b> Player uses iPad to track cook timers and burger inventory.</li>
+          <li><b>Service:</b> Diner prefab shows UI panel with order state, player delivers burger and order.</li>
+          <li><b>Eating and payment:</b> Diner eats and pays, generating revenue and happiness score.</li>
+          <li><b>Loop repeat:</b> Next customer spawns, cycle continues.</li>
+        </ol>
+
+        <h3>Technology stack:</h3>
+        <ul>
+          <li><b>Engine:</b> Unity</li>
+          <li><b>Scripting method:</b> Bolt Visual Scripting (node-based, no C# coding required)</li>
+          <li><b>UI framework:</b> Unity UI (Canvas, buttons, text displays)</li>
+          <li><b>Character system:</b> Animator with pre-built sitting/animation loops</li>
+        </ul>
+
+        <p><b>Key insight:</b> This architecture demonstrates building a complete gameplay loop without traditional C# scripting, relying entirely on visual node graph composition.</p>
+      </div>
+    </details>
+
+    <details class="accordion">
+      <summary class="accordion-summary"><h2>2) Core Components and Responsibilities</h2></summary>
+      <div class="accordion-content legacy-content">
+        <h3>A) Player/Camera Subsystem</h3>
+        <ul>
+          <li><b>Component:</b> First-Person Controller (FPC)</li>
+          <li><b>Responsibility:</b> Character movement, camera control, input handling.</li>
+          <li><b>Scope:</b> Entire scene navigation.</li>
+        </ul>
+
+        <h3>B) iPad Interface Subsystem</h3>
+        <ul>
+          <li><b>Components:</b> World-space Canvas (child of player capsule), UI text elements, buttons.</li>
+          <li><b>Responsibility:</b> Display cafe status, timers, burger inventory (uncooked/cooked counts), order workflow UI.</li>
+          <li><b>Scene variables tracked:</b> BurgersUncooked, BurgersCooked, OnBoard, timers.</li>
+          <li><b>Interaction method:</b> Buttons triggering visual script events.</li>
+        </ul>
+
+        <h3>C) NPC / Diner Subsystem</h3>
+        <ul>
+          <li><b>Component:</b> Annie prefab (character model with animator).</li>
+          <li><b>Responsibility:</b> Represent customer, play dialogue, animate, track satisfaction/happiness.</li>
+          <li><b>Interaction points:</b> Dialogue trigger, order delivery UI panel.</li>
+        </ul>
+
+        <h3>D) Diner UI Prefab Subsystem</h3>
+        <ul>
+          <li><b>Components:</b> World-space canvas panel containing buttons (Dialogue, Order, Deliver, Payment), text displays, dialogue box.</li>
+          <li><b>Responsibility:</b> Present customer interaction options, show order state, display dialogue, handle payment confirmation.</li>
+          <li><b>Data flow:</b> Receives order info from parent script, displays timers and state feedback.</li>
+        </ul>
+
+        <h3>E) Burger/Item Prefab Subsystem</h3>
+        <ul>
+          <li><b>Component:</b> Burger game object with pickup button.</li>
+          <li><b>Responsibility:</b> Represent food item, handle pickup interaction via OnClick button.</li>
+          <li><b>Scene variables:</b> OnBoard (tracks if burger is available), BurgerUpBool (visibility toggle).</li>
+        </ul>
+
+        <h3>F) Environment / World Objects</h3>
+        <ul>
+          <li><b>Components:</b> Cafe (static environment), chairs, tables.</li>
+          <li><b>Responsibility:</b> Provide spatial context and seating areas for NPCs.</li>
+        </ul>
+
+        <h3>G) Scene Variables / Global State</h3>
+        <ul>
+          <li><b>Purpose:</b> Central storage for gameplay state accessible across prefabs and scripts.</li>
+          <li><b>Key variables:</b> BurgersUncooked, BurgersCooked, OnBoard, BurgerUpBool, Happiness, CookTime, OrderWaitTime.</li>
+          <li><b>Pattern:</b> Shared state allows decoupled communication between iPad, diner, and burger systems.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="accordion">
+      <summary class="accordion-summary"><h2>3) Control Flow and Data Interactions</h2></summary>
+      <div class="accordion-content legacy-content">
+        <h3>Initialization sequence:</h3>
+        <ol>
+          <li>Scene loads; iPad canvas and scene variables initialize.</li>
+          <li>VS Manager (root controller) sets up initial state.</li>
+          <li>First customer (Annie prefab) spawns at diner location.</li>
+        </ol>
+
+        <h3>Interaction sequence per customer:</h3>
+        <ol>
+          <li><b>Dialogue phase:</b> Annie prefab displays "Dialogue" button in UI panel. Player clicks to view customer dialogue. Ren_Order script in visual scripting plays dialogue sequence.</li>
+          <li><b>Order phase:</b> Dialogue triggers iPad to display "Order" button. Visual script updates order expectations in scene variables.</li>
+          <li><b>Cooking phase:</b> iPad timer script counts down. When complete, burger state changes from Uncooked to Cooked. Burger prefab appears with "Pickup" button.</li>
+          <li><b>Delivery phase:</b> Player clicks iPad's "Deliver Order" button or clicks diner's UI to move to table. Visual script triggers animation and waiting state in TimeScale.</li>
+          <li><b>Payment/Finish:</b> After eating timer expires, "Payment" button appears on diner UI. Player clicks to complete transaction. Happiness value determined. Money/tips added to account. Diner prefab destroyed.</li>
+          <li><b>Respawn:</b> Next customer spawns, loop repeats.</li>
+        </ol>
+
+        <h3>Visual scripting node structure:</h3>
+        <ul>
+          <li><b>iPad Canvas graphs:</b> Separate graphs for Timer, SpawnButton, Order, CookTimer, SpawnBurger, TextUpdate.</li>
+          <li><b>Annie Prefab graphs:</b> Dialogue, Order state, WaitTimer, EatTimer, PaymentTimer, Happiness calculation, Destroy logic.</li>
+          <li><b>Control flow:</b> Graphs communicate via scene variable updates and OnClick events. Event listeners trigger downstream behavior.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="accordion">
+      <summary class="accordion-summary"><h2>4) Architectural Patterns and Strengths</h2></summary>
+      <div class="accordion-content legacy-content">
+        <h3>Strengths present in this design:</h3>
+
+        <ul>
+          <li><b>Component-based prefabs:</b> iPad, Annie, Burger are self-contained prefab units with their own canvases and visual script graphs. Easy to redesign or reuse.</li>
+          <li><b>Scene variables as shared state:</b> Decouples systems; iPad logic and diner logic don't directly reference each other, only update shared variables.</li>
+          <li><b>Visual scripting accessibility:</b> No C# knowledge required; designers and students can build logic using drag-and-drop nodes.</li>
+          <li><b>Clear interaction points:</b> Buttons and UI elements define player actions explicitly.</li>
+          <li><b>Timers and animations:</b> Separate visual script graphs for timing systems keep flow readable.</li>
+          <li><b>Prefab instantiation pattern:</b> Annie (or burger) spawning uses prefabs, enabling easy customer variation in future iterations.</li>
+        </ul>
+
+        <h3>Architectural observations:</h3>
+
+        <ul>
+          <li><b>Monolithic scene variables:</b> As customer count grows, shared global variables become hard to manage. Each customer might need its own state context.</li>
+          <li><b>iPad as central UI:</b> A good affordance (world-space UI on player), though functionality could eventually split into subsystems if complexity grows.</li>
+          <li><b>Direct event-to-action mapping:</b> Button clicks directly update variables and trigger animations. Simple and effective for small projects, but lacks middle layer abstraction for complex workflows.</li>
+          <li><b>Time-based state:</b> Reliance on coroutines and timers (WaitTimer, CookTimer, PaymentTimer) works well for sequential interactions.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="accordion">
+      <summary class="accordion-summary"><h2>5) Potential Improvements and Scalability</h2></summary>
+      <div class="accordion-content legacy-content">
+        <h3>Scaling challenges (when extending beyond single-customer loop):</h3>
+
+        <ol>
+          <li><b>Multiple simultaneous customers:</b> Scene variables cannot track state for multiple diners at once. Solution: Create a customer/order data structure or use prefab-level variables instead of global scene variables.</li>
+          <li><b>Visual script graph complexity:</b> As logic grows, individual graphs become large and hard to navigate. Solution: Break graphs into sub-graphs (encapsulated visual script units) for reusability.</li>
+          <li><b>Burger queue management:</b> Current design assumes instant burger preparation. Real queue system requires tracking multiple burger orders. Solution: Maintain an order queue data structure or use spawned burger prefabs with unique IDs.</li>
+          <li><b>Diner queue and table management:</b> Extending to multiple tables requires assigning customers to specific tables and managing occupancy. Solution: Implement a table registry or use Inspector-assigned table references.</li>
+        </ol>
+
+        <h3>Best-practice recommendations:</h3>
+
+        <ul>
+          <li><b>Break visual scripts into reusable sub-graphs:</b> Create a "Customer Order Manager" sub-graph that handles one diner's lifecycle, then instantiate copies for multiple customers.</li>
+          <li><b>Use prefab-local variables:</b> Instead of relying on scene variables, store customer-specific state (order ID, satisfaction) as variables on the prefab itself.</li>
+          <li><b>Introduce a game manager / flow controller:</b> A central visual script that coordinates customer spawning, table assignment, and order routing.</li>
+          <li><b>Separate UI logic from game logic:</b> Create a dedicated iPad UI controller graph that only reads from shared state, leaving gameplay logic in prefabs.</li>
+          <li><b>Document graph intent:</b> Larger projects benefit from clear naming conventions and comments within visual script nodes.</li>
+        </ul>
+
+        <h3>Visual scripting maturity path:</h3>
+
+        <ul>
+          <li><b>Prototype stage (current):</b> Single-customer loop with centralized scene variables. Good for learning and rapid iteration.</li>
+          <li><b>Alpha stage:</b> Multiple customers, table assignment, queue visualization. Requires refactoring toward data-driven architecture.</li>
+          <li><b>Production-ready:</b> Stable multi-customer flow, robust error handling, performant graph execution, modular sub-graphs.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="accordion">
+      <summary class="accordion-summary"><h2>6) Key Takeaways</h2></summary>
+      <div class="accordion-content legacy-content">
+        <p>This cafe simulation demonstrates <b>visual scripting as a valid game development approach</b> for prototypes and educational projects:</p>
+
+        <ul>
+          <li><b>Strengths:</b> Accessible to non-programmers, rapid iteration, visual clarity of logic flow, prefab-based component design.</li>
+          <li><b>Limitations:</b> Graph complexity grows quickly; shared global state becomes unwieldy with scale; performance overhead of node interpretation at runtime.</li>
+          <li><b>Best practices:</b> Keep individual graphs focused; use sub-graphs for reusability; manage state at prefab level when possible; think in terms of systems and communication.</li>
+          <li><b>Scalability cues:</b> When rules become difficult to express in visual nodes, or when adding a 10th simultaneous customer breaks architecture, consider moving core logic to C# while using visual scripting for UI/event orchestration.</li>
+        </ul>
+
+        <p><b>Conclusion:</b> This project is a strong example of visual scripting applied effectively to a game loop. The architecture works well for its scope; thoughtful refactoring (sub-graphs, prefab-level state, a flow controller) would enable scaling to larger, multi-table scenarios while maintaining visual-script-only development.</p>
+      </div>
+    </details>
+  </div>
+</body>
+</html>
