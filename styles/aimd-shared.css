@@ -1,0 +1,231 @@
+/* Shared layout and typography for AIMD coursework/tutorial pages */
+:root {
+  --aimd-primary: #0F4761;
+  --aimd-primary-soft: #467886;
+  --aimd-surface: #ffffff;
+  --aimd-page-bg: #f5f5f5;
+  --aimd-text: #1f1f1f;
+  --aimd-note-bg: #E8F4F8;
+  --aimd-border-light: #ddd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: var(--aimd-page-bg);
+  color: var(--aimd-text);
+}
+
+.container {
+  background-color: var(--aimd-surface);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: var(--aimd-primary);
+  border-bottom: 3px solid var(--aimd-primary);
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+h2,
+h3 {
+  color: var(--aimd-primary);
+}
+
+h3 {
+  margin: 10px 0;
+}
+
+.note {
+  background-color: var(--aimd-note-bg);
+  border-left: 4px solid var(--aimd-primary-soft);
+  padding: 12px;
+  margin: 15px 0 20px;
+  border-radius: 4px;
+}
+
+.section-title {
+  color: var(--aimd-primary);
+  margin-top: 40px;
+  border-top: 2px solid var(--aimd-primary);
+  padding-top: 20px;
+}
+
+.accordion {
+  border: 1px solid var(--aimd-primary);
+  border-radius: 4px;
+  margin: 15px 0;
+  background-color: #f9f9f9;
+  overflow: hidden;
+}
+
+.accordion-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 15px;
+  user-select: none;
+  background-color: #f0f0f0;
+  border-radius: 4px 4px 0 0;
+  list-style: none;
+}
+
+.accordion-summary:hover {
+  background-color: #e5e5e5;
+}
+
+.accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-summary::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 6px solid var(--aimd-primary);
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.accordion[open] > .accordion-summary::before {
+  transform: rotate(90deg);
+}
+
+.accordion-summary h2 {
+  margin: 0;
+  color: var(--aimd-primary);
+  font-size: 18px;
+}
+
+.accordion-content {
+  padding: 15px;
+  border-top: 1px solid var(--aimd-border-light);
+  background-color: #fff;
+}
+
+.legacy-content p,
+.legacy-content li,
+.legacy-content div {
+  color: var(--aimd-text);
+  max-width: 100%;
+}
+
+.legacy-content p {
+  margin: 0 0 10px 0;
+  text-indent: 0;
+  line-height: 1.45;
+  clear: both;
+}
+
+.legacy-content ol,
+.legacy-content ul {
+  margin: 8px 0 10px 28px;
+}
+
+.video-frame {
+  width: 100%;
+  min-height: 460px;
+  border: 1px solid #c7dbe2;
+  border-radius: 6px;
+  background-color: #f8fcfd;
+}
+
+.media-link {
+  margin-top: 10px;
+  font-size: 0.95em;
+  word-break: break-word;
+}
+
+.embed-16by9 {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 56.25%;
+}
+
+.embed-16by9 iframe {
+  border: 1px solid #464646;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.instructions {
+  margin-top: 14px;
+  background-color: #ffffff;
+}
+
+.instructions ol {
+  margin: 12px 0 0 22px;
+  padding: 0;
+}
+
+.instructions li {
+  margin-bottom: 18px;
+}
+
+.instructions p {
+  margin: 8px 0;
+}
+
+.instructions a {
+  color: var(--aimd-primary-soft);
+  word-break: break-word;
+}
+
+.sub-note {
+  margin: 8px 0 8px 50px;
+  font-style: italic;
+}
+
+.naming-list {
+  margin: 8px 0 10px 20px;
+}
+
+.warning {
+  font-weight: 700;
+  color: #7a1f1f;
+}
+
+.brief-embed {
+  margin-top: 12px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.brief-embed iframe {
+  width: 100%;
+  height: 620px;
+  max-width: 100%;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+}
+
+@media (max-width: 760px) {
+  body {
+    padding: 12px;
+  }
+
+  .container {
+    padding: 18px;
+  }
+
+  .video-frame {
+    min-height: 320px;
+  }
+}

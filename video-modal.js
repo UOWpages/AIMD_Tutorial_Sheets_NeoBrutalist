@@ -177,6 +177,7 @@
             title: (title || '').trim() || getProviderLabel(provider),
             linkText: (linkText || '').trim() || normalized,
             thumbUrl: '',
+            thumbCandidates: [],
             key: ''
         };
 
@@ -185,7 +186,14 @@
             if (!youtubeId) return null;
             data.openUrl = 'https://www.youtube.com/watch?v=' + youtubeId;
             data.embedUrl = 'https://www.youtube-nocookie.com/embed/' + youtubeId + '?autoplay=1&rel=0&modestbranding=1';
-            data.thumbUrl = 'https://i.ytimg.com/vi/' + youtubeId + '/hqdefault.jpg';
+            data.thumbCandidates = [
+                'https://i.ytimg.com/vi_webp/' + youtubeId + '/maxresdefault.webp',
+                'https://i.ytimg.com/vi/' + youtubeId + '/maxresdefault.jpg',
+                'https://i.ytimg.com/vi_webp/' + youtubeId + '/sddefault.webp',
+                'https://i.ytimg.com/vi/' + youtubeId + '/sddefault.jpg',
+                'https://i.ytimg.com/vi/' + youtubeId + '/hqdefault.jpg'
+            ];
+            data.thumbUrl = data.thumbCandidates[0];
             data.key = 'youtube:' + youtubeId;
         } else if (provider === 'panopto') {
             var panoptoId = getPanoptoId(normalized);
@@ -270,7 +278,13 @@
         img.className = 'video-preview-image';
         img.alt = data.title;
         img.src = data.thumbUrl;
+        var thumbCandidateIndex = 0;
         img.addEventListener('error', function () {
+            if (Array.isArray(data.thumbCandidates) && thumbCandidateIndex < data.thumbCandidates.length - 1) {
+                thumbCandidateIndex += 1;
+                img.src = data.thumbCandidates[thumbCandidateIndex];
+                return;
+            }
             if (img.src !== data.fallbackThumbUrl) {
                 img.src = data.fallbackThumbUrl;
             }
