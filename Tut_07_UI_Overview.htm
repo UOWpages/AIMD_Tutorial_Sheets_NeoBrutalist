@@ -720,10 +720,9 @@ href="https://gyazo.com/31efbb8a5f1266954113046e605ac578"><span lang=EN-GB>https
       });
 
       root.innerHTML = '';
-      sections.forEach(function (section, idx) {
+      sections.forEach(function (section) {
         var details = document.createElement('details');
         details.className = 'accordion';
-        if (idx === 0) details.open = true;
 
         var summary = document.createElement('summary');
         summary.className = 'accordion-summary';
