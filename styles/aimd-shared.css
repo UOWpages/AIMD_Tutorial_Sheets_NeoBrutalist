@@ -216,6 +216,63 @@ h3 {
   border-radius: 4px;
 }
 
+.padlet-embed {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  background: #f4f4f4;
+}
+
+.padlet-embed p {
+  margin: 0;
+  padding: 0;
+}
+
+.padlet-embed iframe {
+  width: 100%;
+  height: 608px;
+  border: 0;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.padlet-credit {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 8px 8px 8px 0;
+}
+
+.padlet-credit a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  border: none;
+  padding: 0;
+  text-decoration: none;
+}
+
+.padlet-credit span {
+  color: #9e9e9e;
+  font-size: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1;
+}
+
+.padlet-credit img {
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  display: block;
+}
+
 @media (max-width: 760px) {
   body {
     padding: 12px;
