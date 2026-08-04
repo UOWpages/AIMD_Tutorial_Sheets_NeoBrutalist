@@ -477,6 +477,115 @@ details.section[open] > summary::before {
   display: block;
 }
 
+/* Tutorial 04/05 page-specific spacing now centralized here */
+body.tutorial-04-05-page ol[type="a"],
+body.tutorial-04-05-page ol[type="i"] {
+  margin-left: 24px;
+  padding-left: 28px;
+}
+
+body.tutorial-04-05-page ol[type="i"] {
+  margin-left: 32px;
+}
+
+body.tutorial-04-05-page .section-content > ol + .note-image,
+body.tutorial-04-05-page .section-content > ol + .image-ref {
+  margin-left: 25px;
+}
+
+body.tutorial-04-05-page .section-content > ol[type="a"] + .note-image,
+body.tutorial-04-05-page .section-content > ol[type="a"] + .image-ref {
+  margin-left: 52px;
+}
+
+body.tutorial-04-05-page .section-content > ol[type="i"] + .note-image,
+body.tutorial-04-05-page .section-content > ol[type="i"] + .image-ref {
+  margin-left: 68px;
+}
+
+/* Diagrams page: allow wider workspace while reusing shared visual system */
+body.diagram-page {
+  max-width: 1200px;
+}
+
+body.diagram-page .diagram-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+  padding: 8px 10px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+body.diagram-page .diagram-controls button {
+  background-color: #0F4761;
+  color: #fff;
+  border: none;
+  padding: 5px 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  transition: background-color 0.15s;
+}
+
+body.diagram-page .diagram-controls button:hover {
+  background-color: #467886;
+}
+
+body.diagram-page .diagram-controls .sep {
+  width: 1px;
+  height: 22px;
+  background: #bbb;
+  margin: 0 2px;
+}
+
+body.diagram-page .zoom-label {
+  font-size: 13px;
+  color: #555;
+  min-width: 70px;
+}
+
+body.diagram-page .drag-hint {
+  font-size: 12px;
+  color: #888;
+  margin-left: auto;
+}
+
+body.diagram-page .diagram-viewport {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fafafa;
+  overflow: hidden;
+  cursor: grab;
+}
+
+body.diagram-page .diagram-viewport:active {
+  cursor: grabbing;
+}
+
+body.diagram-page .diagram-viewport svg {
+  display: block;
+  width: 100%;
+  height: 660px;
+}
+
+body.diagram-page .mermaid-src {
+  display: none;
+}
+
+body.diagram-page .diagram-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: #888;
+  font-size: 15px;
+}
+
 @media (max-width: 760px) {
   body {
     padding: 12px;
