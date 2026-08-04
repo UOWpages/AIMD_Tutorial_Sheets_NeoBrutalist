@@ -46,6 +46,137 @@ h3 {
   margin: 10px 0;
 }
 
+a {
+  color: var(--aimd-primary-soft);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ol,
+ul {
+  margin: 10px 0;
+  padding-left: 25px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+code {
+  background: #ecf0f1;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+}
+
+.section {
+  background: #fff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.section > h2 {
+  margin-top: 0;
+  border-left: 4px solid var(--aimd-primary-soft);
+  padding-left: 10px;
+}
+
+.highlight {
+  background: #ffeb3b;
+  padding: 2px 4px;
+  font-weight: 700;
+}
+
+.important {
+  background: #ffe4e4;
+  padding: 15px;
+  border-left: 4px solid #e74c3c;
+  margin: 15px 0;
+}
+
+details.section {
+  padding: 0;
+  overflow: hidden;
+}
+
+details.section > summary {
+  cursor: pointer;
+  padding: 16px 20px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--aimd-primary);
+  border-left: 4px solid var(--aimd-primary-soft);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+}
+
+details.section > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.section > summary::before {
+  content: '▶';
+  font-size: 0.7em;
+  color: var(--aimd-primary-soft);
+  transition: transform 0.2s ease;
+}
+
+details.section[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.section-content {
+  padding: 0 20px 20px 20px;
+}
+
+.video {
+  margin-top: 10px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+}
+
+.gallery figcaption {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.note-image {
+  width: 100%;
+  max-width: 640px;
+  display: block;
+  margin: 12px 0;
+  border-radius: 4px;
+}
+
+.image-ref {
+  margin-top: -4px;
+  font-size: 0.95em;
+}
+
 .note {
   background-color: var(--aimd-note-bg);
   border-left: 4px solid var(--aimd-primary-soft);
@@ -123,6 +254,34 @@ h3 {
   max-width: 100%;
 }
 
+.legacy-content a {
+  color: var(--aimd-primary-soft);
+  word-break: break-word;
+}
+
+.legacy-content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  float: none !important;
+  clear: both;
+  margin: 12px auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.legacy-content img[align='left'],
+.legacy-content img[align='right'] {
+  float: none !important;
+  display: block !important;
+  margin: 12px auto !important;
+}
+
+.legacy-content p[align='center'],
+.legacy-content p[align='right'] {
+  text-align: left !important;
+}
+
 .legacy-content p {
   margin: 0 0 10px 0;
   text-indent: 0;
@@ -135,6 +294,14 @@ h3 {
   margin: 8px 0 10px 28px;
 }
 
+.legacy-content [style*='margin-left:54.0pt'] { margin-left: 1.8rem !important; }
+.legacy-content [style*='margin-left:72.0pt'] { margin-left: 2.4rem !important; }
+.legacy-content [style*='margin-left:90.0pt'] { margin-left: 3rem !important; }
+.legacy-content [style*='margin-left:108.0pt'] { margin-left: 3.6rem !important; }
+.legacy-content [style*='margin-left:126.0pt'] { margin-left: 4.2rem !important; }
+.legacy-content [style*='margin-left:144.0pt'] { margin-left: 4.8rem !important; }
+.legacy-content [style*='margin-left:180.0pt'] { margin-left: 6rem !important; }
+
 .video-frame {
   width: 100%;
   min-height: 460px;
@@ -143,10 +310,33 @@ h3 {
   background-color: #f8fcfd;
 }
 
+.tutorial-frame {
+  width: 100%;
+  min-height: 620px;
+  border: 1px solid #d4dde5;
+  border-radius: 6px;
+  background: #fff;
+}
+
 .media-link {
   margin-top: 10px;
   font-size: 0.95em;
   word-break: break-word;
+}
+
+.panopto-viewer {
+  margin: 12px 0;
+  border: 1px solid #c7dbe2;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #f8fcfd;
+}
+
+.panopto-viewer iframe {
+  width: 100%;
+  min-height: 420px;
+  border: 0;
+  display: block;
 }
 
 .embed-16by9 {
