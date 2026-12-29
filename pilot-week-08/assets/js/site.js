@@ -204,12 +204,21 @@
     rootDocument.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         if (overlay.classList.contains("is-open")) closeOverlay();
+      } else if (event.key === "Enter" || event.key === " ") {
+        const image = event.target;
+        if (image instanceof rootDocument.defaultView.HTMLImageElement &&
+            image.hasAttribute("data-expand-keyboard")) {
+          event.preventDefault();
+          image.click();
+        }
       }
     });
 
     rootDocument
       .querySelectorAll(".content-page-area img, .home-content img")
-      .forEach((img) => img.classList.add("image-expandable"));
+      .forEach((img) => {
+        if (!img.closest(".video-preview-link")) img.classList.add("image-expandable");
+      });
 
     rootDocument.addEventListener("click", (event) => {
       const target = event.target;
@@ -225,6 +234,7 @@
       if (imageColumn && imageColumn.querySelectorAll("img").length !== 1) return;
 
       const link = image.closest("a[href]");
+      if (link?.classList.contains("video-preview-link")) return;
       if (link) {
         event.preventDefault();
       }
@@ -337,7 +347,7 @@
 
       const logo = rootDocument.createElement("img");
       logo.className = "tutorial-page-footer__logo";
-      logo.src = "images/UOW_Logo_Length_Alpha.png";
+      logo.src = "pilot-week-08/assets/uow-logo.png";
       logo.alt = "University of Westminster";
 
       footer.append(logo);
