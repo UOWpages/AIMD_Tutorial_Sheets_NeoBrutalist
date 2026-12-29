@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/><base href="../"/>
+<title>Tutorial 08/09 : Visual Scripting with Prefabs (Full Source Content)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="pilot-week-08/assets/css/site.css" rel="stylesheet"/>
+<link href="pilot-week-08/tutorial.css" rel="stylesheet"/>
+</head>
+<body class="content-page">
+<main class="content-area content-page-area" id="main-content">
+<h1 class="page-title">Tutorial 08/09 : Visual Scripting with Prefabs (Full Source Content)</h1>
+<details class="accordion"><summary>Original sources and additional video links</summary>
+<div class="accordion-body">
+<p><a href="index.html" target="_top">AIMD tutorial hub</a> |
+      <a href="Tutorial_08_09.htm">Existing tutorial</a> |
+      <a href="pilot-week-08/lecture.html">Week 8 lecture pilot</a></p>
+<p><a href="Tutorial%2008%2009%20Visual%20Scripting%2001.htm">Original Word-exported HTML</a> |
+          <a href="Tutorial%2008%2009%20Visual%20Scripting%2001.docx">Original Word document</a></p>
+<p>The original HTML also links to these videos, which are commented out in the existing tutorial:</p>
+<ul>
+<li>
+<details class="accordion accordion--nested embed-accordion"><summary>Video: Additional Panopto video 1</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="panopto-embed" loading="lazy" src="https://westminster.cloud.panopto.eu/Panopto/Pages/Embed.aspx?id=ca5bcb8d-ca7a-4dc9-a810-b13300959799&amp;autoplay=false&amp;offerviewer=true&amp;showtitle=true&amp;showbrand=true&amp;captions=true&amp;interactivity=all" title="Video: Additional Panopto video 1"></iframe>
+<p><a href="https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ca5bcb8d-ca7a-4dc9-a810-b13300959799" rel="noopener noreferrer" target="_blank">Additional Panopto video 1</a></p>
+</article>
+</div>
+</details></li>
+<li>
+<details class="accordion accordion--nested embed-accordion"><summary>Video: Additional Panopto video 2</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="panopto-embed" loading="lazy" src="https://westminster.cloud.panopto.eu/Panopto/Pages/Embed.aspx?id=c63a95cb-0215-429f-a3ff-b13300b65b47&amp;autoplay=false&amp;offerviewer=true&amp;showtitle=true&amp;showbrand=true&amp;captions=true&amp;interactivity=all" title="Video: Additional Panopto video 2"></iframe>
+<p><a href="https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c63a95cb-0215-429f-a3ff-b13300b65b47" rel="noopener noreferrer" target="_blank">Additional Panopto video 2</a></p>
+</article>
+</div>
+</details></li>
+</ul>
+</div>
+</details>
+<div class="note">
+      This page preserves and converts all content from Tutorial 08 09 Visual Scripting 01.htm, with images interspersed in the original sequence.
+        </div>
+<details class="accordion">
+<summary class="accordion-summary">Assets (all in Week 8 in BB)</summary>
+<div class="accordion-body">
+<p>Cafe_Fbx.zip - Chair, Cafe (Just chair is in Chair.fbx)<br/>
+iPad<br/>
+Burger and beer<br/>
+Annie<br/>
+Sitting Loop Animations - Sitting Loop Anims.zip</p>
+<p><a href="https://learning.westminster.ac.uk/ultra/courses/_105150_1/outline/edit/document/_5913887_1?courseId=_105150_1&amp;view=content&amp;state=edit" rel="noopener noreferrer" target="_blank">Download Week 8 Assets (Blackboard)</a></p>
+</div>
+</details>
+<details class="accordion"><summary>Overview</summary>
+<div class="accordion-body">
+<p><b>Tutorial 08-09 Visual Scripting with Prefabs</b></p>
+<p><b>Overview</b></p>
+<ol start="1" type="1">
+<li><b><span>Import Starter Assets and sort Unity Input (or use
+     CW1)</span></b>
+<ol start="1" type="a">
+<li><span class="source-highlight-yellow">Work from CW1 Unity Project or Tutorial 08 Base
+      Project Provided</span></li>
+<li>Import Container
+      Cafe</li>
+<li><span>Import iPad Model (Extra Work) or make </span>flattened
+      cube (for Tutorials)</li>
+<li><span>Attach </span>“iPad” <span>to
+      Player Capsule</span></li>
+<li><span>Add UI Text and Buttons to iPad Canvas and Test</span></li>
+<li><span>Import Café and Chair</span></li>
+<li><span>Check movement around scene with FPC</span></li>
+</ol></li>
+<li><b><span>Import Annie and Animations</span></b>
+<ol start="1" type="a">
+<li><span>Check proportions and lighting</span></li>
+<li><span>Setup Animator</span></li>
+<li><span>Make Prefab</span></li>
+</ol></li>
+<li><b><span>Visual Scripting and Assets</span></b>
+<ol start="1" type="a">
+<li><span>VS Manager</span></li>
+<li><span>iPad Canvas Diner GUI (WorldSpace)</span></li>
+<li><span>Prefab
+      Canvas (WorldSpace)</span></li>
+</ol></li>
+</ol>
+<p>Your scene will gradually start to
+look like this:</p>
+<p align="center" class="image-figure"><img alt="Tutorial screenshot" data-full-src="Images/6aa9da78a83efd5f8d11ea72612a9df1.png" height="294" id="Picture 1254980264" loading="lazy" src="Images/image001.gif" width="331"/></p>
+<p align="center"><!-- <a href="https://gyazo.com/6aa9da78a83efd5f8d11ea72612a9df1" rel="noopener noreferrer" target="_blank">https://gyazo.com/6aa9da78a83efd5f8d11ea72612a9df1</a> --></p>
+<p align="center"> </p>
+<p align="center"> </p>
+<p><b><u><span> </span></u></b></p>
+</div>
+</details>
+<details class="accordion"><summary>Tutorial 8 01 - FPC, Input, iPad and UI, and Chair</summary>
+<div class="accordion-body"><details class="accordion accordion--nested"><summary>Overview</summary><div class="accordion-body">
+<p><b><u>Tutorial 8 01 – FPC, Input, iPad and UI, and Chair</u></b><br/>
+<i><span class="source-highlight-yellow">Check BB Panopto lecture recordings for the
+iPad creation video</span></i></p>
+<p><span> </span></p>
+<ol start="1" type="1">
+<li><span>Start with your CW1 Project or the Tutorial 08
+     Start Project</span></li>
+<li><span>If starting a new project,</span><span>As with CW1, Import Starter Assets FPC and install new
+     Unity Input, accept Restart</span></li>
+</ol>
+<p><b><span>IPad and Countdown Timer:</span></b></p>
+<ol start="3" type="1">
+<li><span>Import iPad Free model and tidy asset, or flatten a 3D
+     cube object (details below)– not all ipad model</span><span> sections may be </span><span>needed.
+     </span></li>
+</ol>
+</div></details><details class="accordion accordion--nested"><summary>Free iPad model: Burgers and Beer, units and pivots</summary><div class="accordion-body"><p><span class="source-highlight-yellow">Extract
+Materials in Inspect</span><span class="source-highlight-yellow">or to edit them
+later.</span></p>
+<p><u><span>Chair Adjustment: Max Units and Pivots (for
+Chair)</span></u></p><details class="accordion accordion--nested embed-accordion"><summary>Video: Max Units and Pivots</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="video-embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/H_x9AuSXq1w" title="Video: Max Units and Pivots"></iframe>
+<p><a href="https://youtu.be/H_x9AuSXq1w" rel="noopener noreferrer" target="_blank"><span>Max Units and Pivots</span></a></p>
+</article>
+</div>
+</details>
+<p><u><span>Asset
+Management: Burgers and Beer (Sourced Asset Mangement)</span></u><br/>
+</p><details class="accordion accordion--nested embed-accordion"><summary>Video: 3DSMax Assets and Pivots</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="video-embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/SXKYAtfenhs" title="Video: 3DSMax Assets and Pivots"></iframe>
+<p><a href="https://www.youtube.com/watch?v=SXKYAtfenhs" rel="noopener noreferrer" target="_blank"><span>3DSMax Assets and Pivots</span></a></p>
+</article>
+</div>
+</details>
+
+</div></details><details class="accordion accordion--nested"><summary>Flattened-cube iPad</summary><div class="accordion-body"><p><span class="source-highlight-yellow">If doing a
+flattened cube, watch the Lecture 08 BB Panopto video for the process, there
+are scaling issues to account for. Also watch the Chair and Burger and Beer
+videos for a workflow on adjusting online assets for use. </span><br/>
+<br/>
+</p>
+<ol start="3" type="1">
+<li>Flattened-cube iPad method
+<ol start="1" type="a">
+<!-- https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ff508ba5-9366-4895-9dfe-b29f00c4f227  
+     https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ca5bcb8d-ca7a-4dc9-a810-b13300959799-->
+<li><b><i><span class="source-highlight-lime">Videos for flattened cube method below: </span></i></b><i>
+</i>
+<details class="accordion accordion--nested embed-accordion"><summary>Video: https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ff508ba5-9366-4895-9dfe-b29f00c4f227</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allow="autoplay; encrypted-media" allowfullscreen="" class="panopto-embed" loading="lazy" src="https://westminster.cloud.panopto.eu/Panopto/Pages/Embed.aspx?id=ff508ba5-9366-4895-9dfe-b29f00c4f227&amp;autoplay=false&amp;offerviewer=true&amp;showtitle=true&amp;showbrand=true&amp;captions=true&amp;interactivity=all" title="Video: https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ff508ba5-9366-4895-9dfe-b29f00c4f227">
+</iframe>
+<p><a href="https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ff508ba5-9366-4895-9dfe-b29f00c4f227 " rel="noopener noreferrer" target="_blank"><i><span class="source-highlight-lime">https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ff508ba5-9366-4895-9dfe-b29f00c4f227</span></i></a></p>
+</article>
+</div>
+</details></li>
+
+<li><i>If you are using
+      a flattened cube, also use a root to normalise the transform</i></li>
+<li><i>If the parent
+      object has any scaling, you will also have to mitigate this with another
+      scaled game object parent. Unity does not have pivot or scaling
+      normalisation tools</i></li>
+<li>Hide other objects
+      and scale cube at Pos 0 0 0 into an iPad shape</li>
+<li>Add empty Game
+      Object at 0 0 0 and parent iPad Cube to it</li>
+<li>Now you can work
+      with a canvas parented to the iPad Cube root and have it normalised for
+      positions and rotations</li>
+<li>Parenting to PlayerCapsule
+      may require another empty game object if the PlayerCapsule is scaled.</li>
+<li>Position the Ipad Root
+      as needed by viewing in scene And Game view and moving one axis at at
+      time.</li>
+<li>In
+      PlayerFollowCamera, add some Damping:<p><!-- <a href="https://gyazo.com/57d152ff8c4b8b22e66a11026db6cbc1" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/57d152ff8c4b8b22e66a11026db6cbc1</span></a> -->
+</p><p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/57d152ff8c4b8b22e66a11026db6cbc1.png" height="892" id="image21.png" loading="lazy" src="Images/image002.jpg" width="438"/></p></li>
+</ol></li>
+</ol>
+<!-- </ol>
+
+<p style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
+margin-left:72.0pt;border:none'><a
+href="https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c63a95cb-0215-429f-a3ff-b13300b65b47"><i><span
+style='background:lime'>https://westminster.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c63a95cb-0215-429f-a3ff-b13300b65b47</span></i></a><i><span
+style='background:lime'> </span></i></p> -->
+
+
+
+</div></details><details class="accordion accordion--nested"><summary>iPad screen material, Unity UI, TextMesh Pro and visual scripting</summary><div class="accordion-body"><p>Suggested: create a material for the iPad screen and apply it to the screen model. The source does not specify material settings; Tutorial 8 02 covers adding the screen image to textures.</p><ol start="4" type="1">
+<li><span>Add Unity UI Canvas for iPad</span>
+<ol><li><p><span></span><span dir="LTR"></span>M<span>ake Ca</span>nvas</p>
+</li><li><p><span></span><span dir="LTR"></span>Change canvas to “<span>worldspace</span>”<span> and </span>copy position from iPad model screen (top right
+3 dots)</p>
+</li><li><p><span></span><span dir="LTR"></span>Adjust scale and rotation as needed, try with local
+or global settings (top left)</p>
+</li><li><p><span></span><span dir="LTR"></span>Drag to make it a child of the iPad Root (Best
+Practice) or screen model</p>
+<p align="center" class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/7705eee454637b0c74d544cc30de0efd.png" height="282" id="Picture 1162872686" loading="lazy" src="Images/image003.gif" width="601"/></p>
+<p align="center"><!-- <a href="https://gyazo.com/7705eee454637b0c74d544cc30de0efd" rel="noopener noreferrer" target="_blank">https://gyazo.com/7705eee454637b0c74d544cc30de0efd</a> --></p>
+<p align="center" class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/d774b3a95388c71476cdc06a21dfcba4.png" height="273" id="Picture 654028110" loading="lazy" src="Images/image004.gif" width="601"/></p>
+<p align="center"><!-- <a href="https://gyazo.com/d774b3a95388c71476cdc06a21dfcba4" rel="noopener noreferrer" target="_blank">https://gyazo.com/d774b3a95388c71476cdc06a21dfcba4</a> --></p>
+</li><li><p><span></span><span dir="LTR"></span><span>On Canvas, Add text for
+timer</span>, move and scale using local translations</p>
+</li><li><p><span><span></span></span><span dir="LTR"></span>This may need a Text Mesh Pro Import - the
+prompt to install will look like this:</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" height="198" id="Picture 2027443442" loading="lazy" src="Images/image005.gif" width="529"/></p>
+<details class="accordion accordion--nested embed-accordion"><summary>Video: A Beginner Guide to TEXTMESHPRO (Unity UI Tutorial)</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="video-embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/bR0clpZvjXo" title="Video: A Beginner Guide to TEXTMESHPRO (Unity UI Tutorial)"></iframe>
+<p><a href="https://www.youtube.com/watch?v=bR0clpZvjXo" rel="noopener noreferrer" target="_blank"><span>A Beginner Guide to TEXTMESHPRO (Unity UI Tutorial)</span></a></p>
+</article>
+</div>
+</details>
+<p><span>You can also Import
+Text Mesh Pro Samples to get some extras to work with…but Project will be
+larger as a result….</span></p>
+
+<p align="center" class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/6151dc33cc2786e3b031c583059018ca.png" height="284" id="Picture 2031233086" loading="lazy" src="Images/image006.gif" width="602"/></p>
+<p align="center"><!-- <a href="https://gyazo.com/6151dc33cc2786e3b031c583059018ca" rel="noopener noreferrer" target="_blank">https://gyazo.com/6151dc33cc2786e3b031c583059018ca</a> --></p>
+</li><li><p><span></span><span dir="LTR"></span>Add a Script Machine Component to the canvas</p>
+<ol><li><p><span></span><span></span><span dir="LTR"></span>Make Embed in drop down box</p>
+</li><li><p><span></span><span></span><span dir="LTR"></span>Press edit Graph to display Visual Scripting Edit
+window.</p>
+</li></ol></li><li><p class="image-figure"><span></span><span dir="LTR"></span>Timer: Add variables under the Scene tab in the VS
+edit window for Timer as below (Type in Names first, then + to add):<span class="source-highlight-yellow"><br/>
+</span><img alt="Tutorial screenshot" border="0" height="235" id="image23.png" loading="lazy" src="Images/image007.gif" width="334"/><a href="https://gyazo.com/342b6f2ef881fc55559611d54e560815" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/342b6f2ef881fc55559611d54e560815</span></a></p>
+<p><span class="source-highlight-green">NOTE:
+If you are using the new TextMeshPro Type as below:</span></p>
+<p class="image-figure"><span class="source-highlight-green"><img alt="Tutorial screenshot" border="0" data-full-src="Images/4fd86e74591057b10b43c796ae748c01.png" height="280" id="image5.png" loading="lazy" src="Images/image008.jpg" width="527"/></span></p>
+<p><!-- <a href="https://gyazo.com/4fd86e74591057b10b43c796ae748c01" rel="noopener noreferrer" target="_blank"><span class="source-highlight-green">https://gyazo.com/4fd86e74591057b10b43c796ae748c01</span></a> --><span class="source-highlight-green"> </span></p>
+<p><span class="source-highlight-green">You
+will need to select it as a variable type AND import nodes for Text Mesh Pro
+and Text Mesh Pro UGUI in Project Settings/Visual Scripting/, then click
+Regenerate Nodes – do this by pressing the + button and search and select the
+Text Mesh Pro, Text Mesh Pro UGUI:</span></p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/93db4d8cf71bdcdaa5d3c627005b710b.png" height="291" id="Picture 385070412" loading="lazy" src="Images/image009.gif" width="601"/></p>
+<p><!-- <a href="https://gyazo.com/93db4d8cf71bdcdaa5d3c627005b710b" rel="noopener noreferrer" target="_blank">https://gyazo.com/93db4d8cf71bdcdaa5d3c627005b710b</a> --></p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/348d03c867ccceae3690b89543c28edd.png" height="567" id="image6.png" loading="lazy" src="Images/image010.gif" width="602"/></p>
+<p><!-- <a href="https://gyazo.com/348d03c867ccceae3690b89543c28edd" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/348d03c867ccceae3690b89543c28edd</span></a> --></p>
+<p><span class="source-highlight-yellow">Finally, in the
+same window, expand Type Options and add Text Mesh Pro and Text Mesh Pro UGUI,
+Regenerate Nodes:</span></p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/47c8a369fd06aec34be3d33714f6b4bb.png" height="687" id="image4.png" loading="lazy" src="Images/image011.gif" width="601"/></p>
+<p><!-- <a href="https://gyazo.com/47c8a369fd06aec34be3d33714f6b4bb" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/47c8a369fd06aec34be3d33714f6b4bb</span></a> --></p>
+
+</li><li><p><span></span><span dir="LTR"></span>Select types as Text (or Text Mesh Pro UGUI) and
+Integer, give Integer a starting value of 100</p>
+</li><li><p><span></span><span dir="LTR"></span>Add a Visual Scripting Component to the Timer Text
+Game Object - Embed Option</p>
+</li><li><p><span></span><span dir="LTR"></span>Use the Start Unit in the VS Edit Window</p>
+</li><li><p><span></span><span dir="LTR"></span>Right click, search for and add a Timer Unit</p>
+</li><li><p><span></span><span dir="LTR"></span>Add a Get Variable Unit - Select Scene in Drop
+down, and add Timer_Value variable in variable drop down</p>
+</li><li><p><span></span><span dir="LTR"></span>Wire up Start Unit to ‘Start’ on Timer</p>
+</li><li><p><span></span><span dir="LTR"></span>Add an ‘Integer to String’ Unit, value wired from
+the Tmer Remaining output</p>
+</li><li><p><span></span><span dir="LTR"></span>Get a Text: Set Text Unit and wire the value
+(orange) into the orange value bottom slot in the Text:Set Text</p>
+</li><li><p><span></span><span dir="LTR"></span>Copy and paste the Get Variable Unit, select Timer
+variable in the drop down, and plug this into the Game Object slot on Text:Set
+Text - (You could also select it in the box as seen below)</p>
+</li><li><p><span></span><span dir="LTR"></span>This will provide a decrementing timer from 100</p>
+
+<p>Timer Remaining
+Standard Text:</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/134d768dfed49ef6b389fa9b6909e2c7.png" height="314" id="Picture 523860759" loading="lazy" src="Images/image012.gif" width="601"/><!-- <a href="https://gyazo.com/134d768dfed49ef6b389fa9b6909e2c7" rel="noopener noreferrer" target="_blank">https://gyazo.com/134d768dfed49ef6b389fa9b6909e2c7</a> --></p>
+<p>Timer Remaining %
+Standard Text:</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/864515a25f1339798371c12fc8006c6a.png" height="279" id="Picture 164537704" loading="lazy" src="Images/image013.gif" width="601"/><!-- <a href="https://gyazo.com/864515a25f1339798371c12fc8006c6a" rel="noopener noreferrer" target="_blank">https://gyazo.com/864515a25f1339798371c12fc8006c6a</a> --></p>
+
+
+<p>Text Mesh Pro UGUI: <br/>
+(search for node: “<span>Text Mesh Pro UGUI: Set Text, Sync, Text Input
+Box”)</span><br/>
+                                </p>
+<p>Timer Remaining UGUI
+Text:</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/5270e77f9523bf5a9a951d678e5308c8.png" height="301" id="Picture 633741701" loading="lazy" src="Images/image014.gif" width="601"/><!-- <a href="https://gyazo.com/5270e77f9523bf5a9a951d678e5308c8" rel="noopener noreferrer" target="_blank">https://gyazo.com/5270e77f9523bf5a9a951d678e5308c8</a> --></p>
+<p>Timer Remaining % UGUI
+Text:</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/805cfa56d2a8032ab7bf7806868e63c6.png" height="296" id="Picture 1913785698" loading="lazy" src="Images/image015.gif" width="601"/><!-- <a href="https://gyazo.com/805cfa56d2a8032ab7bf7806868e63c6" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/805cfa56d2a8032ab7bf7806868e63c6</span></a> --></p>
+<details class="accordion accordion--nested embed-accordion"><summary>Video: Build Text Mesh Pro UI and Set Text in Unity</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="video-embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/BNgWV8SdVAQ" title="Video: Build Text Mesh Pro UI and Set Text in Unity"></iframe>
+<p><a href="https://www.youtube.com/watch?v=BNgWV8SdVAQ" rel="noopener noreferrer" target="_blank"><span class="source-highlight-lime">Build Text Mesh Pro UI and Set Text in Unity</span></a></p>
+</article>
+</div>
+</details>
+
+
+
+
+</li></ol></li>
+</ol></div></details></div>
+</details>
+<details class="accordion"><summary>Tutorial 8 02 - Mixamo Prefab and Animations</summary>
+<div class="accordion-body">
+<details class="accordion accordion--nested embed-accordion"><summary>Video: Tutorial 7 01a</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="video-embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/8tEZM7CLKOc" title="Video: Tutorial 7 01a"></iframe>
+<p><a href="https://youtu.be/8tEZM7CLKOc" rel="noopener noreferrer" target="_blank"><span>Tutorial 7 01a</span><span><br/>
+</span></a></p>
+</article>
+</div>
+</details>
+<details class="accordion accordion--nested embed-accordion"><summary>Video: Tutorial 7 01b</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="video-embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/VLy6U2edJ30" title="Video: Tutorial 7 01b"></iframe>
+<p><a href="https://youtu.be/VLy6U2edJ30" rel="noopener noreferrer" target="_blank"><span class="source-highlight-lime">Tutorial 7 01b</span></a></p>
+</article>
+</div>
+</details>
+<p><b><u>Tutorial 8 02 – Mixamo Prefab and Animations - Annie
+Sitting in Chair Asset</u></b><br/>
+Whole process for matching sit animation to chair(old,but valid)): Unity Import (old, but valid): </p>
+<ol><li><p><span></span><span dir="LTR"></span>Import Café  - comes with chair object</p>
+</li><li><p><span></span><span dir="LTR"></span>Import Materials and Textures in Inspector, make
+folders</p>
+</li><li><p><span></span><span dir="LTR"></span>Drag other images into textures - drag and drop for
+cafe sign, posters, and iPad Screen</p>
+</li><li><p><span></span><span dir="LTR"></span>Add Collision to Stairs</p>
+<ol><li><p><span></span><span dir="LTR"></span>Select pCube25 and pCube26</p>
+</li><li><p><span></span><span dir="LTR"></span>Add box colliders to each</p>
+</li><li><p><span></span><span dir="LTR"></span>Test with FPC that you can go up stairs</p>
+</li><li><p><span></span><span dir="LTR"></span>Add box collider to pCube 41 - test the lip to the
+floor from stairs and adjust as needed</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/fee17854e096484e3725ff1bcc7e031a.png" height="205" id="image13.png" loading="lazy" src="Images/image016.gif" width="602"/></p>
+<p><!-- <a href="https://gyazo.com/fee17854e096484e3725ff1bcc7e031a" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/fee17854e096484e3725ff1bcc7e031a</span></a> --></p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/8384b1139645fa7be454560530d15cc9.png" height="209" id="image14.png" loading="lazy" src="Images/image017.gif" width="602"/></p>
+<p><!-- <a href="https://gyazo.com/8384b1139645fa7be454560530d15cc9" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/8384b1139645fa7be454560530d15cc9</span></a> --></p>
+</li></ol></li><li><p><span></span><span dir="LTR"></span><span>Download Chair Asset or
+use one in Cafe model import</span></p>
+<ol><li><p><span></span><span dir="LTR"></span>if extra chair used - <span>Check
+scaling and pivots in Motionbuilder or 3D package of choice</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>Drag into Unity</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>Check scaling and pivots
+in Unity</span></p>
+</li></ol></li><li><p><span></span><span dir="LTR"></span>Find Chair in Cafe hierarchy</p>
+<ol><li><p><span></span><span dir="LTR"></span>You will see that you cannot adjust this, as it is
+part of the Cafe Prefab</p>
+</li><li><p><span></span><span dir="LTR"></span>It does not act as a proper prefab though, as it is
+legacy</p>
+</li><li><p><span></span><span dir="LTR"></span>For now, copy and paste the chair model into the
+Hierarchy</p>
+</li><li><p><span></span><span dir="LTR"></span>Deactivate the Chair in the Cafe</p>
+</li></ol></li><li><p><span></span><span dir="LTR"></span><span>Download </span>Fuse
+Annie Mixamo Tpose.fbx and Sitting Loop Anims.zip <span>from
+BB Assets for week 0</span>8</p>
+</li><li><p><span></span><span dir="LTR"></span>Y<span>ou could also download
+the same from Mixamo, as before:</span></p>
+<ol><li><p><span></span><span dir="LTR"></span><span>Use </span>“<span>Unity for fbx</span>”<span> setting in
+Mixamo download, NOT </span>“<span>FBX</span>”</p>
+</li><li><p><span></span><span dir="LTR"></span><span>Download </span>character<span> with skin, animation without skin</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>30 fps</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>No animation compression</span></p>
+</li></ol></li><li><p><span></span><span dir="LTR"></span><span>Bring </span>Annie<span> </span>Tpose <span>fbx into Unity
+(drag to Project window)</span></p>
+</li><li><p><span></span><span dir="LTR"></span>In Inspector with Annie selected in project:</p>
+<ol><li><p><span></span><span dir="LTR"></span>Use external Material (Legacy)</p>
+</li><li><p><span></span><span dir="LTR"></span>Import Textures</p>
+</li><li><p><span></span><span dir="LTR"></span>Select and <span>Change
+Materials to Opaque</span></p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/43638a90cc7433e74e9ba773c246e937.png" height="882" id="image38.png" loading="lazy" src="Images/image018.gif" width="421"/></p>
+<p><!-- <a href="https://gyazo.com/43638a90cc7433e74e9ba773c246e937" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/43638a90cc7433e74e9ba773c246e937</span></a> --></p>
+
+</li></ol></li><li><p><span></span><span dir="LTR"></span><span>Quick Fix for Eyelashes</span></p>
+<ol><li><p><span></span><span dir="LTR"></span>Create<span> Diffuse material -
+Transparent</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>Select default model in </span>Annie<span> (eyelashes)</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>Drag material into
+eyelash model</span></p>
+</li><li><p><span></span><span dir="LTR"></span>Or just hide eyelashes (untick active box)</p>
+</li></ol></li><li><p><span></span><span dir="LTR"></span>Scale Annie</p>
+<ol><li><p><span></span><span dir="LTR"></span>ONLY in Project window in Model tab in Inspector</p>
+</li><li><p><span></span><span dir="LTR"></span>Scale to 1.5 - <span class="source-highlight-yellow">Note,
+you should scale down assets, not scale up diners</span>.</p>
+</li><li><p><span class="source-highlight-yellow"><span></span></span><span dir="LTR"></span><span class="source-highlight-yellow">Scale character
+back to 1.0, and scale assets instead.</span></p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/7c85b762ae51065668da2d8ecdfe15eb.png" height="632" id="image2.png" loading="lazy" src="Images/image019.gif" width="601"/></p>
+<p><!-- <a href="https://gyazo.com/7c85b762ae51065668da2d8ecdfe15eb" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/7c85b762ae51065668da2d8ecdfe15eb</span></a> --></p>
+</li><li><p><span></span><span dir="LTR"></span>Adjust Annies Tpose to have a Humanoid Skeleton Rig</p>
+</li><li><p><span></span><span dir="LTR"></span>Adjust Annies Animation to have Compression off,
+and Body Orientation baked into the Pose ticked.</p>
+</li><li><p><span></span><span dir="LTR"></span>Root Motion Node is None if there is no Control Rig
+on a Mixamo import </p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/d380ea22ceb6c2e7cc460f9a21f16178.png" height="848" id="image3.png" loading="lazy" src="Images/image020.gif" width="602"/></p>
+<p><!-- <a href="https://gyazo.com/d380ea22ceb6c2e7cc460f9a21f16178" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/d380ea22ceb6c2e7cc460f9a21f16178</span></a> --></p>
+
+
+</li></ol></li><li><p><span></span><span dir="LTR"></span><span>Create Animator
+Controller for </span>Annie</p>
+</li><li><p><span><span></span></span><span dir="LTR"></span><span>Add Sitting Loop Anims (Clip
+Burger, Drink, Fries Loops)</span></p>
+<ol><li><p><span></span><span dir="LTR"></span>Drag clips into Project window and make folder</p>
+</li><li><p><span></span><span dir="LTR"></span><span>Select Desired Fbx Clip
+in Project (Expand to select animation)</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>In Inspector, select Edit
+Button top Right</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>Select Middle “Rig” tab
+in inspector</span></p>
+<ol><li><p><span></span><span></span><span dir="LTR"></span><span>Animation Type – Humanoid</span></p>
+</li><li><p><b><i><span><span></span><span></span></span></i></b><span dir="LTR"></span><b><i><span>Avatar
+Definition – </span>Create from this model</i></b></p>
+</li></ol></li><li><p><span></span><span dir="LTR"></span><span>Select Right “Animations”
+tab in Inspector</span></p>
+<ol><li><p><span></span><span></span><span dir="LTR"></span><span>Top: Anim. Compression –
+Off</span></p>
+</li><li><p><span><span></span><span></span></span><span dir="LTR"></span><span>Bottom:
+Motion/Root Motion Node – Root Transform</span></p>
+</li></ol></li><li><p><b><i><span><span></span></span></i></b><span dir="LTR"></span><b><i><span>Repeat
+for all clips</span></i></b></p>
+<ol><li><p><span></span><span></span><span dir="LTR"></span><span>Referencing this Avatar</span></p>
+</li><li><p><span></span><span></span><span dir="LTR"></span><span>Rename as needed</span></p>
+</li><li><p><span></span><span></span><span dir="LTR"></span><span>Loop as needed.</span></p>
+</li></ol></li></ol></li><li><p><span></span><span dir="LTR"></span><span>Drag Sitting animation
+into Animator window (start state)</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>Test Playback</span></p>
+</li><li><p><span></span><span dir="LTR"></span><span>Position, rotate and
+scale chair as needed to fit </span>Annie</p>
+</li><li><p><span></span><span dir="LTR"></span>Make Triggers for Fries, Drink, and Burger:</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" height="321" id="image37.png" loading="lazy" src="Images/image021.gif" width="602"/></p>
+</li><li><p><span></span><span dir="LTR"></span>Place Finished Annie in Hierarchy</p>
+</li><li><p><span></span><span dir="LTR"></span>Drag Annie from Hierarchy to Project folder - This
+creates a Prefab of Annie</p>
+</li><li><p><span></span><span dir="LTR"></span>Make a new Prefab folder in Project window to store
+the Annie Prefab</p>
+
+
+
+
+
+
+</li></ol></div>
+</details>
+<details class="accordion"><summary>Tutorial 8 03 - VS - Game Manager</summary>
+<div class="accordion-body">
+<p><b><u>Tutorial 8 03 – VS – Game Manager</u></b></p>
+<ol><li><p>Make and empty Game Object and
+add a VS Embedded Script Graph (to access Scene Variables):</p>
+<p>This serves to enable a script to
+manage some basic scene functions. The Game object is blank, and just acts as a
+host for the Visual Scripting to run:</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/6e3ea42da0dd9b63b9851f408c1ba428.png" height="584" id="Picture 172327574" loading="lazy" src="Images/image022.gif" width="601"/><!-- <a href="https://gyazo.com/6e3ea42da0dd9b63b9851f408c1ba428" rel="noopener noreferrer" target="_blank">https://gyazo.com/6e3ea42da0dd9b63b9851f408c1ba428</a> --></p>
+<p>The Visual Scripting looks as follows:</p>
+<p><!-- <a href="https://gyazo.com/870c2deb863d4183530f4b994a4ef2f0" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/870c2deb863d4183530f4b994a4ef2f0</span></a> --><span> </span></p>
+<p align="center" class="image-figure"><span><img alt="Tutorial screenshot" border="0" data-full-src="Images/870c2deb863d4183530f4b994a4ef2f0.png" height="633" id="image19.png" loading="lazy" src="Images/image023.jpg" width="602"/></span></p>
+</li><li><p>FPC Start Disable -  This
+toggles the FPC on and off with the Start Button</p>
+<ol><li><p><span></span><span dir="LTR"></span>Right click and create Game Object Unit</p>
+</li><li><p><span></span><span dir="LTR"></span>Get First Person Controller Literal (type in First,
+select FPC, select literal)</p>
+</li><li><p><span></span><span dir="LTR"></span>Drag in Player Capsule to box or select via circle</p>
+</li><li><p><i><span></span></i><span dir="LTR"></span><i>OR just drag in Player Capsule from
+Hierarchy (no FPC Script)</i></p>
+</li><li><p><span></span><span dir="LTR"></span>Right click and create Game Object Unit</p>
+</li><li><p><span></span><span dir="LTR"></span>search for Game Object Set Active (value) and
+accept</p>
+</li><li><p><span></span><span dir="LTR"></span>wire up Start to GO Set Active, and FPC PC to GO
+Set Active</p>
+</li><li><p><span></span><span dir="LTR"></span>Keep Value unticked (off)</p>
+</li><li><p><span></span><span dir="LTR"></span>CTRL-LMB to create a bounding box around elements,
+rename to FPC Start Disable</p>
+</li></ol></li><li><p>FPC Start button enable</p>
+<ol><li><p><span></span><span dir="LTR"></span>Create a UI Canvas and a button - keep it screen
+space overlay</p>
+</li><li><p><span></span><span dir="LTR"></span>Edit button text to say Start</p>
+</li><li><p><span></span><span dir="LTR"></span>Use the same process above to create a GameObject
+in the same VS window, and drag in the start button to the box</p>
+</li><li><p><span></span><span dir="LTR"></span>Right click and search for a On Button Click event,
+Game Object Set Active, and copy paste some elements from above to wire up a
+sequence that when the start button is pressed, the:</p>
+<ol><li><p><span></span><span></span><span dir="LTR"></span>Start button is made inactive (disappears- unticked
+value)</p>
+</li><li><p><span></span><span></span><span dir="LTR"></span>FOC PC is made active (value is ticked)</p>
+</li></ol></li></ol></li><li><p>Toggle iPad</p>
+<ol><li><p><span></span><span dir="LTR"></span>Use the provided Update event</p>
+</li><li><p><span></span><span dir="LTR"></span>drag the iPadcobject from hierarchy into the script</p>
+</li><li><p><span></span><span dir="LTR"></span>Game Object: Get Active Self</p>
+</li><li><p><span></span><span dir="LTR"></span>Negate</p>
+</li><li><p><span></span><span dir="LTR"></span>Game Object: Set Active</p>
+
+<p><i>Option with
+Just Player Capsule:</i></p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/ad7aa27294cadd8b1faec777586f7740.png" height="590" id="image9.png" loading="lazy" src="Images/image024.gif" width="602"/></p>
+<p><!-- <a href="https://gyazo.com/ad7aa27294cadd8b1faec777586f7740" rel="noopener noreferrer" target="_blank"><span lang="ES">https://gyazo.com/ad7aa27294cadd8b1faec777586f7740</span></a> --></p>
+
+
+
+
+
+
+
+
+
+</li></ol></li></ol></div>
+</details>
+<details class="accordion"><summary>Tutorial 8 04 - VS - iPad Diner UI</summary>
+<div class="accordion-body">
+<p><b><u><span lang="ES">Tutorial 8 04 – VS – iPad Diner UI</span></u></b></p>
+<ol start="1" type="1">
+<li>On iPad Canvas, Create a Button
+     to Spawn a Diner - move this to the side of the existing timer from above</li>
+<li>change the text below the button
+     object to “Diner 0”</li>
+<li>On iPad Canvas, Create a <b>Visual Script Machine component
+     </b>and select <b>Embed</b>. We will be making the following Scene
+     Variables and Visual Script:</li>
+</ol>
+<p align="center" class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/3f44e72da9f0a1d3e346d19cf0bc094d.png" height="389" id="Picture 1483281490" loading="lazy" src="Images/image025.gif" width="601"/></p>
+<p align="center"><!-- <a href="https://gyazo.com/3f44e72da9f0a1d3e346d19cf0bc094d" rel="noopener noreferrer" target="_blank">https://gyazo.com/3f44e72da9f0a1d3e346d19cf0bc094d</a> --></p>
+<p align="center" class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/534b30098f891285465053c4763b5ecc.png" height="392" id="Picture 189418525" loading="lazy" src="Images/image026.gif" width="600"/></p>
+<p align="center"><!-- <a href="https://gyazo.com/534b30098f891285465053c4763b5ecc" rel="noopener noreferrer" target="_blank">https://gyazo.com/534b30098f891285465053c4763b5ecc</a> --></p>
+<p align="center"> </p>
+<ol start="4" type="1">
+<li>Create <b>Scene Variables</b> of
+     the following type and name:<ol start="1" type="a">
+<li><b>List of Game Object:
+      DinerList </b>(make 4 entries, but leave blank)</li>
+<li><b>Integer: DinerListIndex </b>(leave
+      as 0)</li>
+<li><span class="source-highlight-yellow">List of String: OrderList (make 3 entries, but
+      leave blank – to be used later)</span></li>
+<li><b><span class="source-highlight-yellow">Boolean: OrderBool</span></b><span class="source-highlight-yellow"> (Leave unticked)</span></li>
+<li><b><span class="source-highlight-yellow">GameObject: MainCamera</span></b><span class="source-highlight-yellow"> (Drag in Main Camera here)</span></li>
+</ol></li>
+<li>We will use the above in
+     creating and managing a List of Diner Prefabs</li>
+<li>In the Visual Scripting Graph
+     Edit window, create an <b>On Button Click node</b>, and Drag in the <b>Diner
+     0 button</b> above</li>
+<li>Get a <b>Set Variable Node</b>,
+     select <b>DinerListIndex </b>in the drop down box</li>
+<li>get an <b>Integer Literal Unit
+     Node</b>, type in 0, and wire up this value to the bottom link in the <b>Set
+     Variable Node</b></li>
+<li>We will Instantiate the Diner
+     prefab now: Get a <b>Game Object Instantiate Node,</b> and drag the Diner
+     prefab from the Project window into the box</li>
+<li>For position and rotation, place
+     an empty game object on the floor below the chair to spawn onto</li>
+<li>Get a <b>Game Object Node</b> in
+     the VS Edit Graph Window, select the Empty Object for Pos and Rot</li>
+<li>Right click in the VS Script
+     Graph edit window and get <b>Transform:Get Position</b> and <b>Transform:Get
+     Rotation Nodes</b></li>
+<li>Plug the Empty object <b>Game
+     Object Node</b> into each of these inputs</li>
+<li>Wire the outputs to the <b>Game
+     Object Instantiate Node</b></li>
+<li>Test it now.</li>
+<li>If working, finish up by getting
+     a <b>Node</b> for <b>List: Insert Item</b></li>
+<li>plug in the green continue arrow
+     from <b>Instantiate</b>, and the <b>Game Object</b> to the Item slot in
+     The <b>List Insert Item Node</b></li>
+<li>Make a new <b>Get Variable Node</b>,
+     and select the <b>Diner List Variable </b>from the drop down box. Plug
+     this into the <b>List slot</b> in the <b>List Insert Item Node</b></li>
+<li>You can add an optional <b>Debug log Node a</b>nd <b>string</b>
+     after this to check success.</li>
+</ol>
+<p><b><span class="source-highlight-green">Update: Spawn Diners via Seat Table button
+(Includes diner IDs and display of IDs, NOTE: DINER IDs IS EXTRA WORK)</span></b></p>
+<p><b><span class="source-highlight-green">iPad Canvas Scripts:</span></b></p>
+<p><b><u><span class="source-highlight-green">A C# dinerArray script (on the canvas) will
+seat diner prefabs by clicking the "Seat Table" button up to 3 times.
+</span></u></b><u><span class="source-highlight-green"><br/>
+on iPad Model/Screen Buttons/Canvas/GUI_Buttons Visual Script</span></u></p>
+<p class="image-figure"><u><span class="source-highlight-green"><img alt="Tutorial screenshot" border="0" data-full-src="Images/35544b189db59c842d92dc479b62d7d6.png" height="450" id="image12.png" loading="lazy" src="Images/image027.gif" width="482"/></span></u></p>
+<p><!-- <a href="https://gyazo.com/35544b189db59c842d92dc479b62d7d6" rel="noopener noreferrer" target="_blank"><span class="source-highlight-green">https://gyazo.com/35544b189db59c842d92dc479b62d7d6</span></a> --></p>
+<p class="image-figure"><u><span class="source-highlight-green"><img alt="Tutorial screenshot" border="0" data-full-src="Images/3d5ce711c5fb781da20dd086bbb42aa6.png" height="326" id="image15.png" loading="lazy" src="Images/image028.gif" width="418"/></span></u></p>
+<p><!-- <a href="https://gyazo.com/3d5ce711c5fb781da20dd086bbb42aa6" rel="noopener noreferrer" target="_blank"><span class="source-highlight-green">https://gyazo.com/3d5ce711c5fb781da20dd086bbb42aa6</span></a> --></p>
+<p>You can populate the array with Prefab diners as
+above...</p>
+<p>Inside your visual scripting, right click anywhere and
+type in “Diner Array”. You’ll get these options:</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/e8deb42763ad8bfdbc539591f1753fe1.png" height="229" id="Picture 224712797" loading="lazy" src="Images/image029.jpg" width="346"/></p>
+<p><!-- <a href="https://gyazo.com/e8deb42763ad8bfdbc539591f1753fe1" rel="noopener noreferrer" target="_blank">https://gyazo.com/e8deb42763ad8bfdbc539591f1753fe1</a> --></p>
+<p>Select the second option down: “Expose Diner Array” and
+you will get the entire script open and exposed (and the name suggests) for us
+to utilize in our script. </p>
+<p><span class="source-highlight-yellow">Before this works, you
+will probably need to add the Diner Array in Project/Settings/Visual
+Scripting/Type Options – press + at the end and type in your “diner Array”:</span></p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/fb9ca1680c3f8927f7f9ffb25da3ad50.png" height="291" id="Picture 1791167357" loading="lazy" src="Images/image030.gif" width="601"/></p>
+<p><!-- <a href="https://gyazo.com/fb9ca1680c3f8927f7f9ffb25da3ad50" rel="noopener noreferrer" target="_blank">https://gyazo.com/fb9ca1680c3f8927f7f9ffb25da3ad50</a> --></p>
+<p>You’ll need to link the public arrays in this script
+into your <b>visual script graph</b> <i>on the <b>iPad Canvas Game Object</b></i>,
+at the start as shown below: <span class="source-highlight-yellow">(Add Inputs Node
+is “Add (in Math/Generic)”)...</span></p>
+<p class="image-figure"><span class="source-highlight-green"><img alt="Tutorial screenshot" border="0" data-full-src="Images/3aa739fc8b3be703e1a6c0e66229c485.png" height="231" id="image10.png" loading="lazy" src="Images/image031.jpg" width="602"/></span></p>
+<p><!-- <a href="https://gyazo.com/3aa739fc8b3be703e1a6c0e66229c485" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/3aa739fc8b3be703e1a6c0e66229c485</span></a> --></p>
+<p><b><u><span class="source-highlight-green">Individual diner IDs can be displayed on an
+iPad text display when Diner ID button is clicked in Diner Prefab UI  </span></u></b><u><span class="source-highlight-green">-
+Shown </span></u><span class="source-highlight-green">on iPad Model/Screen Buttons/Canvas/Feedback GUI Visual
+Script</span></p>
+</div>
+</details>
+<details class="accordion"><summary>Tutorial 08 05L Diner ID Extra</summary>
+<div class="accordion-body">
+<p><b><i><u><span class="source-highlight-yellow">Note: This is after you set up the Diner Prefab canvas
+in step 09 01 below</span></u></i></b><b><u><span>.</span></u></b></p>
+<p><b><span class="source-highlight-green">Diner Prefab Canvas Visual Script:</span></b></p>
+<p><b><u><span class="source-highlight-green">The diners are given IDs based on the array
+index, and these are displayed in their Canvas UI Visual Script </span></u></b></p>
+<p class="image-figure"><u><span class="source-highlight-green"><img alt="Tutorial screenshot" border="0" data-full-src="Images/ec481bbae68ad04800afda488f7fb956.png" height="139" loading="lazy" src="Images/image032.jpg" width="602"/></span></u></p>
+<p><!-- <a href="https://gyazo.com/ec481bbae68ad04800afda488f7fb956" rel="noopener noreferrer" target="_blank"><span class="source-highlight-green">https://gyazo.com/ec481bbae68ad04800afda488f7fb956</span></a> --></p>
+<p><span class="source-highlight-green"> </span></p>
+<p><b><u><span class="source-highlight-green">Individual diner IDs can be displayed on an
+iPad text display when Diner ID button is clicked in Diner Prefab UI.</span></u></b><u><span class="source-highlight-green"><br/>
+on Diner prefab Canvas Visual Script</span></u></p>
+<p class="image-figure"><span class="source-highlight-green"><img alt="Tutorial screenshot" border="0" data-full-src="Images/e88c172da48315c39dc809590a872841.png" height="381" id="image8.png" loading="lazy" src="Images/image033.jpg" width="602"/></span></p>
+<p><!-- <a href="https://gyazo.com/e88c172da48315c39dc809590a872841" rel="noopener noreferrer" target="_blank"><span class="source-highlight-green">https://gyazo.com/e88c172da48315c39dc809590a872841</span></a> --></p>
+<p><span class="source-highlight-green">on iPad Model/Screen Buttons/Canvas/Feedback
+GUI Visual Script</span></p>
+<p class="image-figure"><span class="source-highlight-green"><img alt="Tutorial screenshot" border="0" data-full-src="Images/d4b52d1d05a30cab128e29839c5f5825.png" height="249" id="image7.png" loading="lazy" src="Images/image034.jpg" width="601"/></span></p>
+<p><!-- <a href="https://gyazo.com/d4b52d1d05a30cab128e29839c5f5825" rel="noopener noreferrer" target="_blank"><span class="source-highlight-green">https://gyazo.com/d4b52d1d05a30cab128e29839c5f5825</span></a> --></p>
+<p><span class="source-highlight-green"> </span></p>
+</div>
+</details>
+<details class="accordion"><summary>Tutorial 09 01 - VS - Diner Prefab VS and UI</summary>
+<div class="accordion-body">
+<p><b><u>Tutorial 09 01– VS – Diner Prefab VS and UI</u></b></p>
+<ol start="1" type="1">
+<li>Select the Annie Diner Prefab
+     and open in scene</li>
+<li>Create a UI WorldSpace Canvas
+     under the Annie root</li>
+<li>Create Dialogue, Order, Deliver
+     and Payment UI buttons</li>
+<li>Create UI Text for DinerID,
+     Diner ID, Timer, Timer Value, and Dialogue</li>
+<li>Arrange around head, and put
+     canvas with head in middle</li>
+<li>Other text and buttons can come later</li>
+</ol>
+<p class="image-figure"><u><img alt="Tutorial screenshot" border="0" height="281" id="image22.png" loading="lazy" src="Images/image035.jpg" width="602"/></u></p>
+<ol start="7" type="1">
+<li>Make a visual script graph
+     (embedded) on the Canvas</li>
+<li>The first thing this needs is a camera to look into the
+     Canvas and see the buttons via gazecasting. To do that create the
+     following in the Canvas Script:</li>
+</ol>
+<p><!-- <a href="https://gyazo.com/f1398bff89e8e6442e7abb952449513a" rel="noopener noreferrer" target="_blank"><span>Script Graph (gyazo.com)</span></a> --> Script Graph (gyazo.com)</p>
+<p class="image-figure"><u><img alt="Tutorial screenshot" border="0" data-full-src="Images/f1398bff89e8e6442e7abb952449513a.png" height="259" id="image18.png" loading="lazy" src="Images/image036.jpg" width="384"/></u></p>
+<ol start="9" type="1">
+<li>Select Canvas from the dropdown,
+     and Camera Get Main from Unit search</li>
+<li>To implement the Diner ID, use
+     the following script:</li>
+<li><u><span>The diners are given IDs based on the array index, and
+     these are displayed in their UI – This is as set up above in the iPad
+     Canvas and C# Array</span></u></li>
+</ol>
+<p align="center" class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/ec481bbae68ad04800afda488f7fb956.png" height="139" id="image20.png" loading="lazy" src="Images/image037.jpg" width="602"/></p>
+<p align="center"><!-- <a href="https://gyazo.com/ec481bbae68ad04800afda488f7fb956" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/ec481bbae68ad04800afda488f7fb956</span></a> --></p>
+<ol start="12" type="1">
+<li>You can make an Elapsed timer as before (But use <b>Elapsed%</b>
+     and use a high upper bound for the OrderWaitTimer variable value like
+     1000):</li>
+</ol>
+<p class="image-figure"><u><img alt="Tutorial screenshot" border="0" data-full-src="Images/f1bc16d7d4e19f2f941e973ef5bb7988.png" height="288" id="image1.png" loading="lazy" src="Images/image038.gif" width="602"/></u></p>
+<p><!-- <a href="https://gyazo.com/f1bc16d7d4e19f2f941e973ef5bb7988" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/f1bc16d7d4e19f2f941e973ef5bb7988</span></a> --></p>
+<p><u><span> </span></u></p>
+<ol start="13" type="1">
+<li>OrderWaitTimer is created as an
+     object variable with a value you prefer - try 1000</li>
+<li>Your Dialogue and Animation Trigger is as done in CW1: </li>
+</ol>
+<p><!-- <a href="https://gyazo.com/756f793998be408935fe0138391a4887" rel="noopener noreferrer" target="_blank"><span>Script Graph (gyazo.com)</span></a> --> Script Graph (gyazo.com)</p>
+<p class="image-figure"><u><img alt="Tutorial screenshot" border="0" data-full-src="Images/756f793998be408935fe0138391a4887.png" height="177" id="image25.png" loading="lazy" src="Images/image039.jpg" width="602"/></u></p>
+<ol start="15" type="1">
+<li>For the Order button, create a Scene OrderBoolean called
+     OrderBool and use this to turn it on</li>
+</ol>
+<p><!-- <a href="https://gyazo.com/3a51587bcefd126b6df9d7ac526b6da5" rel="noopener noreferrer" target="_blank"><span>Script Graph (gyazo.com)</span></a> --> Script Graph (gyazo.com)</p>
+<p class="image-figure"><u><img alt="Tutorial screenshot" border="0" data-full-src="Images/3a51587bcefd126b6df9d7ac526b6da5.png" height="384" id="image24.png" loading="lazy" src="Images/image040.jpg" width="602"/></u></p>
+<ol start="16" type="1">
+<li>Next we must implement the OrderBool in the main scene to
+     trigger a burger cook and spawn.</li>
+</ol>
+</div>
+</details>
+<details class="accordion"><summary>Tutorial 09 02 - VS - Diner Order and Burger Cook and Spawn</summary>
+<div class="accordion-body">
+<p><b><u>Tutorial 09 02– VS – Diner Order and Burger Cook and
+Spawn</u></b></p>
+<ol start="1" type="1">
+<li>Create a UI panel (organises Text and Buttons) on the iPad
+     that will hold Kitchen UI Text Information - I’ve named mine Kitchen GUI.</li>
+</ol>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" height="291" id="image26.png" loading="lazy" src="Images/image041.gif" width="315"/></p>
+<p><a href="https://gyazo.com/37792e99368f2fcce55d18d3525e7a30" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/37792e99368f2fcce55d18d3525e7a30</span></a></p>
+<ol start="2" type="1">
+<li>Create and place a UI text and
+     call it “Text Burger Cook Timer”</li>
+<li>Create Scene variables for CookBurger (Boolean) and
+     CookTimer Bool (Boolean)</li>
+</ol>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" height="342" id="image30.png" loading="lazy" src="Images/image042.gif" width="311"/></p>
+<p><a href="https://gyazo.com/b9b0e5d8588b595911f5727b2a2992a6" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/b9b0e5d8588b595911f5727b2a2992a6</span></a></p>
+<ol start="4" type="1">
+<li>You already have the Scene Variable for Order Boolean
+     (Above)</li>
+</ol>
+<p><!-- <a href="https://gyazo.com/f6456f72819b1713163fb7f1fa1837a9" rel="noopener noreferrer" target="_blank"><span>Script Graph (gyazo.com)</span></a> --> Script Graph (gyazo.com)</p>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" data-full-src="Images/f6456f72819b1713163fb7f1fa1837a9.png" height="285" id="image27.png" loading="lazy" src="Images/image043.jpg" width="601"/></p>
+<ol start="5" type="1">
+<li>Create a Visual Script
+     (embedded) for the Kitchen GUI Panel, and use the Update Unit to link to
+     an If Unit - Plug the Scene:OrderBool into this - this checks if the Diner
+     order button is pressed.</li>
+<li>If true, this passes to a Set
+     Scene Variable for the CookBurger (boolean set to true), then the
+     CookTimerBool(Boolean set to true), Then the Scene Order Boolean is
+     switched back to false, ready for the next order. Group and name this with
+     the Control-LMB-drag to make a box</li>
+<li>Next is the Cook Timer (on the same Visual Script Graph):</li>
+</ol>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" height="297" id="image33.png" loading="lazy" src="Images/image044.gif" width="602"/></p>
+<p><a href="https://gyazo.com/545fef560828dd0a2445f937c21efa33" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/545fef560828dd0a2445f937c21efa33</span></a></p>
+<ol start="8" type="1">
+<li>Set up the timer similar to
+     before, but have it link Remaining% to the Multiply function. Variables
+     used are the CookTimerBool (switched to true above to trigger the timer),
+     Cook Timer(Integer set to 5), and TextBurgerCookTimer for the live
+     readout. There is also a debug log that ticks down with messages.</li>
+<li>After Set Text, you are sent to the Spawn Burger section
+     as below:</li>
+</ol>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" height="238" id="image34.png" loading="lazy" src="Images/image045.gif" width="602"/></p>
+<p><a href="https://gyazo.com/49d6d1996e0193b7e96ec3144edc3e5f" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/49d6d1996e0193b7e96ec3144edc3e5f</span></a></p>
+<ol start="10" type="1">
+<li>For this you need a scene
+     BurgerUpBool(Boolean), a burger prefab (a cube will do for now), and an
+     empty game object placed where you want the burger to be spawned in the
+     scene.</li>
+<li>an If unit comes after the Set
+     Text. All this runs off of the Update unit, running the timer, and spawns
+     whenever the timer is triggered and runs down (simulating a burger cook
+     time).</li>
+<li>The If statement checks that the current CookTimer value
+     is less than or equal to zero. To do this, it must get the value as it
+     comes out of the Multiply Unit:</li>
+</ol>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" height="431" id="image31.png" loading="lazy" src="Images/image046.gif" width="601"/></p>
+<p><a href="https://gyazo.com/2f7a9f3901c4267d746a3b362e720989" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/2f7a9f3901c4267d746a3b362e720989</span></a></p>
+<ol start="13" type="1">
+<li>If the timer gets to 0, the If
+     Unit moves on to the Set Scene Variable to make the BurgerUp Bool(Boolean)
+     True. This may be used later for notices.</li>
+<li>This Passes through to an Instantiate unit, with the
+     burger prefab selected, and the Burger Position Get Rotation and Get
+     Position Plugged in for Spawn location:</li>
+</ol>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" height="408" id="image32.png" loading="lazy" src="Images/image047.gif" width="602"/></p>
+<p><a href="https://gyazo.com/1bfa7c6fc1eddcc961552249c83a926c" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/1bfa7c6fc1eddcc961552249c83a926c</span></a></p>
+<ol start="15" type="1">
+<li>Now the burger is spawned, we just tidy up the Boolean
+     variables to get ready  for the next burger:</li>
+</ol>
+<p class="image-figure"><img alt="Tutorial screenshot" border="0" height="345" id="image36.png" loading="lazy" src="Images/image048.gif" width="551"/></p>
+<p><a href="https://gyazo.com/206deba05081116199184220a5548a39" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/206deba05081116199184220a5548a39</span></a></p>
+<p> </p>
+<p><b><u>Extra:</u></b></p>
+<p><i>Thinking forward to multiple Diner work, we can start to
+add other characters to the diner list: Hard coded Indexes...</i></p>
+<p class="image-figure"><b><u><img alt="Tutorial screenshot" border="0" height="523" id="image35.png" loading="lazy" src="Images/image049.gif" width="602"/></u></b></p>
+<p><a href="https://gyazo.com/678b49983bfddfbbdc916cf978cde0d3" rel="noopener noreferrer" target="_blank"><b><span lang="FR">https://gyazo.com/678b49983bfddfbbdc916cf978cde0d3</span></b></a></p>
+<p>C# Array for Diners</p>
+<p class="image-figure"><!-- <a href="https://gyazo.com/fb027db4e39bcb0ffabc17629d62ceab" rel="noopener noreferrer" target="_blank"><img alt="Gyazo screenshot" border="0" loading="lazy" src="https://i.gyazo.com/fb027db4e39bcb0ffabc17629d62ceab.png"/></a> -->
+<img alt="Gyazo screenshot" border="0" loading="lazy" src="Images/fb027db4e39bcb0ffabc17629d62ceab.png"/></p>
+<p><!-- <a href="https://gyazo.com/fb027db4e39bcb0ffabc17629d62ceab" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/fb027db4e39bcb0ffabc17629d62ceab</span></a> --></p>
+<p>C# Array in Game Object</p>
+<p class="image-figure"><!-- <a href="https://gyazo.com/bf3f513fc776d78bafdf57b8e3886426" rel="noopener noreferrer" target="_blank"><img alt="Gyazo screenshot" border="0" loading="lazy" src="https://i.gyazo.com/bf3f513fc776d78bafdf57b8e3886426.png"/></a> -->
+<img alt="Gyazo screenshot" border="0" loading="lazy" src="Images/bf3f513fc776d78bafdf57b8e3886426.png"/></p>
+<p><!-- <a href="https://gyazo.com/bf3f513fc776d78bafdf57b8e3886426" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/bf3f513fc776d78bafdf57b8e3886426</span></a> --></p>
+<p>C# Array in Visual Script: This one spawns, then increments counter to spawn the next - you could randomise...</p>
+<p class="image-figure"><!-- <a href="https://gyazo.com/7346907d127c85287f2b548b5eabe417" rel="noopener noreferrer" target="_blank"><img alt="Gyazo screenshot" border="0" loading="lazy" src="https://i.gyazo.com/7346907d127c85287f2b548b5eabe417.png"/></a> -->
+<img alt="Gyazo screenshot" border="0" loading="lazy" src="Images/7346907d127c85287f2b548b5eabe417.png"/></p>
+<p><!-- <a href="https://gyazo.com/7346907d127c85287f2b548b5eabe417" rel="noopener noreferrer" target="_blank"><span>https://gyazo.com/7346907d127c85287f2b548b5eabe417</span></a> --></p>
+<p><b><u><span lang="FR"><span> </span></span></u></b></p>
+<p><u><span lang="FR">Update GUI, Add audio fx</span></u></p>
+<p><u>Asset Work</u></p>
+<details class="accordion accordion--nested embed-accordion"><summary>Video: Max Units and Pivots</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="video-embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/H_x9AuSXq1w" title="Video: Max Units and Pivots"></iframe>
+<p><a href="https://youtu.be/H_x9AuSXq1w" rel="noopener noreferrer" target="_blank"><span>Max Units and Pivots</span></a></p>
+</article>
+</div>
+</details>
+<p><u>Chair Adjustment: Max Units
+and Pivots</u><br/>
+</p>
+<details class="accordion accordion--nested embed-accordion"><summary>Video: 3DSMax Assets and Pivots</summary>
+<div class="accordion-body">
+<article class="embed-card"><iframe allowfullscreen="" class="video-embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/SXKYAtfenhs" title="Video: 3DSMax Assets and Pivots"></iframe>
+<p><a href="https://www.youtube.com/watch?v=SXKYAtfenhs" rel="noopener noreferrer" target="_blank"><span>3DSMax Assets and Pivots</span></a></p>
+</article>
+</div>
+</details>
+<p><u>Asset Management: Burgers and
+Beer<br/>
+</u></p>
+<p> </p>
+</div>
+</details>
+<div class="tutorial-page-footer"><img alt="University of Westminster" class="tutorial-page-footer__logo" src="pilot-week-08/assets/uow-logo.png"/>
+</div>
+</main>
+<script src="pilot-week-08/assets/js/site.js"></script>
+</body>
+</html>

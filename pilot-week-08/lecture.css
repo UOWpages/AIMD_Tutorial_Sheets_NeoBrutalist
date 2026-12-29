@@ -1,0 +1,28 @@
+.slide-content [data-level="1"] { margin-left: 1.5rem; }
+.slide-content [data-level="2"] { margin-left: 3rem; }
+.slide-content [data-level="3"] { margin-left: 4.5rem; }
+body.lecture-fullbleed .slide-content .accordion-body .h3-detail > p[data-level="2"] { margin-left: 3rem; }
+body.lecture-fullbleed .slide-content .accordion-body .h3-detail > p[data-level="3"] { margin-left: 4.5rem; }
+
+body.lecture-fullbleed .slide-content .accordion-body .source-cyan { color: #00ffff; }
+body.lecture-fullbleed .slide-content .accordion-body .source-green { color: #92d050; }
+body.lecture-fullbleed .slide-content .accordion-body .source-blue { color: #00b0f0; }
+body.lecture-fullbleed .slide-content .accordion-body .source-purple { color: #ab76e8; }
+body.lecture-fullbleed .slide-content .accordion-body .source-amber { color: #ffc000; }
+body.lecture-fullbleed .slide-content .accordion-body h3.source-yellow { color: #ffff00; }
+body.lecture-fullbleed .slide-content .accordion-body .source-blue,
+body.lecture-fullbleed .slide-content .accordion-body .source-purple { background: #08264c; }
+
+.slide-content .source-outline,
+.slide-content .source-outline ol,
+.slide-content .source-outline ul {
+  margin: 0.25rem 0;
+  padding-left: 1.35rem;
+}
+.slide-content .source-outline ol { list-style-type: lower-alpha; }
+.slide-content .source-outline ol ol { list-style-type: lower-roman; }
+.slide-content ol.source-alpha { list-style-type: lower-alpha; }
+.slide-content ol.source-alpha ol { list-style-type: lower-roman; }
+.slide-content .source-outline li { margin: 0.2rem 0; }
+body.lecture-fullbleed .slide-content .accordion-body .source-outline h3 { margin: 0.25rem 0; }
+.slide-content .source-continuation { display: block; padding-left: 1.35rem; }

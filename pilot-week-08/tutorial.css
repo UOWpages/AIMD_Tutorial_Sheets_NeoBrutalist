@@ -1,0 +1,11 @@
+.content-page-area .source-highlight-yellow { background: #ffff00; }
+.content-page-area .source-highlight-lime { background: #00ff00; }
+.content-page-area .source-highlight-green { background: #d9ead3; }
+.content-page-area .source-highlight-grey { background: #b7b7b7; }
+.content-page-area a { overflow-wrap: anywhere; }
+.content-page-area .accordion-body li > p:not(.image-figure),
+.content-page-area .accordion-body li > ol { margin-bottom: 0; }
+.content-page-area .accordion-body > .image-figure {
+  margin-left: 1.35rem;
+  max-width: calc(100% - 1.35rem);
+}

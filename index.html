@@ -373,6 +373,22 @@
                 listLabel: 'Tutorial 08/09 - Visual Scripting with Prefabs'
             },
             {
+                file: 'pilot-week-08/index.html',
+                tab: 'Week 08/09 Pilot Site',
+                listLabel: 'Week 08/09 - 3DIMD-style Pilot Site',
+                standalone: true
+            },
+            {
+                file: 'pilot-week-08/tutorial.html',
+                tab: 'Tutorial 08/09 Pilot',
+                listLabel: 'Tutorial 08/09 - Neobrutalist Pilot'
+            },
+            {
+                file: 'pilot-week-08/lecture.html',
+                tab: 'Lecture 08 Pilot',
+                listLabel: 'Lecture 08 - Neobrutalist Pilot'
+            },
+            {
                 file: 'Tut_10.htm',
                 tab: 'Tutorial 10',
                 dropdownTitle: 'Tutorial 10 Visual Scripting',
@@ -461,11 +477,12 @@
 
         function createSidebarButton(config) {
             var link = document.createElement('a');
-            link.href = '#';
+            link.href = config.standalone ? config.file : '#';
             link.className = 'tutorial-btn';
             link.setAttribute('data-key', config.file);
             link.textContent = config.tab;
             link.addEventListener('click', function (event) {
+                if (config.standalone) return;
                 event.preventDefault();
                 loadTutorial(config);
             });
@@ -477,18 +494,20 @@
 
             var tutorialLink = document.createElement('a');
             tutorialLink.className = 'tutorial-link';
-            tutorialLink.href = '#';
+            tutorialLink.href = config.standalone ? config.file : '#';
             tutorialLink.textContent = config.listLabel;
             tutorialLink.addEventListener('click', function (event) {
+                if (config.standalone) return;
                 event.preventDefault();
                 loadTutorial(config);
             });
 
             var openLink = document.createElement('a');
             openLink.className = 'open-btn';
-            openLink.href = '#';
+            openLink.href = config.standalone ? config.file : '#';
             openLink.textContent = 'Open';
             openLink.addEventListener('click', function (event) {
+                if (config.standalone) return;
                 event.preventDefault();
                 loadTutorial(config);
             });

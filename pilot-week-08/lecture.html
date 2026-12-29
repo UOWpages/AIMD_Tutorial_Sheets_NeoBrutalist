@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>AIMD | Lecture 08 - Visual Scripting and CW2 Design</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/site.css" rel="stylesheet"/>
+<link href="assets/css/slideshow.css" rel="stylesheet"/>
+<link href="lecture.css" rel="stylesheet"/><noscript><style>body.lecture-fullbleed{overflow:auto;height:auto}body.lecture-fullbleed .slideshow-container{visibility:visible;display:block;height:auto}body.lecture-fullbleed .slide{display:block;height:auto;overflow:visible}body.lecture-fullbleed .slide-title{display:block}body.lecture-fullbleed .slide-content,body.lecture-fullbleed .slide-content .accordion-scroll{overflow:visible;height:auto}.slide-controls,.keyboard-hint{display:none}</style></noscript>
+</head>
+<body class="lecture-fullbleed">
+<div class="slideshow-container">
+<div class="slide active">
+<div class="slide-title">6MMCS004W					Lecture 8</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>6MMCS004W					Lecture 8</summary>
+<div class="accordion-body">
+<p data-level="0">Advanced Interactive Media Development</p>
+<p data-level="0">6MMCS004W					Lecture 8</p>
+<p data-level="0">Module information, 2nd semester</p>
+<p data-level="0">Academic year 2025-2026</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 1</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 1" src="original/slide-01.png"/>
+</div>
+</details>
+<details class="accordion"><summary>Original sources and pilot information</summary>
+<div class="accordion-body">
+<p><a href="../index.html" target="_top">AIMD tutorial hub</a> |
+      <a href="tutorial.html">Tutorial 08/09 pilot</a> |
+      <a href="../Docs/Lectures%202026%202027/Lecture%20Week%2008%20-%20VS%20and%20CW2%20Design.pptx">Original PowerPoint</a></p>
+<h1>AIMD Lecture 08: Visual Scripting and CW2 Design</h1>
+<p>2025-2026 source; pilot conversion for review. The source text contains no Unicode replacement characters.</p>
+<p class="deck-intro">The original slide image and any speaker notes are available within each slide. Use the buttons to navigate, or the arrow keys when focus is not on a control. Without JavaScript, all slides remain visible.</p>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">1 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Lectures / Tutorials Overview for CW1, CW2</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lectures / Tutorials Overview for CW1, CW2</summary>
+<div class="accordion-body">
+<p data-level="0">Advanced Interactive Media Development</p>
+<p data-level="0">Lectures / Tutorials Overview for CW1, CW2</p>
+<div class="h3-detail"><h3>Week 7 – </h3><p data-level="0">CW1 Unity UI, Visual Scripting, FPC, Assets</p></div>
+<div class="h3-detail"><h3>Week 8 – </h3><p data-level="0">iPad Till with Unity UI and Visual Scripting, Diner Asset</p></div>
+<div class="h3-detail"><h3>Week 9 – </h3><p data-level="0">Prefabs, Spawning, Asset Interactivity, Diner system</p></div>
+<div class="h3-detail"><h3>Week 10 – </h3><p data-level="0">Full system Interactivity, Anim Set</p></div>
+<div class="h3-detail"><h3>Week 11 – </h3><p data-level="0">Lighting and Shaders, Anim Set</p></div>
+<div class="h3-detail"><h3>Week 12 – </h3><p data-level="0">Troubleshooting, Feedback</p></div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 2</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 2" src="original/slide-02.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">2 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Bugs:</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Bugs:</summary>
+<div class="accordion-body">
+<p data-level="0">Bugs:</p>
+<p data-level="0">MB select in navigator, not CC</p>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Standard Assets – FPC, Older (Sept 2024)</h3><p data-level="0">If Standard Project - Can convert material back to standard by selection in hierarchy</p><p data-level="0">If URP – is OK</p></div>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Starter Assets – FPC, 3PC, New (Jan 2025)</h3><p data-level="0">UI Touchscreen Input interferes with physical raycast click</p><p data-level="0">Selection layers - doesn’t work.</p><p data-level="0">Work in progress, do not use.</p><p data-level="0"><a href="https://assetstore.unity.com/packages/essentials/starter-assets-character-controllers-urp-267961" rel="noopener noreferrer" target="_blank">https://assetstore.unity.com/packages/essentials/starter-assets-character-controllers-urp-267961</a> </p></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 3</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 3" src="original/slide-03.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">3 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Concepts:</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Concepts:</summary>
+<div class="accordion-body">
+<p data-level="0">Concepts:</p>
+<p data-level="0">Visual Scripting is an implementation that started as an external Unity Asset package called Bolt.</p>
+<p data-level="0">It comes in the basic Unity Install as a pre installed package called "Visual Scripting"</p>
+<p data-level="0">It operates on the usual Game Object/Component architecture and uses "Nodes" to access variables, check for interaction, and change states. Connecting Nodes together for playback builds logic based coding.</p>
+<p data-level="0">It works the same as C# does not have obvious limitations in comparison, and can interface with C# code</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 4</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 4" src="original/slide-04.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">4 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Visual Scripting Structure</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Visual Scripting Structure</summary>
+<div class="accordion-body">
+<p data-level="0">Visual Scripting Structure</p>
+<div class="h3-detail"><h3>Script Machine or State Machine:</h3><p data-level="0"> Game Object Components that allow use of a Script Graph or State Graph in an application</p></div>
+<div class="h3-detail"><h3>Graphs:</h3><p data-level="0"> Visual representations of logic in application</p></div>
+<div class="h3-detail"><h3>Graph Window:</h3><p data-level="0"> Editing for graph options</p></div>
+<div class="h3-detail"><h3>Nodes:</h3><p data-level="0"> Nodes represent typical scripting actions, you can also access C# scripts to turn then into custom nodes</p></div>
+<div class="h3-detail"><h3>Object Types:</h3><p data-level="0"> Variables, Data and Objects all have types</p></div>
+<div class="h3-detail"><h3>Variables:</h3><p data-level="0"> All the variable types possible in normal C# coding can exist in Visual Scripting or be accessed from C# scripts.</p></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 5</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 5" src="original/slide-05.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">5 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Visual Scripting Structure: Script Machine and Script Graph, Script Embed</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Visual Scripting Structure: Script Machine and Script Graph, Script Embed</summary>
+<div class="accordion-body">
+<p data-level="0">Visual Scripting Structure: Script Machine and Script Graph, Script Embed</p>
+<div class="h3-detail"><h3>Script Machine:</h3><p data-level="0"> Game Object Component that allows a Script Graph for Visual Coding</p></div>
+</div>
+</details>
+<details class="accordion"><summary>Source Type Options</summary>
+<div class="accordion-body">
+<div class="h3-detail indent-level-1"><h3 class="source-yellow" data-level="0">Source Type Options:</h3></div>
+<div class="h3-detail indent-level-2"><h3>Script Graph:</h3><p data-level="0"> Faster, changes apply to all script machines that link, same graph works across multiple game objects and scenes</p></div>
+<div class="h3-detail indent-level-2"><h3>Script Embed Graph:</h3><p data-level="0"> Exists only in the scene created, unless on prefab, deleting is permanent, cannot change in play mode </p></div>
+</div>
+</details>
+<details class="accordion"><summary>Why Use Embed?</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Why Use Embed?:</h3><ol class="source-outline"><li>Embed will reference other Game Objects in the current scene if not on prefab</li><li>Embed will work on Instantiated (spawned) prefabs (our diners)</li></ol></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 6</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 6" src="original/slide-06.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">6 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Visual Scripting Overview</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Visual Scripting Overview</summary>
+<div class="accordion-body">
+<p data-level="0">Visual Scripting Overview</p>
+<div class="h3-detail"><h3>Graphs:</h3><p data-level="0"> Graphs are displayed in the Graph Window by clicking "Edit Graph" in the Script Machine</p></div>
+</div>
+</details>
+<details class="accordion"><summary>Graph Windows show</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Graph Windows show:</h3><ol class="source-outline"><li>Game Object host at the top</li><li>Trigger and Data Input/Outputs on the left bar</li><li>Variables on the left bar</li><li>Nodes and flow in the live window at the right</li></ol></div>
+<div class="h3-detail"><h3>Live Feedback on Play:</h3><p data-level="0"> When Unity "Plays", the live flow of connected Node logic is shown as animated arrows and red or green feedback, which can help with debugging.</p></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 7</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 7" src="original/slide-07.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">7 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Visual Scripting Structure: Script Machine and Script Graph, Embed</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Visual Scripting Structure: Script Machine and Script Graph, Embed</summary>
+<div class="accordion-body">
+<p data-level="0">Visual Scripting Structure: Script Machine and Script Graph, Embed</p>
+<div class="h3-detail"><h3>State Machine:</h3><p data-level="0"> Game Object Component that allows a State Graph for Visual Coding</p></div>
+</div>
+</details>
+<details class="accordion"><summary>Source Type Options</summary>
+<div class="accordion-body">
+<div class="h3-detail indent-level-1"><h3 class="source-yellow" data-level="0">Source Type Options:</h3></div>
+<div class="h3-detail indent-level-2"><h3>Graph:</h3><p data-level="0"> Faster, changes apply to all script machines that link, same graph works   across multiple game objects and scenes</p></div>
+<div class="h3-detail indent-level-2"><h3>Embed:</h3><p data-level="0"> Exists only in the scene created, unless on prefab, deleting is permanent, cannot change in play mode </p></div>
+</div>
+</details>
+<details class="accordion"><summary>Why Use Embed?</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Why Use Embed?:</h3><ol class="source-outline"><li>Embed will reference other Game Objects in the current scene if not on prefab</li><li>Embed will work on Instantiated (spawned) prefabs (our diners)</li></ol></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 8</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 8" src="original/slide-08.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">8 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Visual Scripting Structure: Options</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Visual Scripting Structure: Options</summary>
+<div class="accordion-body">
+<p data-level="0">Visual Scripting Structure: Options</p>
+<p data-level="0">Create State Graph or Script Graph in Project window</p>
+<p data-level="0">Needs to be associated with an Active Game Object to run</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 9</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 9" src="original/slide-09.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">9 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Visual Scripting Structure: Setup and Refresh</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Visual Scripting Structure: Setup and Refresh</summary>
+<div class="accordion-body">
+<p data-level="0">Visual Scripting Structure: Setup and Refresh</p>
+<p data-level="0"><a href="https://docs.unity3d.com/Packages/com.unity.visualscripting@1.8/manual/vs-configuration.html" rel="noopener noreferrer" target="_blank">https://docs.unity3d.com/Packages/com.unity.visualscripting@1.8/manual/vs-configuration.html</a> </p>
+<p data-level="0">Initialize</p>
+<p data-level="0">Regenerate</p>
+<p data-level="0">Type Options</p>
+<p data-level="0">Node Library</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 10</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 10" src="original/slide-10.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">10 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Visual Scripting Structure: Setup and Refresh – Adding Nodes</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Visual Scripting Structure: Setup and Refresh – Adding Nodes</summary>
+<div class="accordion-body">
+<p data-level="0">Visual Scripting Structure: Setup and Refresh – Adding Nodes</p>
+<p data-level="0"><a href="https://docs.unity3d.com/Packages/com.unity.visualscripting@1.8/manual/vs-configuration.html" rel="noopener noreferrer" target="_blank">https://docs.unity3d.com/Packages/com.unity.visualscripting@1.8/manual/vs-configuration.html</a> </p>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Add Node for Text Mesh Pro</h3>
+<ol class="source-outline">
+<li>Select TMP as Variable Type in your Graph</li>
+<li>In Project Settings/Visual Scripting/</li>
+<li>Import Nodes for:<ul><li>Text Mesh Pro</li><li>Text Mesh Pro Editor</li></ul></li>
+<li>Regenerate Nodes</li>
+</ol></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+<figure class="slide-image"><img alt="Source slide 11, image 1" src="media/slide-11-image-1.png"/><figcaption>Source slide 11, image 1.</figcaption>
+</figure>
+<figure class="slide-image"><img alt="Source slide 11, image 2" src="media/slide-11-image-2.png"/><figcaption>Source slide 11, image 2.</figcaption>
+</figure>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 11</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 11" src="original/slide-11.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">11 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Visual Scripting Best Practice for CW2</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Visual Scripting Best Practice for CW2</summary>
+<div class="accordion-body">
+<p data-level="0">Visual Scripting Best Practice for CW2</p>
+<p data-level="0">Use Game Objects with Script Machine and Embed Graphs</p>
+<p data-level="0">Use Scene Variables in these Script Embed Graphs for unimpeded access</p>
+<p data-level="0">Use Object Variables in Diner and other Prefabs for individualized values</p>
+<p data-level="0">Access C# Scripts as nodes as needed (Week 10 with Diner ID Array)</p>
+<p data-level="0">State Machines are not directly covered in the module yet, but can be extra</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 12</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 12" src="original/slide-12.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">12 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Input Systems: Old and New</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Input Systems: Old and New</summary>
+<div class="accordion-body">
+<p data-level="0">Input Systems: Old and New</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 13</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 13" src="original/slide-13.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">13 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">New Input System</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>New Input System</summary>
+<div class="accordion-body">
+<p data-level="0">New Input System</p>
+<p data-level="0"><a href="https://gamedevbeginner.com/input-in-unity-made-easy-complete-guide-to-the-new-system/#input_system_explained" rel="noopener noreferrer" target="_blank">https://gamedevbeginner.com/input-in-unity-made-easy-complete-guide-to-the-new-system/#input_system_explained</a> </p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 14</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 14" src="original/slide-14.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">14 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Old Input System</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Old Input System</summary>
+<div class="accordion-body">
+<p data-level="0">Old Input System</p>
+<ul class="source-outline"><li>Input Class</li><li>Input Manager - has settings, and handles virtual inputs to abstract the physical inputs.</li></ul>
+<p data-level="0">Scripts listen out for these virtual inputs, using the Input Class…. </p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 15</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 15" src="original/slide-15.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">15 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Old Input System</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Old Input System</summary>
+<div class="accordion-body">
+<p data-level="0">Old Input System</p>
+<ol class="source-outline">
+<li><div class="h3-detail"><h3 class="source-yellow" data-level="0">Open the Project Settings and select the Input Manager.</h3><p data-level="0">You’ll see a list of default inputs already set up, you can add to the list by increasing the Size value (like you would with an Array)</p></div></li>
+<li><div class="h3-detail"><h3 data-level="0">Create or reuse an existing input.</h3><p data-level="0">There’s already an input named Fire1</p></div></li>
+<li><div class="h3-detail"><h3 data-level="0">Set the Input Type and Positive Button.</h3><p data-level="0">Set the Input Type to Key or Mouse Button (as opposed to a Joystick or Thumbstick axis) and the Positive Button to the Spacebar     (don’t know what to put here? Use the <a href="https://docs.unity3d.com/Manual/class-InputManager.html" rel="noopener noreferrer" target="_blank">Input Manager documentation</a> to find the naming convention for other special keys) </p></div></li>
+<li>With a script, listen for the input event by using, say, the GetButtonDown method. </li>
+<li>Can do multiple controls</li>
+</ol>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 16</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 16" src="original/slide-16.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">16 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">New Input System</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>New Input System</summary>
+<div class="accordion-body">
+<p data-level="0">New Input System</p>
+</div>
+</details>
+<details class="accordion"><summary>Concepts</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Concepts:</h3><ul class="source-outline"><li>Compatible across platforms</li><li>Can remap and customise easily (abstraction layers, modular)</li><li>Can rebind controls in runtime</li><li>Good for a range of VR control systems that are similar, but not exactly the same….</li></ul><p data-level="0">May need Installing….</p></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 17</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 17" src="original/slide-17.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">17 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">New Input System - 6 main parts</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>New Input System - 6 main parts</summary>
+<div class="accordion-body">
+<p data-level="0">New Input System - 6 main parts</p>
+<ul class="source-outline"><li><a class="source-cyan" href="https://gamedevbeginner.com/input-in-unity-made-easy-complete-guide-to-the-new-system/#input_action_assets" rel="noopener noreferrer" target="_blank">Input Actions Assets</a> – which store sets of Control Schemes, Action Maps, Actions and their Bindings.</li><li><a class="source-cyan" href="https://gamedevbeginner.com/input-in-unity-made-easy-complete-guide-to-the-new-system/#control_schemes" rel="noopener noreferrer" target="_blank">Control Schemes</a> – which define device combinations that the player can use (e.g. keyboard and mouse, gamepad etc.).</li><li><a class="source-cyan" href="https://gamedevbeginner.com/input-in-unity-made-easy-complete-guide-to-the-new-system/#action_maps" rel="noopener noreferrer" target="_blank">Action Maps</a> – which separate different types of activity  (e.g. Menu Controls, Gameplay, Driving).</li><li><a class="source-cyan" href="https://gamedevbeginner.com/input-in-unity-made-easy-complete-guide-to-the-new-system/#actions" rel="noopener noreferrer" target="_blank">Actions</a> – single events that will trigger functions in the scene (e.g. Jump, Fire, Move)</li><li><a class="source-cyan" href="https://gamedevbeginner.com/input-in-unity-made-easy-complete-guide-to-the-new-system/#bindings" rel="noopener noreferrer" target="_blank">Bindings</a> – the physical controls, specific to a Control Scheme, that will trigger Actions (e.g. spacebar, left stick etc.).</li><li><a href="https://gamedevbeginner.com/input-in-unity-made-easy-complete-guide-to-the-new-system/#player_input_component" rel="noopener noreferrer" target="_blank">Player Input Component</a> – which can be used to connect all of the above to a player object</li></ul>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 18</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 18" src="original/slide-18.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">18 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">OpenXR in Unity - Basic</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>OpenXR in Unity - Basic</summary>
+<div class="accordion-body">
+<p data-level="0">OpenXR in Unity - Basic</p>
+</div>
+</details>
+<details class="accordion"><summary>Ecosystem List</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Ecosystem List:</h3>
+<ol class="source-outline">
+<li><span class="source-cyan">OpenXR </span></li>
+<li><span class="source-cyan">New Input System </span>(NIS)</li>
+<li><span class="source-cyan">XR Plugin Management </span>(XRPM)
+<ol>
+<li>Mock HMD Loader not used (Stefan’s Controllers Script Instead)</li>
+<li>Mock Runtime (In Project Settings/XRPM/OpenXR)</li>
+</ol></li>
+<li><div class="h3-detail"><h3 class="source-yellow" data-level="0">(Controls) Input Actions Game Object and Script (IAGO, IAS)</h3>
+<ol>
+<li>Has Control Schemes (CS)</li>
+<li>CS have Input selections and Action Maps (AM)</li>
+<li>AM have Input Mapping to NIS via Bindings</li>
+<li>Input Actions Script derived from from IAGO</li>
+<li>IAGO is the GUI for the Control Scheme/Action Maps/Binding</li>
+</ol></div></li>
+<li><div class="h3-detail"><h3 class="source-yellow" data-level="0">Controllers Script (Defines input behaviour to map to NIS)</h3>
+<ol>
+<li>On Camera Offset</li>
+<li>Tick Mock Input</li>
+<li>References Controller Pivots and Camera
+<ol><li>Pivots dragged into exposed boxes</li></ol></li>
+<li>Uses IAGO script for accessing input actions</li>
+<li>Uses Tracked Pose Drivers to manage controllers </li>
+</ol></div></li>
+<li><div class="h3-detail"><h3 class="source-yellow" data-level="0">Tracked Pose Drivers in Camera and Controller Objects</h3>
+<ol><li>These are generic XR controllers</li></ol></div></li>
+</ol></div>
+</div>
+</details>
+<details class="accordion"><summary>Scene Hierarchy List</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Scene Hierarchy List:</h3>
+<ol class="source-outline"><li>XR Rig/Origin
+<ol><li>OpenXR Implementation in Unity</li></ol></li></ol></div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 19</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 19" src="original/slide-19.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">19 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">VR In Unity</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>VR In Unity</summary>
+<div class="accordion-body">
+<p data-level="0">VR In Unity</p>
+<p data-level="0">Extra for those interested in converting to VR</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 20</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 20" src="original/slide-20.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">20 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">OpenXR in Unity - Basic</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>OpenXR in Unity - Basic</summary>
+<div class="accordion-body">
+<p data-level="0">OpenXR in Unity - Basic</p>
+</div>
+</details>
+<details class="accordion"><summary>Ecosystem List</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Ecosystem List:</h3></div>
+<div class="h3-detail"><h3 data-level="0"><span class="source-cyan">(Controls) Input Actions Game Object </span>(IAGO)</h3><ol class="source-outline source-alpha"><li>Has Control Schemes (CS)</li><li>CS have Input selections and Action Maps (AM)</li><li>AM have Input Mapping to NIS via Bindings</li><li>Input Actions Script derived from from IAGO</li><li>IAGO is the GUI for the Control Scheme/Action Maps/Binding</li></ol></div>
+<figure class="slide-image"><img alt="Source slide 21, image 1" src="media/slide-21-image-1.png"/><figcaption>Source slide 21, image 1.</figcaption>
+</figure>
+<p data-level="0"><a href="https://gyazo.com/ab3620d84d4aa4f515e0a7de951fe46a" rel="noopener noreferrer" target="_blank">https://gyazo.com/ab3620d84d4aa4f515e0a7de951fe46a</a></p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 21</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 21" src="original/slide-21.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">21 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">OpenXR in Unity - Basic</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>OpenXR in Unity - Basic</summary>
+<div class="accordion-body">
+<p data-level="0">OpenXR in Unity - Basic</p>
+</div>
+</details>
+<details class="accordion"><summary>Ecosystem List</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Ecosystem List:</h3></div>
+<div class="h3-detail"><h3 data-level="0"><span class="source-cyan">Controllers Script</span> (Defines input behaviour to map to NIS)</h3><ol class="source-outline source-alpha"><li>On Camera Offset</li><li>Tick Mock Input</li><li>References Controller Pivots and Camera<ol><li>Pivots dragged into exposed boxes</li></ol></li><li>Uses IAGO script for accessing input actions</li><li>Uses Tracked Pose Drivers to manage controllers </li></ol><p data-level="0"><a href="https://gyazo.com/435ca9b8004dbd1281ea8832dbe4187f" rel="noopener noreferrer" target="_blank">https://gyazo.com/435ca9b8004dbd1281ea8832dbe4187f</a></p></div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 22</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 22" src="original/slide-22.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">22 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Lecture 08 - Slide 23</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 08 - Slide 23</summary>
+<div class="accordion-body">
+<figure class="slide-image"><img alt="Source slide 23, image 1" src="media/slide-23-image-1.png"/><figcaption>Source slide 23, image 1.</figcaption>
+</figure>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 23</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 23" src="original/slide-23.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">23 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">OpenXR in Unity - Basic - Tut 01-03</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>OpenXR in Unity - Basic - Tut 01-03</summary>
+<div class="accordion-body">
+<p data-level="0">OpenXR in Unity - Basic - Tut 01-03</p>
+</div>
+</details>
+<details class="accordion"><summary>Ecosystem List</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Ecosystem List:</h3></div>
+<div class="h3-detail"><h3 data-level="0"><span class="source-cyan">Tracked Pose Drivers in Camera and Controller Objects</span></h3><ol class="source-outline source-alpha"><li>These are generic XR controllers</li></ol></div>
+<figure class="slide-image"><img alt="Source slide 24, image 1" src="media/slide-24-image-1.png"/><figcaption>Source slide 24, image 1.</figcaption>
+</figure>
+<p data-level="0"><a href="https://gyazo.com/dcf7916eea9a63d6fc592568aab35aea" rel="noopener noreferrer" target="_blank">https://gyazo.com/dcf7916eea9a63d6fc592568aab35aea</a></p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 24</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 24" src="original/slide-24.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">24 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">OpenXR in Unity - Basic - Tut 01-03</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>OpenXR in Unity - Basic - Tut 01-03</summary>
+<div class="accordion-body">
+<p data-level="0">OpenXR in Unity - Basic - Tut 01-03</p>
+</div>
+</details>
+<details class="accordion"><summary>Scene Hierarchy List</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Scene Hierarchy List:</h3><ol class="source-outline"><li>XR Rig/Origin<ol><li>OpenXR Implementation in Unity</li></ol></li></ol></div>
+<figure class="slide-image"><img alt="Source slide 25, image 1" src="media/slide-25-image-1.png"/><figcaption>Source slide 25, image 1.</figcaption>
+</figure>
+<p data-level="0"><a href="https://gyazo.com/65de1a90235ee62d0931bc85ed9499fd" rel="noopener noreferrer" target="_blank">https://gyazo.com/65de1a90235ee62d0931bc85ed9499fd</a></p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 25</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 25" src="original/slide-25.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">25 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Tut 01-03 OpenXR Basic Implementation</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Tut 01-03 OpenXR Basic Implementation</summary>
+<div class="accordion-body">
+<p data-level="0">Tut 01-03 OpenXR Basic Implementation</p>
+<p data-level="0">OpenXR in Unity - Basic - Tut 01-03</p>
+<div class="slide-media-layout">
+<div class="slide-text-column">
+<div class="h3-detail"><h3>OPENXR (XR Plugin Management - Mock Runtime / NEW INPUT SYSTEM</h3>
+<ul class="source-outline">
+<li>Input
+<ul>
+<li>Input Actions Game Object (GUI)</li>
+<li>Input Actions Script (Controls Script)
+<ul><li>Control Schemes (enables explicit devices or setups)</li><li>Bindings</li></ul></li>
+</ul></li>
+<li>XR Rig/Origin
+<ul><li>Camera Offset
+<ul>
+<li>Controllers Script<ul><li>Mock Input</li></ul></li>
+<li>Main Camera<ul><li>Tracked Pose Driver Object</li></ul></li>
+<li>Pivot — Right Hand<ul><li>Tracked Pose Driver Object</li></ul></li>
+<li>Pivot — Left Hand<ul><li>Tracked Pose Driver Object</li></ul></li>
+</ul></li></ul></li>
+</ul></div>
+</div>
+<div class="slide-image-column">
+<figure class="slide-image"><img alt="OpenXR input and XR rig relationships from source slide 26" src="media/slide-26-diagram.png"/><figcaption>Diagram from source slide 26.</figcaption></figure>
+</div>
+</div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 26</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 26" src="original/slide-26.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">26 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Tutorial 08 Start:</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Tutorial 08 Start:</summary>
+<div class="accordion-body">
+<p data-level="0">Tutorial 08 Start:</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 27</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 27" src="original/slide-27.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">27 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Concepts (08): Screen Space UI Canvas with UI Button "Start"</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Concepts (08): Screen Space UI Canvas with UI Button "Start"</summary>
+<div class="accordion-body">
+<p data-level="0">Concepts (08): Screen Space UI Canvas with UI Button "Start" </p>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Game Manager Empty Game Object with Script Graph: FPC Start Disable</h3></div>
+</div>
+</details>
+<details class="accordion"><summary>FPC Start Disable (group related node logic actions with Ctrl-LMB draw)</summary>
+<div class="accordion-body">
+<div class="slide-media-layout">
+<div class="slide-text-column">
+<div class="h3-detail"><h3 data-level="0">FPC Start Disable <span class="source-amber">(group related node logic actions with Ctrl-LMB draw)</span>: </h3>
+<ul class="source-outline">
+<li>OnStart Node <span class="source-green">Feeds into</span> <span class="source-green">&gt;</span> Game Object: Set Active Node</li>
+<li>Game Object Node <span class="source-green">Feeds into</span> <span class="source-green">&gt;</span> into Game Object: Set Active Node box</li>
+<li>Game Object: Set Active Node <span class="source-blue">references</span> Player Capsule of FPC</li>
+<li><span class="source-purple">Value</span> is ticked off to disable on start</li>
+</ul></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+<div class="slide-image-column">
+<figure class="slide-image"><img alt="Source slide 28, image 1" src="media/slide-28-image-1.png"/><figcaption>Source slide 28, image 1.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 28</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 28" src="original/slide-28.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">28 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Concepts (08): Screen Space UI Canvas with UI Button "Start"</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Concepts (08): Screen Space UI Canvas with UI Button "Start"</summary>
+<div class="accordion-body">
+<p data-level="0">Concepts (08): Screen Space UI Canvas with UI Button "Start" </p>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Game Manager Empty Game Object with Script Graph: Start Button Enable</h3></div>
+<div class="h3-detail"><h3 data-level="0"> Start Button Enable <span class="source-amber">(grouped logic nodes: Start button off, Player Capsule on)</span></h3><p data-level="1">Game Object Node <span class="source-blue">references</span> UI Start Button <span class="source-green">Feeds into &gt;</span> On Button Click: Event Node </p><p data-level="1">On Button Click: Event Node <span class="source-green">Feeds into &gt; </span>Game Object: Set Active Node<span class="source-green"> &gt;</span></p><p data-level="1">Game Object Node <span class="source-blue">referencing</span> UI Start Button <span class="source-green">Feeds into &gt;</span> Game Object: Set Active Node. </p><p data-level="1"><span class="source-purple">Value</span> is ticked off to disable.</p><p data-level="1">Game Object: Set Active Node <span class="source-green">Feeds into &gt; New </span>Game Object: Set Active Node <span class="source-blue">referencing </span>Game Object Node <span class="source-blue">referencing </span>Player Capsule. </p><p data-level="1"><span class="source-purple">Value</span> is ticked on to enable.</p></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+<figure class="slide-image"><img alt="Source slide 29, image 1" src="media/slide-29-image-1.png"/><figcaption>Source slide 29, image 1.</figcaption>
+</figure>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 29</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 29" src="original/slide-29.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">29 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Concepts (08): Screen Space UI Canvas with UI Button "Start"</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Concepts (08): Screen Space UI Canvas with UI Button "Start"</summary>
+<div class="accordion-body">
+<p data-level="0">Concepts (08): Screen Space UI Canvas with UI Button "Start" </p>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Game Manager Empty Game Object with Script Graph: Toggle iPad Activation</h3></div>
+</div>
+</details>
+<details class="accordion"><summary>Toggle iPad Activation (grouped logic nodes)</summary>
+<div class="accordion-body">
+<div class="slide-media-layout">
+<div class="slide-text-column">
+<div class="h3-detail"><h3 data-level="0"> Toggle iPad Activation <span class="source-amber">(grouped logic nodes)</span>: </h3>
+<ul class="source-outline">
+<li>OnUpdate Node <span class="source-green">Feeds into</span> <span class="source-green">&gt;</span> InPut: GetKeyDown Node with "tab" key selected in dropdown box</li>
+<li>InPut: GetKeyDown Node with "tab" key selected in dropdown box <span class="source-green">Feeds into</span> <span class="source-green">&gt; </span>If Node for both <span class="source-green">True </span>and <span class="source-purple">False</span></li>
+<li>If Node <span class="source-green">Feeds into</span> <span class="source-green">&gt;</span> into Game Object: Set Active Node box <span class="source-blue">referencing</span> Game Object Node with "iPad Game Object" in the selection box</li>
+<li>Game Object Node with "iPad Game Object" in the selection box also <span class="source-green">Feeds into</span> <span class="source-green">&gt; </span>GameObject: Get Active Self</li>
+<li>GameObject: Get Active Self <span class="source-purple">Feeds into &gt; </span>Negate Node</li>
+<li>Negate Node <span class="source-purple">Feeds into &gt; </span>Game Object: Set Active Node box <span class="source-blue">referencing</span> Game Object Node with "iPad Game Object" in the selection box</li>
+</ul></div>
+<p data-level="0"><span class="source-amber">This toggles the Activation for the iPad Game Object with each click of the "Tab" button. If GetKeyDown is true (clicked), it passes through to the Set Active node that checks the iPad Activation state (Get Active Self) and flips (negates) it.</span></p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+<div class="slide-image-column">
+<figure class="slide-image"><img alt="Toggle iPad visual script from source slide 31" src="media/slide-31-image-1.png"/><figcaption>Toggle iPad visual script, from source slide 31.</figcaption></figure>
+</div>
+</div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 30</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 30" src="original/slide-30.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">30 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Concepts (08): Screen Space UI Canvas with UI Button "Start"</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Concepts (08): Screen Space UI Canvas with UI Button "Start"</summary>
+<div class="accordion-body">
+<p data-level="0">Concepts (08): Screen Space UI Canvas with UI Button "Start" </p>
+<p data-level="0">Game Manager Empty Game Object with Script Graph: Toggle iPad Activation</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+<figure class="slide-image"><img alt="Source slide 31, image 1" src="media/slide-31-image-1.png"/><figcaption>Source slide 31, image 1.</figcaption>
+</figure>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 31</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 31" src="original/slide-31.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">31 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Concepts: UI in Prefab Needs Gazecasting</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Concepts: UI in Prefab Needs Gazecasting</summary>
+<div class="accordion-body">
+<p data-level="0">Concepts: UI in Prefab Needs Gazecasting</p>
+</div>
+</details>
+<details class="accordion"><summary>(A ray cast into the Canvas Game Object to "see" the nested buttons)</summary>
+<div class="accordion-body">
+<div class="slide-media-layout">
+<div class="slide-text-column">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">(A ray cast into the Canvas Game Object to "see" the nested buttons):</h3>
+<ol class="source-outline">
+<li>Graphic Raycaster Component on UI Canvas
+<ul>
+<li>Blocking Objects: None</li>
+<li>Blocking Mask: Everything</li>
+<li>There are also Layers that can manage visibility</li>
+<li>Event System Listens for Input – links to UI</li>
+</ul></li>
+<li>Buttons default to Main Camera in scene</li>
+<li>Prefabs do not have that reference</li>
+<li><span class="source-amber">Prefabs must have the Main Camera passed to them &gt;&gt;</span></li>
+<li>Be sure to have "Active Input Handling" on "Both"<span class="source-continuation">in Edit/Project Settings/Player</span></li>
+</ol></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+<div class="slide-image-column">
+<figure class="slide-image"><img alt="Source slide 32, image 1" src="media/slide-32-image-1.png"/><figcaption>Source slide 32, image 1.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 32</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 32" src="original/slide-32.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">32 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Concepts: Timers:</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Concepts: Timers:</summary>
+<div class="accordion-body">
+<p data-level="0">Concepts: Timers:</p>
+<ol class="source-outline"><li>Elapsed (08)</li></ol>
+<p data-level="0">Advanced Interactive Media Development</p>
+<figure class="slide-image"><img alt="Source slide 33, image 1" src="media/slide-33-image-1.jpg"/><figcaption>Source slide 33, image 1.</figcaption>
+</figure>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 33</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 33" src="original/slide-33.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">33 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Practical Session:</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Practical Session:</summary>
+<div class="accordion-body">
+<p data-level="0">Practical Session: </p>
+<p data-level="0">Student Module Evaluation</p>
+<p data-level="0">Unity Project 08 09 Starter with Practical</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 34</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 34" src="original/slide-34.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">34 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Initialise a script embed graph to activate/deactivate a cube via key input with timer</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Initialise a script embed graph to activate/deactivate a cube via key input with timer</summary>
+<div class="accordion-body">
+<p data-level="0">Initialise a script embed graph to activate/deactivate a cube via key input with timer</p>
+<ol class="source-outline"><li>Start with your Tutorial 07 Project or the 08 09 Starter provided in BB</li><li>Create a UI Legacy Button (screen space canvas) on the UI_Canvas_StarterAssetsInputs_Joysticks provided by Starter Assets </li><li>Create a Cube in the Hierarchy – move so its visible in game view</li><li>Create a script embed graph on the button to activate/deactivate a cube (game Object Set Active – try also dragging cube from Hierarchy to Script Graph)</li><li>Use negate to toggle active with button</li></ol>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>Speaker notes</summary>
+<div class="accordion-body">
+<div class="notes"><a href="https://gyazo.com/0cbbbf3a596db2a55cb70651dc0274a8" rel="noopener noreferrer" target="_blank">https://gyazo.com/0cbbbf3a596db2a55cb70651dc0274a8</a>
+<a href="https://gyazo.com/aa58a456c62f1d0fd010083dc0024964" rel="noopener noreferrer" target="_blank">https://gyazo.com/aa58a456c62f1d0fd010083dc0024964</a>
+<a href="https://gyazo.com/5789fc6eefe84d82398f75289c0310f6" rel="noopener noreferrer" target="_blank">https://gyazo.com/5789fc6eefe84d82398f75289c0310f6</a>
+</div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 35</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 35" src="original/slide-35.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">35 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Continue with a Cube Prefab</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Continue with a Cube Prefab</summary>
+<div class="accordion-body">
+<p data-level="0">Continue with a Cube Prefab</p>
+<ol class="source-outline"><li>Create a cube prefab by dragging a freshly created cube from hierarchy into project</li><li>Place in Project window folder called Prefabs and name Cube_Prefab</li><li>Drag into Hierarchy, move beside other</li><li>Duplicate the UI Legacy Button on same canvas. Drag up in Scene by framing Canvas and using gimbel, or adjusting Rect Transform Pos Y to 50</li><li>In duplicated button visual script embed graph activate/deactivate a cube prefab </li></ol>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>Speaker notes</summary>
+<div class="accordion-body">
+<div class="notes">
+<a href="https://gyazo.com/c8955bdde3cb1d721ff337f51d6937d6" rel="noopener noreferrer" target="_blank">https://gyazo.com/c8955bdde3cb1d721ff337f51d6937d6</a>
+<a href="https://gyazo.com/0f1f4b4175b3f60ade421c1ced1e0d36" rel="noopener noreferrer" target="_blank">https://gyazo.com/0f1f4b4175b3f60ade421c1ced1e0d36</a>
+</div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 36</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 36" src="original/slide-36.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">36 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Select Button Within Cube Prefab to set off timer</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Select Button Within Cube Prefab to set off timer</summary>
+<div class="accordion-body">
+<p data-level="0">Select Button Within Cube Prefab to set off timer</p>
+<ol class="source-outline"><li>Open Prefab Cube from Project&gt; Inspector top right</li><li>Give The prefab a UI Canvas and UI Legacy button by right clicking on it and selecting UI Legacy Button</li><li>Make Canvas world space, with pos (0, 0, -0.6) and scale (.002, .002, .002)</li><li>Make Script on canvas to click button to set timer (may need world main camera reference)</li><li>Make a UI Text object on canvas, position...</li><li>Have the UI Button Set off a timer to update text</li><li>You may need to refresh nodes and rebuild to get recognition!</li><li>Try a UI Button with Text Mesh Pro and Add the Text Mesh Pro and Text Mesh Pro Editor in Project Settings/Visual Scripting and Regenerate</li><li>Try timer with TMP</li></ol>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>Speaker notes</summary>
+<div class="accordion-body">
+<div class="notes">
+<a href="https://gyazo.com/c8955bdde3cb1d721ff337f51d6937d6" rel="noopener noreferrer" target="_blank">https://gyazo.com/c8955bdde3cb1d721ff337f51d6937d6</a>
+<a href="https://gyazo.com/0f1f4b4175b3f60ade421c1ced1e0d36" rel="noopener noreferrer" target="_blank">https://gyazo.com/0f1f4b4175b3f60ade421c1ced1e0d36</a>
+<a href="https://gyazo.com/95bb1d470a0cc51b830f4553d1bb4522" rel="noopener noreferrer" target="_blank">https://gyazo.com/95bb1d470a0cc51b830f4553d1bb4522</a>
+<a href="https://gyazo.com/58d6c0e0c657f5bb6fd42f35b70e9127" rel="noopener noreferrer" target="_blank">https://gyazo.com/58d6c0e0c657f5bb6fd42f35b70e9127</a>
+<a href="https://gyazo.com/4783d67c8d42952492d4baff59f1c459" rel="noopener noreferrer" target="_blank">https://gyazo.com/4783d67c8d42952492d4baff59f1c459</a>
+</div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 37</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 37" src="original/slide-37.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">37 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Lecture 08 - Slide 38</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 08 - Slide 38</summary>
+<div class="accordion-body">
+<p data-level="0">Advanced Interactive Media Development</p>
+<figure class="slide-image"><img alt="Source slide 38, image 1" src="media/slide-38-image-1.png"/><figcaption>Source slide 38, image 1.</figcaption>
+</figure>
+</div>
+</details>
+<details class="accordion"><summary>Speaker notes</summary>
+<div class="accordion-body">
+<div class="notes">
+<a href="https://gyazo.com/c8955bdde3cb1d721ff337f51d6937d6" rel="noopener noreferrer" target="_blank">https://gyazo.com/c8955bdde3cb1d721ff337f51d6937d6</a>
+<a href="https://gyazo.com/0f1f4b4175b3f60ade421c1ced1e0d36" rel="noopener noreferrer" target="_blank">https://gyazo.com/0f1f4b4175b3f60ade421c1ced1e0d36</a>
+<a href="https://gyazo.com/95bb1d470a0cc51b830f4553d1bb4522" rel="noopener noreferrer" target="_blank">https://gyazo.com/95bb1d470a0cc51b830f4553d1bb4522</a>
+<a href="https://gyazo.com/58d6c0e0c657f5bb6fd42f35b70e9127" rel="noopener noreferrer" target="_blank">https://gyazo.com/58d6c0e0c657f5bb6fd42f35b70e9127</a>
+<a href="https://gyazo.com/4783d67c8d42952492d4baff59f1c459" rel="noopener noreferrer" target="_blank">https://gyazo.com/4783d67c8d42952492d4baff59f1c459</a>
+</div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 38</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 38" src="original/slide-38.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">38 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Lecture 08 - Slide 39</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 08 - Slide 39</summary>
+<div class="accordion-body">
+<p data-level="0">Advanced Interactive Media Development</p>
+<figure class="slide-image"><img alt="Source slide 39, image 1" src="media/slide-39-image-1.png"/><figcaption>Source slide 39, image 1.</figcaption>
+</figure>
+</div>
+</details>
+<details class="accordion"><summary>Speaker notes</summary>
+<div class="accordion-body">
+<div class="notes">
+<a href="https://gyazo.com/c8955bdde3cb1d721ff337f51d6937d6" rel="noopener noreferrer" target="_blank">https://gyazo.com/c8955bdde3cb1d721ff337f51d6937d6</a>
+<a href="https://gyazo.com/0f1f4b4175b3f60ade421c1ced1e0d36" rel="noopener noreferrer" target="_blank">https://gyazo.com/0f1f4b4175b3f60ade421c1ced1e0d36</a>
+<a href="https://gyazo.com/95bb1d470a0cc51b830f4553d1bb4522" rel="noopener noreferrer" target="_blank">https://gyazo.com/95bb1d470a0cc51b830f4553d1bb4522</a>
+<a href="https://gyazo.com/58d6c0e0c657f5bb6fd42f35b70e9127" rel="noopener noreferrer" target="_blank">https://gyazo.com/58d6c0e0c657f5bb6fd42f35b70e9127</a>
+<a href="https://gyazo.com/4783d67c8d42952492d4baff59f1c459" rel="noopener noreferrer" target="_blank">https://gyazo.com/4783d67c8d42952492d4baff59f1c459</a>
+</div>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 39</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 39" src="original/slide-39.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">39 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Use the exercises in the Tutorial 08 to:</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Use the exercises in the Tutorial 08 to:</summary>
+<div class="accordion-body">
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Use the exercises in the Tutorial 08 to:</h3><ol class="source-outline"><li>Create the iPad and GUI</li><li>Add iPad to the FPC Player Character<br/></li></ol></div>
+</div>
+</details>
+<details class="accordion"><summary>Next Steps in Week 08</summary>
+<div class="accordion-body">
+<p data-level="0">Next Steps in Week 08:</p>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Diner Character</h3><ol class="source-outline"><li>Import Café Model from BB</li><li>Import Mixamo Character from BB</li><li>Add Sitting Animation from BB to Mixamo Character</li><li>Scale Assets to fit (Not Character)</li><li>Setup Animator with sitting animations</li><li>Create Diner Prefab from Character</li></ol></div>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Make Game Controller Object and Visual Script Embed Graph</h3><ol class="source-outline"><li>Controls FPC activation</li><li>Controls iPad activation</li><li>Provides a starting page</li></ol></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 40</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 40" src="original/slide-40.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">40 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+<div class="slide">
+<div class="slide-title">Next Steps in Week 08:</div>
+<div class="slide-content slide-content-accordion">
+<div class="accordion-scroll">
+<details class="accordion" open=""><summary>Next Steps in Week 08:</summary>
+<div class="accordion-body">
+<p data-level="0">Next Steps in Week 08:</p>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">iPad Button to Spawn Diner</h3><ol class="source-outline"><li>Creates a Diner ArrayList Variable in the Visual Script Embed Graph</li><li>Use a DinerList Index Variable to track increments for different diner spawns and animations</li><li>Diner Prefab is spawned via button to Game Object location</li><li>Spawned Diner Prefab is added to ArrayList</li><li>Array list Index is hard coded, but later can be an incremented variable </li></ol></div>
+<div class="h3-detail"><h3 class="source-yellow" data-level="0">Extra: C# DinerArray script</h3><ol class="source-outline"><li>Separate C# script is used for diner prefab population</li><li>Add Diner Array in Project Settings/Visual Scripting/Type Options</li><li>C# Script is exposed in the Visual Script Embed Graph</li><li>An Index Variable accesses the desired entry, spawns it, and creates an incremented Scene Index Integer</li><li>The spawned prefab can access the incremented Scene Index Integer by declaring an Object Index Variable</li></ol></div>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div>
+</details>
+<details class="accordion"><summary>View original slide 41</summary>
+<div class="accordion-body"><img alt="Original PowerPoint slide 41" src="original/slide-41.png"/>
+</div>
+</details>
+</div>
+</div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">41 / 41</div>
+</div>
+<div class="keyboard-hint">Use ← → or click buttons to navigate</div>
+</div>
+</div>
+<script src="assets/js/site.js"></script>
+<script src="lecture.js"></script>
+</body>
+</html>
