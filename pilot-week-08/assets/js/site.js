@@ -394,7 +394,7 @@
   const isLecturePageKey = (pageKey) => /^(?:pages\/lect-[^/]+|lecture)\.html$/i.test(normalizePageKey(pageKey || ""));
   const isTutorialPageKey = (pageKey) => {
     const normalizedKey = normalizePageKey(pageKey || "");
-    return /^(?:pages\/tut-[^/]+|tutorial)\.html$/i.test(normalizedKey) ||
+    return /^(?:pages\/tut-[^/]+|tutorial(?:-[^/]+)?)\.html$/i.test(normalizedKey) ||
       normalizedKey === "pages/downloads.html";
   };
   const isOverviewPageKey = (pageKey) => /^pages\/overview-[^/]+\.html$/i.test(normalizePageKey(pageKey || ""));
