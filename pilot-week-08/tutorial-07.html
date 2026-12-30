@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html lang="en-GB"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><base href="../"/><title>AIMD | Tutorial 07 - Unity Animation and UI Buttons Overview</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/><link href="pilot-week-08/assets/css/site.css" rel="stylesheet"/><link href="pilot-week-08/tutorial.css" rel="stylesheet"/></head><body class="content-page"><main class="content-area content-page-area tutorial-07" id="main-content"><h1 class="page-title">Week 07 UI Tutorial – Unity Animation and UI Buttons Overview</h1><details class="accordion"><summary>Tutorial 07 – Overview and source documents</summary><div class="accordion-body"><p>Core principles for this tutorial:</p><p><a href="Tut_07_UI_Overview.htm">Existing Tutorial 07 page</a></p><p><a href="Docs/Tutorials%202025%202026/Tut%2007%20UI%20Overview.docx">2025/26 Tutorial 07 Word document</a></p><p class="note">The Word title is “Week 07 Tutorial – Unity Animation and UI Buttons Overview”; the published title above adds “UI”. In section 7.3, the published page repeats two image IDs for different screenshots: the distinct Word screenshots are shown in their original positions. In section 7.4 the published Gyazo link for the TMP import screenshot has an extra “g”; the matching image has been recovered using its image ID.</p><ol class="source-alpha" type="a"><li><span data-source-p="1"><span>Core Principles –
+
+Unity Scripting from extra Lectures 01 and 02</span></span></li><li><span data-source-p="2"><span>Unity Animation
+
+from Lecture 04 and Tutorial 03</span></span></li><li><span data-source-p="3"><span>Unity UI from
+
+Lecture 05</span></span></li></ol></div></details><details class="accordion"><summary>7.1 Text Readouts</summary><div class="accordion-body"><ol class="source-alpha" type="a"><li><span data-source-p="5"><span>Create 3 cubes – arrange in
+
+a row</span></span></li><li><span data-source-p="6"><span>Right click in the
+
+Hierarchy and Create a UI Panel, with Canvas set to Screen Space Overlay</span></span></li><li><span data-source-p="7"><span>Right click the Ui panel,
+
+and create 3 UI <span class="source-highlight-yellow">LEGACY</span> Text objects in
+
+the panel</span></span></li><li><span data-source-p="8"><span>Adjust Rect Transform Scale
+
+and Position on Panel and Text objects to match the below:</span></span><figure class="image-figure gyazo-inline" data-source-p="9"><!-- Original published image: https://i.gyazo.com/52f5a1fc541cab0cc0be3af5d90a8fbd.png --><!-- Original Gyazo: <a href="https://gyazo.com/52f5a1fc541cab0cc0be3af5d90a8fbd">https://gyazo.com/52f5a1fc541cab0cc0be3af5d90a8fbd</a> --><img alt="Unity UI panel and text readout layout" aria-label="Expand Unity UI panel and text readout layout" data-expand-keyboard="" data-full-src="Images/52f5a1fc541cab0cc0be3af5d90a8fbd.png" height="102" loading="lazy" role="button" src="Images/52f5a1fc541cab0cc0be3af5d90a8fbd.png" tabindex="0" width="480"/></figure><figure class="image-figure gyazo-inline" data-source-p="11"><!-- Original published image: https://i.gyazo.com/1110c51828ed31e3d7b33070d701aa3d.png --><!-- Original Gyazo: <a href="https://gyazo.com/1110c51828ed31e3d7b33070d701aa3d">https://gyazo.com/1110c51828ed31e3d7b33070d701aa3d</a> --><img alt="Unity cubes and text readouts" aria-label="Expand Unity cubes and text readouts" data-expand-keyboard="" data-full-src="Images/1110c51828ed31e3d7b33070d701aa3d.png" height="110" loading="lazy" role="button" src="Images/1110c51828ed31e3d7b33070d701aa3d.png" tabindex="0" width="480"/></figure></li><li><span data-source-p="13"><span>Make a script for each cube
+
+as follows: </span></span><figure class="image-figure gyazo-inline" data-source-p="14"><!-- Original published image: https://i.gyazo.com/2b71f83e2c290b0fa2e3b269221bb756.png --><!-- Original Gyazo: <a href="https://gyazo.com/2b71f83e2c290b0fa2e3b269221bb756">https://gyazo.com/2b71f83e2c290b0fa2e3b269221bb756</a> --><img alt="Cube rotation and text readout script" aria-label="Expand Cube rotation and text readout script" data-expand-keyboard="" data-full-src="Images/2b71f83e2c290b0fa2e3b269221bb756.png" height="454" loading="lazy" role="button" src="Images/2b71f83e2c290b0fa2e3b269221bb756.png" tabindex="0" width="480"/></figure></li><li><span data-source-p="16"><span>Change the rotate vector so
+
+that each rotates on a different axis (x,y,z)</span></span></li><li><span data-source-p="17"><span class="source-highlight-yellow">The
+
+public text string collects the live information on the position and rotation
+
+of the object it is on and puts it in the string format “showing R for
+
+rotation, and the data entries 3-5, with Float depth of 2 decimal places (F2).
+
+Position display is shown, but commented out.</span></span></li><li><span data-source-p="18"><span>Extra – try using keyboard
+
+input to spawn the cubes, with a boolean to check if they are already created.</span></span><figure class="image-figure gyazo-inline" data-source-p="19"><!-- Original published image: https://i.gyazo.com/2f4d8c43bdc54de592012d6504d80c63.png --><!-- Original Gyazo: <a href="https://gyazo.com/2f4d8c43bdc54de592012d6504d80c63">https://gyazo.com/2f4d8c43bdc54de592012d6504d80c63</a> --><img alt="Script for spawning cubes with keyboard input" aria-label="Expand Script for spawning cubes with keyboard input" data-expand-keyboard="" data-full-src="Images/2f4d8c43bdc54de592012d6504d80c63.png" height="480" loading="lazy" role="button" src="Images/2f4d8c43bdc54de592012d6504d80c63.png" tabindex="0" width="318"/></figure></li><li><span data-source-p="21"><span>Extra – Try using
+
+Instantiate to spawn a game object: <a href="https://docs.unity3d.com/ScriptReference/Object.Instantiate.html" rel="noopener noreferrer" target="_blank">https://docs.unity3d.com/ScriptReference/Object.Instantiate.html</a>
+</span></span><figure class="image-figure gyazo-inline" data-source-p="22"><!-- Original published image: https://i.gyazo.com/88fa8d7082e026e2018331152ac1ce85.png --><!-- Original Gyazo: <a href="https://gyazo.com/88fa8d7082e026e2018331152ac1ce85">https://gyazo.com/88fa8d7082e026e2018331152ac1ce85</a> --><img alt="Unity Instantiate example" aria-label="Expand Unity Instantiate example" data-expand-keyboard="" data-full-src="Images/88fa8d7082e026e2018331152ac1ce85.png" height="201" loading="lazy" role="button" src="Images/88fa8d7082e026e2018331152ac1ce85.png" tabindex="0" width="480"/></figure></li></ol></div></details><details class="accordion"><summary>7.2 Text Readout Score (extra)</summary><div class="accordion-body"><ol class="source-alpha" type="a"><li><span data-source-p="25"><span>Make UI/Text – call it
+
+“Score Counter” </span></span></li><li><span data-source-p="26"><span>Add Component/Script </span></span></li><li><span data-source-p="27"><span>Create Text “uiText” and
+
+“score” variables</span></span><section class="code-panel code-panel--compact" data-code-type="code" data-source-code-p="28"><div class="code-panel__chrome"><div class="code-panel__dots"><span class="code-panel__dot"></span><span class="code-panel__dot"></span><span class="code-panel__dot"></span></div><div class="code-panel__title">C#</div></div><div aria-label="C#" class="code-panel__body" role="region"><div class="code-panel__line indent-level-0">private Text uiText;</div><div class="code-panel__line indent-level-0">private long score = 0;</div></div></section></li><li><span data-source-p="29"><span>In Start – uiText =
+
+GetComponent&lt;Text&gt;(); </span></span><section class="code-panel code-panel--compact" data-code-type="code" data-source-code-p="30"><div class="code-panel__chrome"><div class="code-panel__dots"><span class="code-panel__dot"></span><span class="code-panel__dot"></span><span class="code-panel__dot"></span></div><div class="code-panel__title">C#</div></div><div aria-label="C#" class="code-panel__body" role="region"><div class="code-panel__line indent-level-0">void Start () {</div><div class="code-panel__line indent-level-1">uiText = this.GetComponent&lt;Text&gt; ();</div><div class="code-panel__line indent-level-1">updateScoreCounter ();</div><div class="code-panel__line indent-level-0">}</div></div></section></li><li><span data-source-p="31"><span>Add Points (run script when
+
+key is pressed - remember how to do this?)
+
+                
+
+                                
+
+                                
+
+                </span></span><section class="code-panel code-panel--compact" data-code-type="code" data-source-code-p="31"><div class="code-panel__chrome"><div class="code-panel__dots"><span class="code-panel__dot"></span><span class="code-panel__dot"></span><span class="code-panel__dot"></span></div><div class="code-panel__title">C#</div></div><div aria-label="C#" class="code-panel__body" role="region"><div class="code-panel__line indent-level-0">public void addPoints(int points){</div><div class="code-panel__line indent-level-1">score += points;</div><div class="code-panel__line indent-level-1">updateScoreCounter ();</div><div class="code-panel__line indent-level-0">}</div></div></section></li><li><span data-source-p="32"><span>Method outside of update:</span></span><section class="code-panel code-panel--compact" data-code-type="code" data-source-code-p="33"><div class="code-panel__chrome"><div class="code-panel__dots"><span class="code-panel__dot"></span><span class="code-panel__dot"></span><span class="code-panel__dot"></span></div><div class="code-panel__title">C#</div></div><div aria-label="C#" class="code-panel__body" role="region"><div class="code-panel__line indent-level-0">private void updateScoreCounter(){</div><div class="code-panel__line indent-level-1">uiText.text = "&lt;color=blue&gt;Score&lt;/color&gt;: " + score;</div><div class="code-panel__line indent-level-0">}</div></div></section></li></ol></div></details><details class="accordion"><summary>7.3 Animate UI Button – Legacy, Basic (extra)</summary><div class="accordion-body"><ol class="source-alpha" type="a"><li><span data-source-p="35"><span>Create
+
+UI Button with a right click in the Hierarchy – <b>UI/Legacy/Button</b></span></span></li><li><span data-source-p="36"><span>Leave
+
+Canvas on the Screen Space Overlay mode and select the button</span></span><figure class="image-figure gyazo-inline" data-source-p="37"><!-- Original published image: https://i.gyazo.com/3d5183b60c46d898345f76d664f9e3f1.png --><!-- Original Gyazo: <a href="https://gyazo.com/3d5183b60c46d898345f76d664f9e3f1">https://gyazo.com/3d5183b60c46d898345f76d664f9e3f1</a> --><img alt="Legacy button in the Unity hierarchy" aria-label="Expand Legacy button in the Unity hierarchy" data-expand-keyboard="" data-full-src="Images/3d5183b60c46d898345f76d664f9e3f1.png" height="120" loading="lazy" role="button" src="Images/3d5183b60c46d898345f76d664f9e3f1.png" tabindex="0" width="172"/></figure></li><li><span data-source-p="39"><span>Change
+
+transition to Animation</span></span><figure class="image-figure gyazo-inline" data-source-p="40"><!-- Original published image: https://i.gyazo.com/70687da2be7f9d27cd8ea533f79c637f.png --><!-- Original Gyazo: <a href="https://gyazo.com/70687da2be7f9d27cd8ea533f79c637f">https://gyazo.com/70687da2be7f9d27cd8ea533f79c637f</a> --><img alt="Button transition set to Animation" aria-label="Expand Button transition set to Animation" data-expand-keyboard="" data-full-src="Images/70687da2be7f9d27cd8ea533f79c637f.png" height="167" loading="lazy" role="button" src="Images/70687da2be7f9d27cd8ea533f79c637f.png" tabindex="0" width="308"/></figure></li><li><span data-source-p="42"><span>Create
+
+and add an Animator Controller</span></span><figure class="image-figure gyazo-inline" data-source-p="43"><!-- Original published image: https://i.gyazo.com/4ef2c7db38ffbc862fe79e157afec400.png --><img alt="Animator Controller setup" aria-label="Expand Animator Controller setup" data-expand-keyboard="" data-full-src="Images/tutorial-07-word-image-08.png" height="349" loading="lazy" role="button" src="Images/tutorial-07-word-image-08.png" tabindex="0" width="480"/></figure><figure class="image-figure gyazo-inline" data-source-p="44"><!-- Original published image: https://i.gyazo.com/4ef2c7db38ffbc862fe79e157afec400.png --><!-- Original Gyazo: <a href="https://gyazo.com/4ef2c7db38ffbc862fe79e157afec400">https://gyazo.com/4ef2c7db38ffbc862fe79e157afec400</a> --><img alt="Animator Controller assigned to the button" aria-label="Expand Animator Controller assigned to the button" data-expand-keyboard="" data-full-src="Images/4ef2c7db38ffbc862fe79e157afec400.png" height="238" loading="lazy" role="button" src="Images/4ef2c7db38ffbc862fe79e157afec400.png" tabindex="0" width="304"/></figure></li><li><span data-source-p="46"><span>Create
+
+other Animations</span></span><ol type="i"><li><span data-source-p="47"><span>Animation
+
+drop down window: where clip name is, select, and drop down to <b>create new
+
+clip</b></span></span></li><li><span data-source-p="48"><span>Create
+
+Highlighted, Pressed, Selected</span></span><figure class="image-figure gyazo-inline" data-source-p="49"><!-- Original published image: https://i.gyazo.com/6f209177ab6cd42f11f966e624250916.png --><!-- Original Gyazo: <a href="https://gyazo.com/6f209177ab6cd42f11f966e624250916">https://gyazo.com/6f209177ab6cd42f11f966e624250916</a> --><img alt="Highlighted, Pressed and Selected animation clips" aria-label="Expand Highlighted, Pressed and Selected animation clips" data-expand-keyboard="" data-full-src="Images/6f209177ab6cd42f11f966e624250916.png" height="318" loading="lazy" role="button" src="Images/6f209177ab6cd42f11f966e624250916.png" tabindex="0" width="480"/></figure></li><li><span data-source-p="51"><span>Make
+
+Transitions to Animations in Animator</span></span><figure class="image-figure gyazo-inline" data-source-p="52"><!-- Original published image: https://i.gyazo.com/73af099baf3054e84473f7a9dc2d4c55.png --><!-- Original Gyazo: <a href="https://gyazo.com/73af099baf3054e84473f7a9dc2d4c55">https://gyazo.com/73af099baf3054e84473f7a9dc2d4c55</a> --><img alt="Animator transitions between button states" aria-label="Expand Animator transitions between button states" data-expand-keyboard="" data-full-src="Images/73af099baf3054e84473f7a9dc2d4c55.png" height="323" loading="lazy" role="button" src="Images/73af099baf3054e84473f7a9dc2d4c55.png" tabindex="0" width="480"/></figure></li><li><span data-source-p="54"><span>Make
+
+trigger parameters in Animator Parameters tab</span></span><figure class="image-figure gyazo-inline" data-source-p="55"><!-- Original published image: https://i.gyazo.com/fc307e44e8f394e6ff89ca72ae55d14e.png --><img alt="Animator trigger parameters" aria-label="Expand Animator trigger parameters" data-expand-keyboard="" data-full-src="Images/tutorial-07-word-image-12.png" height="371" loading="lazy" role="button" src="Images/tutorial-07-word-image-12.png" tabindex="0" width="480"/></figure></li><li><span data-source-p="56"><span>Select
+
+each transition, make conditions for each transition, and select the
+
+appropriate button trigger name for each</span></span><figure class="image-figure gyazo-inline" data-source-p="57"><!-- Original published image: https://i.gyazo.com/fc307e44e8f394e6ff89ca72ae55d14e.png --><!-- Original Gyazo: <a href="https://gyazo.com/fc307e44e8f394e6ff89ca72ae55d14e">https://gyazo.com/fc307e44e8f394e6ff89ca72ae55d14e</a> --><img alt="Transition conditions for button triggers" aria-label="Expand Transition conditions for button triggers" data-expand-keyboard="" data-full-src="Images/fc307e44e8f394e6ff89ca72ae55d14e.png" height="197" loading="lazy" role="button" src="Images/fc307e44e8f394e6ff89ca72ae55d14e.png" tabindex="0" width="480"/></figure></li></ol></li><li><span data-source-p="59"><span>Animation</span></span><ol type="i"><li><span data-source-p="60"><span>Select
+
+Button object in Hierarchy</span></span></li><li><span data-source-p="61"><span>Select
+
+desired animation in Animation window</span></span></li><li><span data-source-p="62"><span>Click
+
+add property</span></span></li><li><span data-source-p="63"><span>Select
+
+Rect Transform: Position, Rotation or Scale as needed</span></span></li></ol></li><li><span data-source-p="64"><span>Color</span></span><ol type="i"><li><span data-source-p="65"><span>Select
+
+Button object in Hierarchy</span></span></li><li><span data-source-p="66"><span>Select
+
+desired animation in Animation window</span></span></li><li><span data-source-p="67"><span>Select
+
+frame desired in timeline (scrub to it)</span></span></li><li><span data-source-p="68"><span>Press
+
+red record button in Animation window</span></span></li><li><span data-source-p="69"><span>Select
+
+and change any parameter desired (color)</span></span></li><li><span data-source-p="70"><span>Untick
+
+record button, scrub to test</span></span></li></ol></li></ol></div></details><details class="accordion"><summary>7.4 Animate UI Button with Text Mesh Pro – TMP (extra)</summary><div class="accordion-body"><details class="accordion accordion--nested embed-accordion"><summary>Video: How Animate UI BUTTONS in Unity (Easiest Way)</summary><div class="accordion-body"><article class="embed-card"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" class="video-embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/afgt9EnHba0" title="How Animate UI BUTTONS in Unity (Easiest Way)"></iframe><p><a href="https://www.youtube.com/watch?v=afgt9EnHba0" rel="noopener noreferrer" target="_blank">How Animate UI BUTTONS in Unity (Easiest Way)</a></p></article></div></details><ol><li><span data-source-p="72"><span>Create button by
+
+right clicking in hierarchy panel and selecting UI/Button - TextMeshPro</span></span></li><li><span data-source-p="73"><span>Note how the
+
+button is on a Canvas and has an additional Text element nested</span></span></li><li><span data-source-p="74"><span>You can
+
+select Legacy or Text Mesh Pro (TMP)</span></span><figure class="image-figure gyazo-inline" data-source-p="75"><!-- Original published image: https://i.gyazo.com/fe5775b76a0636b07cbc32ccc96c8f5f.png --><!-- Original Gyazo: <a href="https://gyazo.com/fe5775b76a0636b07cbc32ccc96c8f5f"><span lang="EN-GB">https://gyazo.com/fe5775b76a0636b07cbc32ccc96c8f5f</span></a> --><img alt="Legacy and TextMeshPro buttons" aria-label="Expand Legacy and TextMeshPro buttons" data-expand-keyboard="" data-full-src="Images/fe5775b76a0636b07cbc32ccc96c8f5f.png" height="354" loading="lazy" role="button" src="Images/fe5775b76a0636b07cbc32ccc96c8f5f.png" tabindex="0" width="492"/></figure><p data-source-p="76"><span>This
+
+shows a legacy button, and a new Text Mesh Pro Button….</span></p><figure class="image-figure gyazo-inline" data-source-p="77"><!-- Original published image: https://i.gyazo.com/f6646630734f66bbebdc6cbd3bd02df4.png --><!-- Original Gyazo: <a href="https://gyazo.com/f6646630734f66bbebdc6cbd3bd02df4"><span lang="EN-GB">https://gyazo.com/f6646630734f66bbebdc6cbd3bd02df4</span></a> --><img alt="Button placement on the canvas" aria-label="Expand Button placement on the canvas" data-expand-keyboard="" data-full-src="Images/f6646630734f66bbebdc6cbd3bd02df4.png" height="318" loading="lazy" role="button" src="Images/f6646630734f66bbebdc6cbd3bd02df4.png" tabindex="0" width="444"/></figure><p data-source-p="78"><span>You can
+
+drag the button down in Rect Transform if you make a few on the canvas to test.
+
+Try two at least.</span></p></li><li><span data-source-p="79"><span>If you select TMP
+
+for the first time, A prompt will come up asking you to install TMP essentials:</span></span><figure class="image-figure gyazo-inline" data-source-p="80"><!-- Original published image: https://i.gyazo.com/fc37ec28d15c5c68b901189dc7a31773.png --><!-- Original Gyazo: <a href="https://gyazo.com/fc37ec28d15c5c68b901189dc7a31773g"><span lang="EN-GB">https://gyazo.com/fc37ec28d15c5c68b901189dc7a31773g</span></a> --><img alt="TextMesh Pro essentials import prompt" aria-label="Expand TextMesh Pro essentials import prompt" data-expand-keyboard="" data-full-src="Images/fc37ec28d15c5c68b901189dc7a31773.png" height="220" loading="lazy" role="button" src="Images/fc37ec28d15c5c68b901189dc7a31773.png" tabindex="0" width="601"/></figure><p data-source-p="86"><span>Import Examples and Extras as well….</span></p><figure class="image-figure gyazo-inline" data-source-p="87"><!-- Original published image: https://i.gyazo.com/2eb3b15798ede689dd8babe811a1eea9.png --><!-- Original Gyazo: <a href="https://gyazo.com/2eb3b15798ede689dd8babe811a1eea9"><span lang="EN-GB">https://gyazo.com/2eb3b15798ede689dd8babe811a1eea9</span></a> --><img alt="TextMesh Pro examples and extras import" aria-label="Expand TextMesh Pro examples and extras import" data-expand-keyboard="" data-full-src="Images/2eb3b15798ede689dd8babe811a1eea9.png" height="362" loading="lazy" role="button" src="Images/2eb3b15798ede689dd8babe811a1eea9.png" tabindex="0" width="488"/></figure></li><li><span data-source-p="88"><span>Drag in fonts on
+
+BB</span></span></li><li><span data-source-p="89"><span>Select and Render
+
+font to textmeshpro</span></span><ol type="a"><li><span data-source-p="90"><span>Go to top Menu –
+
+Window/TextMeshPro/FontAssetCreator</span></span></li><li><span data-source-p="91"><span>Drag font to use
+
+into Source Font File box, and select Generate Font Atlas button</span></span></li><li><span data-source-p="92"><span>PRESS SAVE TO SAVE
+
+OUT THE FONT – Ideally create a font folder.</span></span><figure class="image-figure gyazo-inline" data-source-p="93"><!-- Original published image: https://i.gyazo.com/bfd25238350ba91e23e068b6de24af1f.png --><!-- Original Gyazo: <a href="https://gyazo.com/bfd25238350ba91e23e068b6de24af1f"><span lang="EN-GB">https://gyazo.com/bfd25238350ba91e23e068b6de24af1f</span></a> --><img alt="TextMesh Pro font asset creator" aria-label="Expand TextMesh Pro font asset creator" data-expand-keyboard="" data-full-src="Images/bfd25238350ba91e23e068b6de24af1f.png" height="582" loading="lazy" role="button" src="Images/bfd25238350ba91e23e068b6de24af1f.png" tabindex="0" width="320"/></figure><figure class="image-figure gyazo-inline" data-source-p="94"><!-- Original published image: https://i.gyazo.com/120a7600cc4b5f2570447cd08abb87a2.png --><!-- Original Gyazo: <a href="https://gyazo.com/120a7600cc4b5f2570447cd08abb87a2"><span lang="EN-GB">https://gyazo.com/120a7600cc4b5f2570447cd08abb87a2</span></a> --><img alt="Generated font atlas settings" aria-label="Expand Generated font atlas settings" data-expand-keyboard="" data-full-src="Images/120a7600cc4b5f2570447cd08abb87a2.png" height="570" loading="lazy" role="button" src="Images/120a7600cc4b5f2570447cd08abb87a2.png" tabindex="0" width="315"/></figure><figure class="image-figure gyazo-inline" data-source-p="95"><!-- Original published image: https://i.gyazo.com/55d20d6eb77680d593ee2a30d35a167e.png --><!-- Original Gyazo: <a href="https://gyazo.com/55d20d6eb77680d593ee2a30d35a167e"><span lang="EN-GB">https://gyazo.com/55d20d6eb77680d593ee2a30d35a167e</span></a> --><img alt="Saving the generated font asset" aria-label="Expand Saving the generated font asset" data-expand-keyboard="" data-full-src="Images/55d20d6eb77680d593ee2a30d35a167e.png" height="136" loading="lazy" role="button" src="Images/55d20d6eb77680d593ee2a30d35a167e.png" tabindex="0" width="601"/></figure></li></ol></li><li><span data-source-p="96"><span>Drag font into
+
+Button Font Asset Box</span></span><ol type="a"><li><span data-source-p="97"><span>Adjust font size
+
+and color as desired</span></span><figure class="image-figure gyazo-inline" data-source-p="98"><!-- Original published image: https://i.gyazo.com/a9cdfa734d5716d41ab450cef9d1cea7.png --><!-- Original Gyazo: <a href="https://gyazo.com/a9cdfa734d5716d41ab450cef9d1cea7"><span lang="EN-GB">https://gyazo.com/a9cdfa734d5716d41ab450cef9d1cea7</span></a> --><img alt="TextMesh Pro button font settings" aria-label="Expand TextMesh Pro button font settings" data-expand-keyboard="" data-full-src="Images/a9cdfa734d5716d41ab450cef9d1cea7.png" height="775" loading="lazy" role="button" src="Images/a9cdfa734d5716d41ab450cef9d1cea7.png" tabindex="0" width="438"/></figure></li></ol></li><li><span data-source-p="99"><span>Adjust UI button</span></span><ol type="a"><li><span data-source-p="100"><span>Size</span></span></li><li><span data-source-p="101"><span>Position</span></span></li><li><span data-source-p="102"><span>color</span></span></li><li><span data-source-p="103"><span>Select Sprite
+
+image?</span></span></li><li><span data-source-p="104"><span>Slice</span></span></li><li><span data-source-p="105"><span>Borders? Texture
+
+border</span></span><figure class="image-figure gyazo-inline" data-source-p="106"><!-- Original published image: https://i.gyazo.com/772316ad6dc9ccfeae2b2b3fbcd161fb.png --><!-- Original Gyazo: <a href="https://gyazo.com/772316ad6dc9ccfeae2b2b3fbcd161fb"><span lang="EN-GB">https://gyazo.com/772316ad6dc9ccfeae2b2b3fbcd161fb</span></a> --><img alt="Button sprite and border settings" aria-label="Expand Button sprite and border settings" data-expand-keyboard="" data-full-src="Images/772316ad6dc9ccfeae2b2b3fbcd161fb.png" height="705" loading="lazy" role="button" src="Images/772316ad6dc9ccfeae2b2b3fbcd161fb.png" tabindex="0" width="274"/></figure></li></ol></li><li><span data-source-p="107"><span>Transition –
+
+Animation</span></span><ol type="a"><li><span data-source-p="108"><span>Switch from Color
+
+Tint Transitions to Animation</span></span><figure class="image-figure gyazo-inline" data-source-p="109"><!-- Original published image: https://i.gyazo.com/dc491b9db7829eb8c04280427c293f8d.png --><!-- Original Gyazo: <a href="https://gyazo.com/dc491b9db7829eb8c04280427c293f8d"><span lang="EN-GB">https://gyazo.com/dc491b9db7829eb8c04280427c293f8d</span></a> --><img alt="Button transition set to Animation" aria-label="Expand Button transition set to Animation" data-expand-keyboard="" data-full-src="Images/dc491b9db7829eb8c04280427c293f8d.png" height="301" loading="lazy" role="button" src="Images/dc491b9db7829eb8c04280427c293f8d.png" tabindex="0" width="440"/></figure></li><li><span data-source-p="110"><span>Autogenerate
+
+Animation (press this button below animation list)</span></span></li><li><span data-source-p="111"><span>Save As Animation
+
+Controller</span></span></li><li><span data-source-p="112"><span>Open Animator,
+
+Animation windows</span></span><figure class="image-figure gyazo-inline" data-source-p="113"><!-- Original published image: https://i.gyazo.com/0e80677075e9291ed53d6f289361f086.png --><!-- Original Gyazo: <a href="https://gyazo.com/0e80677075e9291ed53d6f289361f086"><span lang="EN-GB">https://gyazo.com/0e80677075e9291ed53d6f289361f086</span></a> --><img alt="Animator and Animation windows" aria-label="Expand Animator and Animation windows" data-expand-keyboard="" data-full-src="Images/0e80677075e9291ed53d6f289361f086.png" height="266" loading="lazy" role="button" src="Images/0e80677075e9291ed53d6f289361f086.png" tabindex="0" width="601"/></figure></li><li><span data-source-p="114"><span class="source-highlight-yellow">Select
+
+animation and in inspector turn off loop time in inspector window – test best
+
+option...</span></span><figure class="image-figure gyazo-inline" data-source-p="115"><!-- Original published image: https://i.gyazo.com/ca54bf000f83adf329f6a4a1118b1535.png --><!-- Original Gyazo: <a href="https://gyazo.com/ca54bf000f83adf329f6a4a1118b1535"><span lang="EN-GB">https://gyazo.com/ca54bf000f83adf329f6a4a1118b1535</span></a> --><img alt="Animation clip Inspector settings" aria-label="Expand Animation clip Inspector settings" data-expand-keyboard="" data-full-src="Images/ca54bf000f83adf329f6a4a1118b1535.png" height="230" loading="lazy" role="button" src="Images/ca54bf000f83adf329f6a4a1118b1535.png" tabindex="0" width="601"/></figure></li><li><span data-source-p="116"><span>To adjust
+
+animations, select button or text in hierarchy</span></span><ol type="i"><li><span data-source-p="117"><span>Open Animation
+
+Window</span></span></li><li><span data-source-p="118"><span>Select animation
+
+from drop down in animaton</span></span></li><li><span data-source-p="119"><span>Add properties to
+
+Animate with Add Property button, scroll down and expand menus to select, and
+
+click on +</span></span></li><li><span data-source-p="120"><span>Try animating <b>RectTransform/Scale</b>
+
+for the <b>Highlighted</b> Animation</span></span><figure class="image-figure gyazo-inline" data-source-p="121"><!-- Original published image: https://i.gyazo.com/6e966c775324c9220c7e7c598922ead6.png --><!-- Original Gyazo: <a href="https://gyazo.com/6e966c775324c9220c7e7c598922ead6"><span lang="EN-GB">https://gyazo.com/6e966c775324c9220c7e7c598922ead6</span></a> --><img alt="Animating button scale" aria-label="Expand Animating button scale" data-expand-keyboard="" data-full-src="Images/6e966c775324c9220c7e7c598922ead6.png" height="238" loading="lazy" role="button" src="Images/6e966c775324c9220c7e7c598922ead6.png" tabindex="0" width="601"/></figure></li><li><span data-source-p="122"><span>Drag timeline to
+
+between keys, and adjust parameters to save a new key</span></span></li><li><span data-source-p="123"><span>You can also press
+
+the red record button and just scale with the tools in the scene window at the
+
+timeline you want</span></span></li><li><span data-source-p="124"><span>Try 1.05 for X,Y,Z
+
+scaling</span></span></li><li><span data-source-p="125"><span>Select and drag
+
+keys for exact positioning</span></span></li><li><span data-source-p="126"><span>viiii. Test with<b>
+<span class="source-highlight-yellow">Image Color</span> </b>change for Highlighted
+
+Animation, and a slight rotation back and forth for the pressed animation to
+
+give a shake when it gets pressed.</span></span></li><li><span data-source-p="127"><span>Animate the text as
+
+well.</span></span></li><li><span data-source-p="128"><span>You can add a
+
+button sprite image, and even animate the button sprite or change it out for
+
+each animation. Try adding a sprite with transparency for a frame.</span></span><figure class="image-figure gyazo-inline" data-source-p="129"><!-- Original published image: https://i.gyazo.com/f1a9477587a6d9df893b021cbae9e05b.png --><!-- Original Gyazo: <a href="https://gyazo.com/f1a9477587a6d9df893b021cbae9e05b"><span lang="EN-GB">https://gyazo.com/f1a9477587a6d9df893b021cbae9e05b</span></a> --><img alt="Button animation example" aria-label="Expand Button animation example" data-expand-keyboard="" data-full-src="Images/f1a9477587a6d9df893b021cbae9e05b.png" height="253" loading="lazy" role="button" src="Images/f1a9477587a6d9df893b021cbae9e05b.png" tabindex="0" width="591"/></figure><figure class="image-figure gyazo-inline" data-source-p="130"><!-- Original published image: https://i.gyazo.com/31efbb8a5f1266954113046e605ac578.png --><!-- Original Gyazo: <a href="https://gyazo.com/31efbb8a5f1266954113046e605ac578"><span lang="EN-GB">https://gyazo.com/31efbb8a5f1266954113046e605ac578</span></a> --><img alt="Button animation timeline example" aria-label="Expand Button animation timeline example" data-expand-keyboard="" data-full-src="Images/31efbb8a5f1266954113046e605ac578.png" height="266" loading="lazy" role="button" src="Images/31efbb8a5f1266954113046e605ac578.png" tabindex="0" width="597"/></figure></li></ol></li></ol></li></ol></div></details></main><script src="pilot-week-08/assets/js/site.js"></script></body></html>

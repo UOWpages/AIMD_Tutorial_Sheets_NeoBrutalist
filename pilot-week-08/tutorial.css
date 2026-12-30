@@ -11,6 +11,10 @@
 .tutorial-03 .accordion-body ol ol ol ol ol { list-style-type: lower-alpha; }
 .tutorial-04-05 .accordion-body ol ol ol ol { list-style-type: decimal; }
 .tutorial-04-05 .image-figure { width: min(100%, 360px); }
+.tutorial-07 .accordion-body ol.source-alpha { list-style-type: lower-alpha; }
+.tutorial-07 .accordion-body ol.source-alpha ol { list-style-type: lower-roman; }
+.tutorial-07 .image-figure { width: min(100%, 360px); }
+.tutorial-07 .gyazo-inline + p { display: block; }
 .content-page-area a { overflow-wrap: anywhere; }
 .content-page-area .accordion-body li > p:not(.image-figure),
 .content-page-area .accordion-body li > ol { margin-bottom: 0; }

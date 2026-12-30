@@ -215,7 +215,7 @@
     });
 
     rootDocument
-      .querySelectorAll(".content-page-area img, .home-content img")
+      .querySelectorAll(".content-page-area img, .home-content img, .lecture-fullbleed .notes img[data-expand-keyboard]")
       .forEach((img) => {
         if (!img.closest(".video-preview-link")) img.classList.add("image-expandable");
       });
@@ -225,7 +225,7 @@
       if (!(target instanceof Element)) return;
 
       const image = target.closest(
-        ".content-page-area img, .home-content img, .lecture-fullbleed .slide-image-column img"
+        ".content-page-area img, .home-content img, .lecture-fullbleed .slide-image-column img, .lecture-fullbleed .notes img[data-expand-keyboard]"
       );
       if (!(image instanceof HTMLImageElement)) return;
       if (image.closest(".image-lightbox")) return;
@@ -401,7 +401,7 @@
     });
   };
 
-  const isLecturePageKey = (pageKey) => /^(?:pages\/lect-[^/]+|lecture)\.html$/i.test(normalizePageKey(pageKey || ""));
+  const isLecturePageKey = (pageKey) => /^(?:pages\/lect-[^/]+|lecture(?:-[^/]+)?)\.html$/i.test(normalizePageKey(pageKey || ""));
   const isTutorialPageKey = (pageKey) => {
     const normalizedKey = normalizePageKey(pageKey || "");
     return /^(?:pages\/tut-[^/]+|tutorial(?:-[^/]+)?)\.html$/i.test(normalizedKey) ||
@@ -783,7 +783,7 @@
       meta?.classList.remove("content-meta--overview");
       setMeta(label);
     }
-    setFramePageSource(currentSourcePageKey);
+    setFramePageSource(link.dataset.sourcePage || link.getAttribute("href") || pageKey);
     frame.style.display = "block";
     home.hidden = true;
 

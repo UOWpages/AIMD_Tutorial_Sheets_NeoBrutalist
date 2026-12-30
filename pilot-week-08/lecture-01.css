@@ -1,0 +1,69 @@
+body.lecture-01 .slide-content .accordion-body .source-yellow { color: #ffff00; }
+body.lecture-01 .slide-content .accordion-body .source-red { color: #ff9a9a; }
+body.lecture-01 .slide-content .accordion-body .source-pale-blue { color: #8cb3e3; }
+
+body.lecture-01 .slide-image-column {
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0.6rem 0;
+}
+
+body.lecture-01 .slide-image-column img { cursor: zoom-in; }
+body.lecture-01 .notes .note-text { grid-column: 1 / -1; }
+body.lecture-01 .source-assessment-substep { display: inline-block; padding-left: 1.5rem; }
+
+body.lecture-01 .slide-content .poster37-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(16rem, 2fr);
+  grid-template-areas: "header links" "content links";
+  gap: 0.8rem 1.2rem;
+  align-items: start;
+}
+body.lecture-01 .poster37-header { grid-area: header; min-width: 0; }
+body.lecture-01 .poster37-links { grid-area: links; min-width: 0; overflow-wrap: anywhere; }
+body.lecture-01 .poster37-links .video-accordion > summary > span { flex: 1; min-width: 0; }
+body.lecture-01 .poster37-links .video-accordion > summary::after { flex-shrink: 0; margin-left: 2.5rem; }
+body.lecture-01 .poster37-content { grid-area: content; min-width: 0; }
+body.lecture-01 .poster37-university,
+body.lecture-01 .poster37-heading,
+body.lecture-01 .poster37-logos {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+body.lecture-01 .poster37-heading { align-items: flex-start; }
+body.lecture-01 .poster37-heading > div { min-width: 0; }
+body.lecture-01 .poster37-heading .poster37-mark { flex: 0 0 4rem; width: 4rem; }
+body.lecture-01 .poster37-university .source-layout-fragment { flex: 0 0 0.8rem; width: 0.8rem; }
+body.lecture-01 .poster37-layout figure.slide-image-column { display: block; margin: 0; }
+body.lecture-01 .poster37-layout figure.slide-image-column img {
+  display: block;
+  max-width: 100%;
+  max-height: none;
+  height: auto;
+}
+body.lecture-01 .poster37-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  align-items: start;
+  margin-bottom: 0.75rem;
+}
+body.lecture-01 .poster37-row > * { min-width: 0; }
+body.lecture-01 .poster37-logos { flex-wrap: wrap; }
+body.lecture-01 .poster37-logos figure.slide-image-column { flex: 0 1 auto; max-width: 6rem; }
+body.lecture-01 .poster37-logos figure.slide-image-column img {
+  width: auto;
+  max-width: 6rem;
+  max-height: 2.8rem;
+  object-fit: contain;
+}
+body.lecture-01 .poster37-logos p { margin: 0; }
+@media (max-width: 800px) {
+  body.lecture-01 .slide-content .poster37-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "header" "links" "content";
+  }
+}
+@media (max-width: 600px) {
+  body.lecture-01 .poster37-row { grid-template-columns: minmax(0, 1fr); }
+}
