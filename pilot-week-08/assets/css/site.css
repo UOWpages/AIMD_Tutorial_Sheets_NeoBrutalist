@@ -271,6 +271,30 @@ a:hover {
   background: #c2e0ff;
 }
 
+.nav-group[data-nav-group="lectures"] a[href^="https://uowpages.github.io/_Modules_Unity_Site/"]:not([aria-current="page"]),
+.compact-list a[href^="https://uowpages.github.io/_Modules_Unity_Site/"] {
+  background: #67e8f9;
+  color: #111111;
+}
+
+.nav-group[data-nav-group="lectures"] a[href^="https://uowpages.github.io/_Modules_Unity_Site/"]:not([aria-current="page"]):hover,
+.nav-group[data-nav-group="lectures"] a[href^="https://uowpages.github.io/_Modules_Unity_Site/"]:not([aria-current="page"]):focus-visible,
+.compact-list a[href^="https://uowpages.github.io/_Modules_Unity_Site/"]:hover,
+.compact-list a[href^="https://uowpages.github.io/_Modules_Unity_Site/"]:focus-visible {
+  background: #22d3ee;
+  color: #111111;
+}
+
+.compact-list a[href^="https://uowpages.github.io/_Modules_Unity_Site/"] {
+  display: inline-block;
+  border: 2px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 0.55rem;
+  box-shadow: 3px 3px 0 #111111;
+  text-decoration: none;
+  font-weight: 700;
+}
+
 .nav-group[data-nav-group="tutorials"] a:not([aria-current="page"]) {
   background: #f1e2ff;
 }

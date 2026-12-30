@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>AIMD | Lecture 05a - Unity New Input, FPC, Basic VS and UI</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/site.css" rel="stylesheet"/>
+<link href="assets/css/slideshow.css" rel="stylesheet"/>
+<link href="lecture.css?v=20261230-4" rel="stylesheet"/>
+<link href="lecture-02.css?v=20261230-4" rel="stylesheet"/>
+<noscript><style>body.lecture-fullbleed{overflow:auto;height:auto}body.lecture-fullbleed .slideshow-container{visibility:visible;display:block;height:auto}body.lecture-fullbleed .slide{display:block;height:auto;overflow:visible}body.lecture-fullbleed .slide-title{display:block}body.lecture-fullbleed .slide-content,body.lecture-fullbleed .slide-content .accordion-scroll{overflow:visible;height:auto}.slide-controls,.keyboard-hint{display:none}</style></noscript>
+</head>
+<body class="lecture-fullbleed lecture-02">
+<div class="slideshow-container">
+<div class="slide active">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI</summary><div class="accordion-body">
+<p data-level="0">6MMCS004W									Lecture 5a</p>
+<p data-level="0">Module information, 1st semester</p>
+<p data-level="0">Academic year 2026-2027</p>
+</div></details>
+<details class="accordion"><summary>View original slide 1</summary><div class="accordion-body"><img alt="Original PowerPoint slide 1" loading="lazy" src="original/lecture-05a/slide-01.png"/></div></details>
+<details class="accordion"><summary>Original sources and pilot information</summary><div class="accordion-body"><p><a href="../index.html" target="_top">AIMD tutorial hub</a> | <a href="index.html">Pilot sitemap</a></p><p>Lecture 05a pilot converted from the original PowerPoint. The original slide images and available speaker notes are included.</p><p><a href="../Docs/Lectures%202026%202027/Lecture%20Week%2005a%20-%20Unity%20New%20Input,%20FPC,%20Basic%20VS%20and%20UI.pptx">Original PowerPoint</a></p></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button" disabled>← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">1 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Recap</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Recap</summary><div class="accordion-body">
+<p data-level="0">Import Café,</p>
+<p data-level="0">Tut 04 05 Demo Project,</p>
+<p data-level="0">CW2 Basic Loop Projects</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 2</summary><div class="accordion-body"><img alt="Original PowerPoint slide 2" loading="lazy" src="original/lecture-05a/slide-02.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">2 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Troubleshooting</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Troubleshooting</summary><div class="accordion-body">
+<p data-level="0">Splashtop</p>
+<p data-level="0">https://learning.westminster.ac.uk/ultra/courses/_82652_1/outline/edit/document/_3097088_1?courseId=_82652_1</p>
+<p data-level="0">Play/Play-Pause Buttons selected in Unity</p>
+<p data-level="0">You lose all adjustments made while these are on</p>
+<p data-level="0">Do not work off H Drive or USB drive!!!</p>
+<p data-level="0">Your scene will get errors and get corrupted !!! 	Instead, save work on google drive or onedrive as a zip, copy over to C:Temp at start of tutorial, and save scenes, save project, exit Unity, then zip up whole project and copy back to cloud drive at the end of tutorial. Or you can use Unity Collaborate in top right when signed in - sheet on that later.</p>
+<p data-level="0">CW1 will be Blackboard/Google Drive Link submission</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 3</summary><div class="accordion-body"><img alt="Original PowerPoint slide 3" loading="lazy" src="original/lecture-05a/slide-03.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">3 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Adobe Fuse/Mixamo Troubleshooting</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Adobe Fuse/Mixamo Troubleshooting</summary><div class="accordion-body">
+<p data-level="0">Steam Fuse – troubles connecting to Mixamo:</p>
+<p data-level="0">Create Fuse character</p>
+<p data-level="0">Export as Obj with materials and textures</p>
+<p data-level="0">Zip all and upload to mixamo</p>
+<p data-level="0">Download Tpose with skin as “Unity Fbx”</p>
+<p data-level="0">Eyelash Fix: https://steamcommunity.com/app/257400/discussions/0/630800443395998303/</p>
+<p data-level="0">Bodge for now… also in tutorial sheet</p>
+<p data-level="0">Quick Fix (Bodge) for Eyelashes</p>
+<p data-level="0">Duplicate Body Diffuse material - Transparent</p>
+<p data-level="0">Select default model in Malcolm (eyelashes)</p>
+<p data-level="0">Drag material into eyelash model</p>
+<p data-level="0">Mixamo Materials Fix</p>
+<p data-level="0">Motionbuilder - Dial down Specular in Motionbuilder</p>
+<p data-level="0">Unity - Change transparent to Opaque in Unity</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 4</summary><div class="accordion-body"><img alt="Original PowerPoint slide 4" loading="lazy" src="original/lecture-05a/slide-04.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">4 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Lectures / Tutorials Overview for CW2</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Lectures / Tutorials Overview for CW2</summary><div class="accordion-body">
+<p data-level="0">Week 7 – Flowchart, Visual Scripting, FPC, Assets</p>
+<p data-level="0">Week 8 – iPad Till with Unity UI and Visual Scripting, Diner Asset</p>
+<p data-level="0">Week 9 – Prefabs, Spawning, Asset Interactivity, Diner system</p>
+<p data-level="0">Week 10 – Full system Interactivity</p>
+<p data-level="0">Week 11 – Lighting and Shaders</p>
+<p data-level="0">Week 12 – Troubleshooting, Feedback</p>
+<p data-level="0">WIP Video Due on: See below</p>
+<p data-level="0">Peer Review by: See below</p>
+<p data-level="0">CW2 Due: See below</p>
+<p data-level="0">https://docs.google.com/document/d/1_LZXezYgR9DxqmeU2tRWCcEDQo5uN4z8_cpL5I-VaoY/edit</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 5</summary><div class="accordion-body"><img alt="Original PowerPoint slide 5" loading="lazy" src="original/lecture-05a/slide-05.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">5 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: iPad Till</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: iPad Till</summary><div class="accordion-body">
+<p data-level="0">Unity UI Text Display</p>
+<p data-level="0">Shows inventory info – kitchen</p>
+<p data-level="0">Shows Diner info – individual at start</p>
+<p data-level="0">Shows overall scores</p>
+<p data-level="0">Unity UI Button Interaction</p>
+<p data-level="0">Seat Tables of Diner prefabs</p>
+<p data-level="0">Take orders from Diners</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 6</summary><div class="accordion-body"><img alt="Original PowerPoint slide 6" loading="lazy" src="original/lecture-05a/slide-06.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">6 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI</summary><div class="accordion-body">
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 7</summary><div class="accordion-body"><img alt="Original PowerPoint slide 7" loading="lazy" src="original/lecture-05a/slide-07.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">7 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</summary><div class="accordion-body">
+<p data-level="0">UnityEngine.UI Namespace - using UnityEngine.UI;Canvas, RectTransform</p>
+<p data-level="0">Button, Image, Panel, Text</p>
+<p data-level="0">Prefabs</p>
+<p data-level="0">Events, Event Triggers</p>
+<p data-level="0">Slider</p>
+<p data-level="0">Transitions</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 8</summary><div class="accordion-body"><img alt="Original PowerPoint slide 8" loading="lazy" src="original/lecture-05a/slide-08.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">8 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</summary><div class="accordion-body">
+<p data-level="0">using UnityEngine.UI;</p>
+<p data-level="0">Canvas – Base component of UI</p>
+<p data-level="0">Screen Space Overlay – exactly to screen size, nothing rendered in front</p>
+<p data-level="0">Screen Space Camera – Similar, but affected by camera settings</p>
+<p data-level="0">(Perspective vs orthographic)</p>
+<p data-level="0">World Space – makes a 3D world object</p>
+<p data-level="0">(in game screens)</p>
+<p data-level="0">Drawn in Hierarchy order</p>
+<p data-level="0">Images, Buttons, Text all children of this</p>
+<p data-level="0">Dragged into boxes to wire up</p>
+<p data-level="0">Event System</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 9</summary><div class="accordion-body"><img alt="Original PowerPoint slide 9" loading="lazy" src="original/lecture-05a/slide-09.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">9 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</summary><div class="accordion-body">
+<p data-level="0">https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-events-and-event-triggers</p>
+<p data-level="0">using UnityEngine.UI;</p>
+<p data-level="0">Event System - Game Object</p>
+<p data-level="0">Allows UI elements to be selected</p>
+<p data-level="0">Input Modules</p>
+<p data-level="0">Gamepad and keyboard/mouse</p>
+<p data-level="0">Touch</p>
+<p data-level="0">Old Unity Input is a Class and a manager</p>
+<p data-level="0">We will use both, as the Standard assets uses New Input (summer 2021), but our Unity UI interactions want Old Input or adjustments:</p>
+<p data-level="0">https://www.youtube.com/watch?v=7h1cnGggY2M</p>
+<p data-level="0">Determine Event Firing for UI</p>
+<p data-level="0">OnClick event – Pointer Down and Pointer Up Event needed in Component</p>
+<p data-level="0">Button Component has Function list box</p>
+<p data-level="0">EventTrigger</p>
+<p data-level="0">Image Component would need this</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 10</summary><div class="accordion-body"><img alt="Original PowerPoint slide 10" loading="lazy" src="original/lecture-05a/slide-10.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">10 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</summary><div class="accordion-body">
+<p data-level="0">https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-events-and-event-triggers</p>
+<p data-level="0">using UnityEngine.UI;</p>
+<p data-level="0">Determine Event Firing for UI</p>
+<p data-level="0">OnClick event – Pointer Down and Pointer Up Event needed in Component</p>
+<p data-level="0">Button Component has Function list box</p>
+<p data-level="0">EventTrigger</p>
+<p data-level="0">Image Component would need this</p>
+<p data-level="0">Dragging Game Object in will expose Functions for use</p>
+<p data-level="0">Must be Public, Void, and of no or 1 parameter of: float, int, str, or Object</p>
+<p data-level="0">Can call on attached scripts as well</p>
+<p data-level="0">access as component in script or</p>
+<p data-level="0">drag itself into box</p>
+<p data-level="0">However - Visual Scripting this year uses the events as nodes in the Script Graph. Same concept, different approach.</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 11</summary><div class="accordion-body"><img alt="Original PowerPoint slide 11" loading="lazy" src="original/lecture-05a/slide-11.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">11 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture https://www.lynda.com/Unity-tutorials/Create-...</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture https://www.lynda.com/Unity-tutorials/Create-...</summary><div class="accordion-body">
+<p data-level="0">Text – most fundamental UI element</p>
+<p data-level="0">display game readouts, dialogue, instructions, menus</p>
+<p data-level="0">Wired up by dragging Text Element into exposed Public Var Box of Scripts</p>
+<p data-level="0">Used in conjunction with other elements</p>
+<p data-level="0">pre built into buttons as child</p>
+<p data-level="0">Creating UI text creates Canvas Parent</p>
+<p data-level="0">Zero out, adjustments</p>
+<p data-level="0">Modify at runtime with scripts</p>
+<p data-level="0">Text Readout Tutorial</p>
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_4.html</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 12</summary><div class="accordion-body"><img alt="Original PowerPoint slide 12" loading="lazy" src="original/lecture-05a/slide-12.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">12 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</summary><div class="accordion-body">
+<p data-level="0">https://www.lynda.com/Unity-tutorials/Create-button-element/489008/519845-4.html</p>
+<p data-level="0">Button – most Common UI element</p>
+<p data-level="0">Direct Interaction</p>
+<p data-level="0">Comes with text element</p>
+<p data-level="0">Can use images</p>
+<p data-level="0">Creating UI text creates Canvas Parent</p>
+<p data-level="0">Zero out, Adjust rect transform</p>
+<p data-level="0">Has transition (hover, click)</p>
+<p data-level="0">Event Handler</p>
+<p data-level="0">On Click</p>
+<p data-level="0">Modify Text Element of Button at runtime	Drag Text element into OnClick Box</p>
+<p data-level="0">Modify Text Object, Script, and string text Property in function to I’m clicked</p>
+<p data-level="0">dynamic objects cant be selected.</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 13</summary><div class="accordion-body"><img alt="Original PowerPoint slide 13" loading="lazy" src="original/lecture-05a/slide-13.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">13 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Layout</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Layout</summary><div class="accordion-body">
+<p data-level="0">https://unity3d.com/learn/tutorials/modules/beginner/ui/rect-transform?playlist=17111</p>
+<p data-level="0">Rect Transform, Anchors</p>
+<p data-level="0">Canvas, Text, Buttons, all have these</p>
+<p data-level="0">These are nested</p>
+<p data-level="0">Have 3D elements</p>
+<p data-level="0">Zero these out at start for best results</p>
+<p data-level="0">Rect Tool/Transform</p>
+<p data-level="0">This is the adjustment in world space in the scene</p>
+<p data-level="0">All elements respond to translate, rotate, and scale in scene window</p>
+<p data-level="0">These values are reflected in the Rect Transform readouts above</p>
+<p data-level="0">Pivot point for Rect (blue ring) can be moved</p>
+<p data-level="0">Local or Global</p>
+<p data-level="0">Anchors</p>
+<p data-level="0">Anchors are shown for the parent element</p>
+<p data-level="0">These are 4 small triangles</p>
+<p data-level="0">Transform is from Anchor to Pivot</p>
+<p data-level="0">Separated Anchor corners allow scaling of elements when parent is scaled</p>
+<p data-level="0">Normally we will keep all anchors together in one point in the pivot</p>
+<p data-level="0">Scaling is done beforehand and fixed</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 14</summary><div class="accordion-body"><img alt="Original PowerPoint slide 14" loading="lazy" src="original/lecture-05a/slide-14.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">14 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Layout</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Layout</summary><div class="accordion-body">
+<p data-level="0">https://unity3d.com/learn/tutorials/modules/beginner/ui/rect-transform?playlist=17111</p>
+<p data-level="0">Typical Pivot and Anchor layouts:</p>
+<p data-level="0">All together in Pivot</p>
+<p data-level="0">At all corners of element</p>
+<p data-level="0">At all corners of parent</p>
+<p data-level="0">At Two corners</p>
+<p data-level="0">Common Configurations in Pivot and Anchor presets window</p>
+<p data-level="0">Press Button</p>
+<p data-level="0">Current choice shown</p>
+<p data-level="0">Arranged in Matrix</p>
+<p data-level="0">Fixed in Middle</p>
+<p data-level="0">Stretch around edge</p>
+<p data-level="0">Hold Down Shift – also set pivot</p>
+<p data-level="0">Hold Down Alt – also set position</p>
+<p data-level="0">Scaling is not transform! Scale affects fonts, borders</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 15</summary><div class="accordion-body"><img alt="Original PowerPoint slide 15" loading="lazy" src="original/lecture-05a/slide-15.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">15 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Architecture</summary><div class="accordion-body">
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_4.html</p>
+<p data-level="0">Basics:</p>
+<p data-level="0">HUD Text Readout from Script Public Variablehttp://www.noorcon.com/articles/Unity3D_Game_Programming_Part_4.html</p>
+<p data-level="0">Button OnClick Event Handling (Associated Functions must be public and void)</p>
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_4.html</p>
+<p data-level="0">Button Runtime text feedbackhttps://www.lynda.com/Unity-tutorials/Create-button-element/489008/519845-4.html</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 16</summary><div class="accordion-body"><img alt="Original PowerPoint slide 16" loading="lazy" src="original/lecture-05a/slide-16.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">16 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI HUD</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI HUD</summary><div class="accordion-body">
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_4.html</p>
+<p data-level="0">Text Readouts on Panels- Basic</p>
+<p data-level="0">using UnityEngine;</p>
+<p data-level="0">using UnityEngine.UI;</p>
+<p data-level="0">using System.Collections;</p>
+<p data-level="0">public class cube1Rotate : MonoBehaviour {</p>
+<p data-level="0">// variable to store Text UI Element</p>
+<p data-level="0">public Text lblCube1Position;</p>
+<p data-level="0">private string position = &quot;&quot;;</p>
+<p data-level="0">// Use this for initialization</p>
+<p data-level="0">void Start () {</p>
+<p data-level="0">}</p>
+<p data-level="0">// Update is called once per frame</p>
+<p data-level="0">void Update () {</p>
+<p data-level="0">// Rotate our game object around it&#x27;s y-axis</p>
+<p data-level="0">transform.Rotate (new Vector3 (0, 1, 0), 1);</p>
+<p data-level="0">if (this.lblCube1Position != null) {</p>
+<p data-level="0">position = string.Format(&quot;P:&lt;{0:F2},{1:F2},{2:F2}&gt;; R:&lt;{3:F2},{4:F2},{5:F2}&gt;&quot;,</p>
+<p data-level="0">transform.localPosition.x,</p>
+<p data-level="0">transform.localPosition.y,</p>
+<p data-level="0">transform.localPosition.z,</p>
+<p data-level="0">transform.localEulerAngles.x,</p>
+<p data-level="0">transform.localEulerAngles.y,</p>
+<p data-level="0">transform.localEulerAngles.z);</p>
+<p data-level="0">this.lblCube1Position.text = position;</p>
+<p data-level="0">}</p>
+<p data-level="0">}</p>
+<p data-level="0">}</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 17</summary><div class="accordion-body"><img alt="Original PowerPoint slide 17" loading="lazy" src="original/lecture-05a/slide-17.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">17 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI HUD Text Readout Score – Simplified</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI HUD Text Readout Score – Simplified</summary><div class="accordion-body">
+<p data-level="0">UI Cookbook chapter 2</p>
+<p data-level="0">1. Make UI/Text – call Score Counter</p>
+<p data-level="0">2. Add Component/Script</p>
+<p data-level="0">3. Create Text uiText and score variables</p>
+<p data-level="0">private Text uiText;</p>
+<p data-level="0">private long score = 0;</p>
+<p data-level="0">4. In Start – uiText = GetComponent&lt;Text&gt;();</p>
+<p data-level="0">void Start () {</p>
+<p data-level="0">uiText = this.GetComponent&lt;Text&gt; ();</p>
+<p data-level="0">updateScoreCounter ();</p>
+<p data-level="0">}</p>
+<p data-level="0">5. Add Points</p>
+<p data-level="0">public void addPoints(int points){</p>
+<p data-level="0">score += points;</p>
+<p data-level="0">updateScoreCounter ();</p>
+<p data-level="0">}</p>
+<p data-level="0">6. Update</p>
+<p data-level="0">private void updateScoreCounter(){</p>
+<p data-level="0">uiText.text = &quot;&lt;color=blue&gt;Score&lt;/color&gt;: &quot; + score;</p>
+<p data-level="0">}</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 18</summary><div class="accordion-body"><img alt="Original PowerPoint slide 18" loading="lazy" src="original/lecture-05a/slide-18.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">18 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI HUD</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI HUD</summary><div class="accordion-body">
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_4.html</p>
+<p data-level="0">Button (OnClick event and public void function)Drag object with Script and Function to OnClick PlaceholderSelect function from drop down box</p>
+<p data-level="0">// This function will be called when the Space Bar on the keyboard is pressed public void CreateMyPrimitives(){</p>
+<p data-level="0">if (!this.PRIMITIVES_CREATED) {</p>
+<p data-level="0">// initialize our Cube1 primitive and place it at location (0,2,0)   	this.cube1 = GameObject.CreatePrimitive (PrimitiveType.Cube);   	this.cube1.transform.localPosition = new Vector3 (0, 2, 0);</p>
+<p data-level="0">// initialize our Cube2 primitive and place it at location (3,2,0)  	 this.cube2 = GameObject.CreatePrimitive (PrimitiveType.Cube);   	this.cube2.transform.localPosition = new Vector3 (3, 2, 0);</p>
+<p data-level="0">// initialize our Cube3 primitive and place it at location (-3,2,0)   	this.cube3 = GameObject.CreatePrimitive (PrimitiveType.Cube);   	this.cube3.transform.localPosition = new Vector3 (-3, 2, 0);</p>
+<p data-level="0">this.PRIMITIVES_CREATED = true;</p>
+<p data-level="0">}</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 19</summary><div class="accordion-body"><img alt="Original PowerPoint slide 19" loading="lazy" src="original/lecture-05a/slide-19.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">19 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI and Visual Scripting</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI and Visual Scripting</summary><div class="accordion-body">
+<p data-level="0">There is button and text access in Scripts as Game Objects or directly</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 20</summary><div class="accordion-body"><img alt="Original PowerPoint slide 20" loading="lazy" src="original/lecture-05a/slide-20.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">20 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials General Interface</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials General Interface</summary><div class="accordion-body">
+<p data-level="0">Official Unity</p>
+<p data-level="0">https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-canvas?playlist=17111</p>
+<p data-level="0">https://www.assetstore.unity3d.com/en/#!/content/25468</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 21</summary><div class="accordion-body"><img alt="Original PowerPoint slide 21" loading="lazy" src="original/lecture-05a/slide-21.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">21 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Basics and Reference</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Basics and Reference</summary><div class="accordion-body">
+<p data-level="0">Unity</p>
+<p data-level="0">https://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/the-new-ui?playlist=17111</p>
+<p data-level="0">https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-canvas?playlist=17111</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 22</summary><div class="accordion-body"><img alt="Original PowerPoint slide 22" loading="lazy" src="original/lecture-05a/slide-22.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">22 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials</summary><div class="accordion-body">
+<p data-level="0">Noorcon – finish these for an intro to UI!</p>
+<p data-level="0">Noorcon Inc. - Unity 3D Game Programming Part 4 - Vahe Karamian.pdfNoorcon Inc. - Unity 3D Game Programming Part 6 - Vahe Karamian.pdf</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 23</summary><div class="accordion-body"><img alt="Original PowerPoint slide 23" loading="lazy" src="original/lecture-05a/slide-23.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">23 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials Basic and with Animation</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials Basic and with Animation</summary><div class="accordion-body">
+<p data-level="0">Play Anims</p>
+<p data-level="0">https://www.youtube.com/watch?v=Q_5FhXF9a3k</p>
+<p data-level="0">Button play anim and sound – try with array of cubes as child of GO</p>
+<p data-level="0">https://www.youtube.com/watch?v=zsOE5Lv0LMo</p>
+<p data-level="0">Slider – control transform only</p>
+<p data-level="0">https://www.youtube.com/watch?v=lNdhNHNwpjI</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 24</summary><div class="accordion-body"><img alt="Original PowerPoint slide 24" loading="lazy" src="original/lecture-05a/slide-24.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">24 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials and Reference</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials and Reference</summary><div class="accordion-body">
+<p data-level="0">Unity</p>
+<p data-level="0">https://unity3d.com/learn/tutorials/tic-tac-toe/introduction-and-setting-project?playlist=17111</p>
+<p data-level="0">https://unity3d.com/learn/tutorials/topics/user-interface-ui/shop-ui-runtime-scroll-lists-part-1-intro-and-setup?playlist=17111</p>
+<p data-level="0">DT</p>
+<p data-level="0">http://www.digitaltutors.com/tutorial/1979-Creating-UI-Elements-for-Games-in-Unity</p>
+<p data-level="0">Packt</p>
+<p data-level="0">Unity UI Cookbookhttps://www.packtpub.com/mapt/book/Game%20Development/9781785885822</p>
+<p data-level="0">https://www.packtpub.com/game-development/unity3d-ui-essentials</p>
+<p data-level="0">Youtube</p>
+<p data-level="0">Lynda</p>
+<p data-level="0">https://www.lynda.com/Unity-tutorials/What-you-should-know/489008/519839-4.html</p>
+<p data-level="0">https://www.lynda.com/Unity-tutorials/Unity-5-UI/384875-2.html</p>
+<p data-level="0">https://www.lynda.com/Unity-tutorials/Unity-5-2D-Advanced-UI/444940-2.html</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 25</summary><div class="accordion-body"><img alt="Original PowerPoint slide 25" loading="lazy" src="original/lecture-05a/slide-25.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">25 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials General Interface</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Tutorials General Interface</summary><div class="accordion-body">
+<p data-level="0">3D Buzz Assets</p>
+<p data-level="0">http://www.3dbuzz.com/training/view/modern-ui-dev-in-unity-46/assets/75</p>
+<p data-level="0">3DBuzz Tutorials</p>
+<p data-level="0">https://www.youtube.com/watch?v=4d_l9OmLYTE</p>
+<p data-level="0">https://www.youtube.com/watch?v=KDG265MF870&amp;t=404s</p>
+<p data-level="0">https://www.youtube.com/watch?v=at6gUB_-HII&amp;t=31s</p>
+<p data-level="0">https://www.youtube.com/watch?v=y6tDqOm6xKE</p>
+<p data-level="0">https://www.youtube.com/watch?v=7AJc6794pE8</p>
+<p data-level="0">https://www.youtube.com/watch?v=mgaUKk8hfjg</p>
+<p data-level="0">https://www.youtube.com/watch?v=Ue6gNUWOM-w</p>
+<p data-level="0">https://www.youtube.com/watch?v=DAdW_K44Dao&amp;t=26s</p>
+<p data-level="0">https://www.youtube.com/watch?v=QxRAIjXdfFU&amp;t=427s</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 26</summary><div class="accordion-body"><img alt="Original PowerPoint slide 26" loading="lazy" src="original/lecture-05a/slide-26.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">26 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI HUD Various (Games)</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI HUD Various (Games)</summary><div class="accordion-body">
+<p data-level="0">Readouts</p>
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_4.html</p>
+<p data-level="0">Health Bar</p>
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_9.htmlhttps://www.packtpub.com/mapt/book/Game%20Development/9781785885822/2/ch02lvl1sec23/Implementing+a+linear+health+bar</p>
+<p data-level="0">Timerhttp://www.noorcon.com/articles/Unity3D_Game_Programming_Part_6.htmlhttps://www.packtpub.com/mapt/book/Game%20Development/9781785885822/3/ch03lvl1sec29/Implementing+a+numeric+timer</p>
+<p data-level="0">Collection Bar</p>
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_6.html</p>
+<p data-level="0">Score/Info</p>
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_6.html</p>
+<p data-level="0">https://www.packtpub.com/mapt/book/Game%20Development/9781785885822/2/ch02lvl1sec19/Implementing+a+score+counter</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 27</summary><div class="accordion-body"><img alt="Original PowerPoint slide 27" loading="lazy" src="original/lecture-05a/slide-27.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">27 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Menu and Levels</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Menu and Levels</summary><div class="accordion-body">
+<p data-level="0">Menu</p>
+<p data-level="0">http://www.noorcon.com/articles/Unity3D_Game_Programming_Part_9.html</p>
+<p data-level="0">Scene/Level selection</p>
+<p data-level="0">https://www.youtube.com/watch?v=FIa7qxGaRZo&amp;index=86&amp;list=PLX2vGYjWbI0Tg4eS9w29PPqg0Fx4sIL7p</p>
+<p data-level="0">Minimapshttps://www.packtpub.com/mapt/book/Game%20Development/9781785885822</p>
+<p data-level="0">https://www.packtpub.com/mapt#collapse10</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 28</summary><div class="accordion-body"><img alt="Original PowerPoint slide 28" loading="lazy" src="original/lecture-05a/slide-28.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">28 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Widgets</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity UI Widgets</summary><div class="accordion-body">
+<p data-level="0">Player Control</p>
+<p data-level="0">https://www.youtube.com/watch?v=nGYObojmkO4</p>
+<p data-level="0">Object manipulation</p>
+<p data-level="0">https://www.youtube.com/watch?v=OD-p1eMsyrU</p>
+<p data-level="0">Shop UI with ScrollLists</p>
+<p data-level="0">https://www.youtube.com/watch?v=TAJCr3_kfEc</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 29</summary><div class="accordion-body"><img alt="Original PowerPoint slide 29" loading="lazy" src="original/lecture-05a/slide-29.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">29 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity Standard Assets and Package Manager Demo</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Unity Standard Assets and Package Manager Demo</summary><div class="accordion-body">
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 30</summary><div class="accordion-body"><img alt="Original PowerPoint slide 30" loading="lazy" src="original/lecture-05a/slide-30.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">30 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: New Input System</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: New Input System</summary><div class="accordion-body">
+<p data-level="0">https://gamedevbeginner.com/input-in-unity-made-easy-complete-guide-to-the-new-system/#input_system_explained</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 31</summary><div class="accordion-body"><img alt="Original PowerPoint slide 31" loading="lazy" src="original/lecture-05a/slide-31.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">31 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Old Input System</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Old Input System</summary><div class="accordion-body">
+<p data-level="0">Input Class</p>
+<p data-level="0">Input Manager - has settings, and handles virtual inputs to abstract the physical inputs.</p>
+<p data-level="0">Scripts listen out for these virtual inputs, using the Input Class….</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 32</summary><div class="accordion-body"><img alt="Original PowerPoint slide 32" loading="lazy" src="original/lecture-05a/slide-32.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">32 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Old Input System</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Old Input System</summary><div class="accordion-body">
+<p data-level="0">Open the Project Settings and select the Input Manager.	You’ll see a list of default inputs already set up, you can add to the list by increasing the Size value (like you would with an Array)</p>
+<p data-level="0">Create or reuse an existing input.	There’s already an input named Fire1</p>
+<p data-level="0">Set the Input Type and Positive Button.	Set the Input Type to Key or Mouse Button (as opposed to a Joystick or Thumbstick axis) and the Positive Button to the Spacebar (don’t know what to put here? Use the Input Manager documentation to find the naming convention for other special keys)</p>
+<p data-level="0">With a script, listen for the input event by using, say, the GetButtonDown method.</p>
+<p data-level="0">Can do multiple controls</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 33</summary><div class="accordion-body"><img alt="Original PowerPoint slide 33" loading="lazy" src="original/lecture-05a/slide-33.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">33 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: New Input System</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: New Input System</summary><div class="accordion-body">
+<p data-level="0">Concepts:</p>
+<p data-level="0">Compatible across platforms</p>
+<p data-level="0">Can remap and customise easily (abstraction layers, modular)</p>
+<p data-level="0">Can rebind controls in runtime</p>
+<p data-level="0">Good for a range of VR control systems that are similar, but not exactly the same….</p>
+<p data-level="0">May need Installing….</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 34</summary><div class="accordion-body"><img alt="Original PowerPoint slide 34" loading="lazy" src="original/lecture-05a/slide-34.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">34 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: New Input System - 6 main parts</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: New Input System - 6 main parts</summary><div class="accordion-body">
+<p data-level="0">Input Actions Assets – which store sets of Control Schemes, Action Maps, Actions and their Bindings.</p>
+<p data-level="0">Control Schemes – which define device combinations that the player can use (e.g. keyboard and mouse, gamepad etc.).</p>
+<p data-level="0">Action Maps – which separate different types of activity  (e.g. Menu Controls, Gameplay, Driving).</p>
+<p data-level="0">Actions – single events that will trigger functions in the scene (e.g. Jump, Fire, Move)</p>
+<p data-level="0">Bindings – the physical controls, specific to a Control Scheme, that will trigger Actions (e.g. spacebar, left stick etc.).</p>
+<p data-level="0">Player Input Component – which can be used to connect all of the above to a player object</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 35</summary><div class="accordion-body"><img alt="Original PowerPoint slide 35" loading="lazy" src="original/lecture-05a/slide-35.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">35 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic</summary><div class="accordion-body">
+<p data-level="0">Ecosystem List:</p>
+<p data-level="0">OpenXR</p>
+<p data-level="0">New Input System (NIS)</p>
+<p data-level="0">XR Plugin Management (XRPM)</p>
+<p data-level="0">Mock HMD Loader not used (Stefan’s Controllers Script Instead)</p>
+<p data-level="0">Mock Runtime (In Project Settings/XRPM/OpenXR)</p>
+<p data-level="0">(Controls) Input Actions Game Object and Script (IAGO, IAS)</p>
+<p data-level="0">Has Control Schemes (CS)</p>
+<p data-level="0">CS have Input selections and Action Maps (AM)</p>
+<p data-level="0">AM have Input Mapping to NIS via Bindings</p>
+<p data-level="0">Input Actions Script derived from from IAGO</p>
+<p data-level="0">IAGO is the GUI for the Control Scheme/Action Maps/Binding</p>
+<p data-level="0">Controllers Script (Defines input behaviour to map to NIS)</p>
+<p data-level="0">On Camera Offset</p>
+<p data-level="0">Tick Mock Input</p>
+<p data-level="0">References Controller Pivots and Camera</p>
+<p data-level="0">Pivots dragged into exposed boxes</p>
+<p data-level="0">Uses IAGO script for accessing input actions</p>
+<p data-level="0">Uses Tracked Pose Drivers to manage controllers</p>
+<p data-level="0">Tracked Pose Drivers in Camera and Controller Objects</p>
+<p data-level="0">These are generic XR controllers</p>
+<p data-level="0">Scene Hierarchy List:</p>
+<p data-level="0">XR Rig/Origin</p>
+<p data-level="0">OpenXR Implementation in Unity</p>
+</div></details>
+<details class="accordion"><summary>View original slide 36</summary><div class="accordion-body"><img alt="Original PowerPoint slide 36" loading="lazy" src="original/lecture-05a/slide-36.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">36 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: VR In Unity</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: VR In Unity</summary><div class="accordion-body">
+<p data-level="0">Extra for those interested in converting to VR</p>
+</div></details>
+<details class="accordion"><summary>View original slide 37</summary><div class="accordion-body"><img alt="Original PowerPoint slide 37" loading="lazy" src="original/lecture-05a/slide-37.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">37 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic</summary><div class="accordion-body">
+<p data-level="0">Ecosystem List:</p>
+<p data-level="0">(Controls) Input Actions Game Object (IAGO)</p>
+<p data-level="0">Has Control Schemes (CS)</p>
+<p data-level="0">CS have Input selections and Action Maps (AM)</p>
+<p data-level="0">AM have Input Mapping to NIS via Bindings</p>
+<p data-level="0">Input Actions Script derived from from IAGO</p>
+<p data-level="0">IAGO is the GUI for the Control Scheme/Action Maps/Binding</p>
+<p data-level="0">https://gyazo.com/ab3620d84d4aa4f515e0a7de951fe46a</p>
+</div></details>
+<details class="accordion"><summary>View original slide 38</summary><div class="accordion-body"><img alt="Original PowerPoint slide 38" loading="lazy" src="original/lecture-05a/slide-38.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">38 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic</summary><div class="accordion-body">
+<p data-level="0">Ecosystem List:</p>
+<p data-level="0">Controllers Script (Defines input behaviour to map to NIS)</p>
+<p data-level="0">On Camera Offset</p>
+<p data-level="0">Tick Mock Input</p>
+<p data-level="0">References Controller Pivots and Camera</p>
+<p data-level="0">Pivots dragged into exposed boxes</p>
+<p data-level="0">Uses IAGO script for accessing input actions</p>
+<p data-level="0">Uses Tracked Pose Drivers to manage controllers</p>
+<p data-level="0">https://gyazo.com/435ca9b8004dbd1281ea8832dbe4187f</p>
+</div></details>
+<details class="accordion"><summary>View original slide 39</summary><div class="accordion-body"><img alt="Original PowerPoint slide 39" loading="lazy" src="original/lecture-05a/slide-39.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">39 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Slide 40</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Slide 40</summary><div class="accordion-body">
+</div></details>
+<details class="accordion"><summary>View original slide 40</summary><div class="accordion-body"><img alt="Original PowerPoint slide 40" loading="lazy" src="original/lecture-05a/slide-40.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">40 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic - Tut 01-03</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic - Tut 01-03</summary><div class="accordion-body">
+<p data-level="0">Ecosystem List:</p>
+<p data-level="0">Tracked Pose Drivers in Camera and Controller Objects</p>
+<p data-level="0">These are generic XR controllers</p>
+<p data-level="0">https://gyazo.com/dcf7916eea9a63d6fc592568aab35aea</p>
+</div></details>
+<details class="accordion"><summary>View original slide 41</summary><div class="accordion-body"><img alt="Original PowerPoint slide 41" loading="lazy" src="original/lecture-05a/slide-41.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">41 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic - Tut 01-03</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: OpenXR in Unity - Basic - Tut 01-03</summary><div class="accordion-body">
+<p data-level="0">Scene Hierarchy List:</p>
+<p data-level="0">XR Rig/Origin</p>
+<p data-level="0">OpenXR Implementation in Unity</p>
+<p data-level="0">https://gyazo.com/65de1a90235ee62d0931bc85ed9499fd</p>
+</div></details>
+<details class="accordion"><summary>View original slide 42</summary><div class="accordion-body"><img alt="Original PowerPoint slide 42" loading="lazy" src="original/lecture-05a/slide-42.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">42 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Tut 01-03 OpenXR Basic Implementation</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Tut 01-03 OpenXR Basic Implementation</summary><div class="accordion-body">
+<p data-level="0">OpenXR in Unity - Basic - Tut 01-03</p>
+<p data-level="0">XR Rig/Origin</p>
+<p data-level="0">Camera Offset</p>
+<p data-level="0">Pivot</p>
+<p data-level="0">Main Camera</p>
+<p data-level="0">Right Hand</p>
+<p data-level="0">Left Hand</p>
+<p data-level="0">Tracked Pose Driver</p>
+<p data-level="0">Object</p>
+<p data-level="0">Tracked Pose Driver</p>
+<p data-level="0">Object</p>
+<p data-level="0">Tracked Pose Driver</p>
+<p data-level="0">Object</p>
+<p data-level="0">Input Actions Game Object (GUI)</p>
+<p data-level="0">Input Actions Script</p>
+<p data-level="0">(Controls Script)</p>
+<p data-level="0">Control Schemes</p>
+<p data-level="0">(enables explicit devices or setups)</p>
+<p data-level="0">Bindings</p>
+<p data-level="0">Input</p>
+<p data-level="0">Controllers</p>
+<p data-level="0">Script</p>
+<p data-level="0">Mock Input</p>
+<p data-level="0">Pivot</p>
+<p data-level="0">OPENXR (XR Plugin Management - Mock Runtime / NEW INPUT SYSTEM</p>
+</div></details>
+<details class="accordion"><summary>View original slide 43</summary><div class="accordion-body"><img alt="Original PowerPoint slide 43" loading="lazy" src="original/lecture-05a/slide-43.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button">Next →</button>
+<div class="slide-counter">43 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<div class="slide">
+<div class="slide-title">Lecture 05a - Unity New Input, FPC, Basic VS and UI: Lectures / Tutorials Overview for CW2</div>
+<div class="slide-content slide-content-accordion"><div class="accordion-scroll">
+<details class="accordion" open=""><summary>Lecture 05a - Unity New Input, FPC, Basic VS and UI: Lectures / Tutorials Overview for CW2</summary><div class="accordion-body">
+<p data-level="0">Week 7 – Flowchart, Visual Scripting, FPC, Assets</p>
+<p data-level="0">Week 8 – iPad Till with Unity UI and Visual Scripting, Diner Asset</p>
+<p data-level="0">Week 9 – Prefabs, Spawning, Asset Interactivity, Diner system</p>
+<p data-level="0">Week 10 – Full system Interactivity</p>
+<p data-level="0">Week 11 – Lighting and Shaders</p>
+<p data-level="0">Week 12 – Troubleshooting, Feedback</p>
+<p data-level="0">WIP Video Due on</p>
+<p data-level="0">Peer Review by</p>
+<p data-level="0">CW2 Due</p>
+<p data-level="0">Advanced Interactive Media Development</p>
+</div></details>
+<details class="accordion"><summary>View original slide 44</summary><div class="accordion-body"><img alt="Original PowerPoint slide 44" loading="lazy" src="original/lecture-05a/slide-44.png"/></div></details>
+</div></div>
+<div class="slide-controls"><button class="slide-button" data-slide-step="-1" type="button">← Previous</button><img alt="University of Westminster" class="slide-logo" src="assets/uow-logo.png"/><button class="slide-button" data-slide-step="1" type="button" disabled>Next →</button>
+<div class="slide-counter">44 / 44</div></div><div class="keyboard-hint">Use ← → or click buttons to navigate</div></div>
+<script src="assets/js/site.js"></script><script src="lecture.js"></script></body></html>

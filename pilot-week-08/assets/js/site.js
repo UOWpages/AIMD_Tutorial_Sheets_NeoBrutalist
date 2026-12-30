@@ -610,12 +610,22 @@
 
     const prefix = document.createElement("span");
     prefix.className = "content-meta-prefix";
-    prefix.textContent = `${currentPageLabel}:`;
+    prefix.textContent = currentPageLabel;
     meta.append(prefix);
     if (currentLectureTitle) {
-      const title = document.createElement("span");
-      title.textContent = ` ${currentLectureTitle}`;
-      meta.append(title);
+      let suffix = normalizeText(currentLectureTitle);
+      if (suffix === currentPageLabel) {
+        suffix = "";
+      } else if (suffix.startsWith(`${currentPageLabel}:`)) {
+        suffix = normalizeText(suffix.slice(currentPageLabel.length + 1));
+      } else if (suffix.startsWith(`${currentPageLabel} `)) {
+        suffix = normalizeText(suffix.slice(currentPageLabel.length));
+      }
+      if (suffix) {
+        const title = document.createElement("span");
+        title.textContent = `: ${suffix}`;
+        meta.append(title);
+      }
     }
     fitContentMeta();
   };
